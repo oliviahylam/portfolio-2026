@@ -41,6 +41,7 @@ parts:
   - { label: Testing, anchor: testing }
   - { label: Brand, anchor: brand }
   - { label: Product, anchor: product }
+  - { label: Beyond the phone, anchor: beyond-the-phone }
   - { label: Designing for AI, anchor: designing-for-ai }
   - { label: Outcome, anchor: outcome }
 ---
@@ -223,7 +224,7 @@ parts:
 <h2 id="features">Four core features. <span class="dim">Everything else can wait.</span></h2>
 
 <div class="a-features">
-  <div class="a-feature"><div class="asset-slot">Placeholder · pathway screen</div><span class="mono">01</span><b>Personal pathway</b><span>An AI agent builds your plan from your care approach and goals.</span></div>
+  <div class="a-feature"><img src="/media/allyn/screen-pathway.webp" width="393" height="852" alt="Pathway tab" loading="lazy" /><span class="mono">01</span><b>Personal pathway</b><span>An AI agent builds your plan from your care approach and goals.</span></div>
   <div class="a-feature"><img src="/media/allyn/screen-today.webp" width="393" height="852" alt="Today screen with insight" loading="lazy" /><span class="mono">02</span><b>Insights + experiments</b><span>Your data in plain words, with one small action to test.</span></div>
   <div class="a-feature"><img src="/media/allyn/screen-visit-brief.webp" width="393" height="852" alt="Visit brief" loading="lazy" /><span class="mono">03</span><b>Checkup prep</b><span>What to ask, plus a one-page visit brief.</span></div>
   <div class="a-feature"><img src="/media/allyn/screen-care-map.webp" width="393" height="852" alt="Care map" loading="lazy" /><span class="mono">04</span><b>Provider finder</b><span>Providers that match your goal and care approach.</span></div>
@@ -322,6 +323,8 @@ parts:
 
 <div class="asset-slot">Placeholder · full prototype walkthrough video, onboarding to booking</div>
 
+<p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?node-id=267-360&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=239%3A251&page-id=183%3A1229" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
+
 <div class="carousel" data-carousel data-label="Key flows">
 <div class="carousel__track">
 <div class="carousel__slide"><div class="c-card"><span class="mono">Onboarding · Maya</span><p class="c-text">Care approach comes first, because everything else adapts to it.</p>
@@ -362,6 +365,30 @@ parts:
   <div class="asset-slot">Placeholder · wearable ring glowing on</div>
   <div class="asset-slot">Placeholder · hold-to-speak, “Listening…”</div>
   <div class="asset-slot">Placeholder · pulsing top-match pin</div>
+</div>
+
+<h2 id="beyond-the-phone">Allyn <span class="dim">beyond the phone.</span></h2>
+
+Speculative concepts for smart glasses and mixed reality, following Kevin and Maya.
+
+<div class="carousel" data-carousel data-label="Glasses & XR concepts">
+<div class="carousel__track">
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-walk.webp" width="1280" height="800" alt="Walking to your appointment" loading="lazy" /><figcaption><b class="c-cap-t">Walking to your appointment</b><span class="c-cap-d">A ground arrow and one small card guide Kevin to the clinic.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-cafe.webp" width="1280" height="800" alt="Café nudge" loading="lazy" /><figcaption><b class="c-cap-t">Café nudge</b><span class="c-cap-d">One gentle reason at the right moment, at most one nudge a day.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-visit.webp" width="1280" height="800" alt="Visit mode at the doctor" loading="lazy" /><figcaption><b class="c-cap-t">Visit mode at the doctor</b><span class="c-cap-d">Maya’s brief stays small and private in her eyeline.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">B · Mixed reality</span><img src="/media/allyn/xr-spatial.webp" width="1280" height="800" alt="Spatial home" loading="lazy" /><figcaption><b class="c-cap-t">Spatial home</b><span class="c-cap-d">Phone tabs become floating panels you place around the room.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">B · Mixed reality</span><img src="/media/allyn/xr-telehealth.webp" width="1280" height="800" alt="Telehealth with your brief" loading="lazy" /><figcaption><b class="c-cap-t">Telehealth with your brief</b><span class="c-cap-d">The brief sits beside the doctor’s video in one shared view.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">B · VR</span><img src="/media/allyn/xr-winddown.webp" width="1280" height="800" alt="Immersive wind-down" loading="lazy" /><figcaption><b class="c-cap-t">Immersive wind-down</b><span class="c-cap-d">A guided breath before bed, compared against nights without it.</span></figcaption></figure></div>
+</div>
+</div>
+
+<div class="carousel" data-carousel data-label="Design elements for glasses">
+<div class="carousel__track">
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">01 · Where things go</span><img src="/media/allyn/glasses-el-1.webp" width="1040" height="800" alt="Glasses design elements: Where things go" loading="lazy" /></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">02 · Glance cards & priority</span><img src="/media/allyn/glasses-el-2.webp" width="1040" height="800" alt="Glasses design elements: Glance cards & priority" loading="lazy" /></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">03 · Input & voice</span><img src="/media/allyn/glasses-el-3.webp" width="1040" height="800" alt="Glasses design elements: Input & voice" loading="lazy" /></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">04 · Colour & legibility</span><img src="/media/allyn/glasses-el-4.webp" width="1040" height="800" alt="Glasses design elements: Colour & legibility" loading="lazy" /></figure></div>
+</div>
 </div>
 
 <h2 id="designing-for-ai">Show the evidence. <span class="dim">The doctor decides.</span></h2>
