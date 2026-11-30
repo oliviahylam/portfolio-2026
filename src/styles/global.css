@@ -922,3 +922,4 @@ body:has(.theme-allyn) {
 @media (max-width: 720px) { .c-card .swatches, .c-card .a-auras { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } .c-card .a-type { grid-template-columns: 1fr; } }
 .prose .c-person .asset-slot { flex: none; }
 .carousel__track { transition: height .35s ease; }
+.prose .asset-slot--video { aspect-ratio: 16 / 9; min-height: 0; }

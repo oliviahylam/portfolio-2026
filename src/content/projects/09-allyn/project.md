@@ -81,6 +81,10 @@ parts:
 </div>
 </div>
 
+<span class="mono a-label" id="campaign">Campaign video</span>
+
+<div class="asset-slot asset-slot--video">Placeholder · Allyn campaign video</div>
+
 <div class="ai-two">
   <div class="ai-two__col ai-two__col--process"><span class="ai-note__tag">AI in my process</span><h4>How I built it</h4><p>Claude for research synthesis and prototyping. Nano Banana and Seedance for the hero visuals. Figma for design and prototyping.</p></div>
   <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
