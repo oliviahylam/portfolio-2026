@@ -30,6 +30,8 @@ parts:
 deliverables: "Brand and UI design, asset library and a deployed web app"
 ---
 
+I designed, built and deployed Growtopia end-to-end in one month, using AI tools to speed up both the design and the development.
+
 ## Product glimpse
 
 ![Growtopia product glimpse](/media/growtopia/glimpse.mp4)

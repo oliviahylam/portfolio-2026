@@ -32,6 +32,8 @@ ai:
 parts:
   - { label: At a glance, anchor: glance }
   - { label: Problem, anchor: problem }
+  - { label: Who · what · why, anchor: who-what-why }
+  - { label: 5 whys, anchor: five-whys }
   - { label: Research, anchor: research }
   - { label: People, anchor: people }
   - { label: Insights, anchor: insights }
@@ -56,13 +58,12 @@ parts:
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">02 · My role</span>
   <p class="c-big">Solo, from research <span class="dim">to a 25-screen prototype.</span></p>
-  <ul class="c-list"><li><b>Research</b>10 surveys, 4 interviews</li><li><b>Strategy</b>Features and priorities</li><li><b>Brand</b>Name, logo, design system</li><li><b>Product</b>UI and prototype</li></ul>
+  <ul class="c-list"><li><b>Research</b>User research and testing</li><li><b>Strategy</b>Features and priorities</li><li><b>Brand</b>Name, logo, design system</li><li><b>Product</b>UI and prototype</li></ul>
   <div class="c-ctas"><a class="c-cta" href="#research">See the research ↓</a></div>
 </div></div>
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">03 · Key insight</span>
-  <div class="c-stats"><div class="c-stat"><b>3/4</b><span>already mix Western, functional and Chinese medicine</span></div><div class="c-stat"><b>4/4</b><span>found doctors through referrals, not search</span></div></div>
-  <p class="c-text">People don't need more data. They need it explained, in a way that respects how they heal.</p>
+  <p class="c-big">People don't need more data. <span class="dim">They need it explained, in a way that respects how they heal.</span></p>
   <div class="c-ctas"><a class="c-cta" href="#insights">See all insights ↓</a></div>
 </div></div>
 <div class="carousel__slide"><div class="c-card">
@@ -73,7 +74,7 @@ parts:
 </div></div>
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">05 · The result</span>
-  <div class="c-stats"><div class="c-stat"><b>4.9</b><span>out of 5, concept rating from interviewees</span></div><div class="c-stat"><b>4/4</b><span>said they would use it</span></div><div class="c-stat"><b>11</b><span>parts of the product reshaped by testing</span></div></div>
+  <div class="c-stats"><div class="c-stat"><b>4.9</b><span>out of 5, concept rating from user testing</span></div><div class="c-stat"><b>4/4</b><span>said they would use it</span></div><div class="c-stat"><b>11</b><span>parts of the product reshaped by testing</span></div></div>
   <div class="c-ctas"><a class="c-cta" href="#problem">Read the full story ↓</a><a class="c-cta c-cta--ghost" href="#prototype">Watch the prototype</a></div>
 </div></div>
 </div>
@@ -88,19 +89,41 @@ parts:
   <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
 </div>
 
-<h2 id="problem">Wearables collect everything. <span class="dim">Nobody explains it.</span></h2>
+<section class="a-statement" id="problem">
+  <span class="mono">The problem</span>
+  <p class="a-statement__line">Wearables collect everything. <span class="dim">Nobody explains it.</span></p>
+  <div class="asset-slot asset-slot--video">Placeholder · wearables visual: Oura, WHOOP, Apple Watch and Fitbit, with their scores floating around</div>
+</section>
 
-People get scores and charts, but not what they mean, what to do next, or how to bring it to their doctor.
+<h2 id="problem-statement">Problem statement</h2>
 
-<div class="asset-slot">Placeholder · wearables visual: Oura, WHOOP, Apple Watch and Fitbit, with their scores floating around</div>
+<p class="a-lead">Wearables collect huge amounts of data, but most people don't know what it means, what to do about it, or how to bring it to their doctor. Existing apps report numbers but ignore <em>how</em> someone wants to heal, so health decisions end up scattered across devices, doctors and Google.</p>
 
-<blockquote class="a-hmw"><span class="mono">How might we</span>help wearable users understand and act on their health data, so they can reach their health goals with confidence?</blockquote>
+<div class="a-hmw-big"><span class="mono">How might we</span><p>help wearable users understand and act on their health data, so they can reach their health goals with confidence?</p></div>
+
+<h2 id="who-what-why">Who, what, <span class="dim">why.</span></h2>
+
+<div class="a-www">
+  <div><span class="mono">Who</span><p>Oura, WHOOP and Fitbit owners who want more from their data.</p></div>
+  <div><span class="mono">What</span><p>Explanations and next steps, not just scores and charts.</p></div>
+  <div><span class="mono">Why</span><p>Personal plans and nearby care that fit how they want to heal.</p></div>
+</div>
+
+<h2 id="five-whys">The 5 whys</h2>
+
+<ol class="a-whys-big">
+  <li><span>01</span><div><b>Why do tracker users struggle to improve their health?</b><p>Their apps show numbers like heart rate and HRV, but rarely explain them.</p></div></li>
+  <li><span>02</span><div><b>Why don't they know what to do next?</b><p>Goals, blood work, diet and symptoms all live somewhere else.</p></div></li>
+  <li><span>03</span><div><b>Why is scattered context a problem?</b><p>People piece together advice from social media, AI chats and forums that often conflicts.</p></div></li>
+  <li><span>04</span><div><b>Why is this hard to fix?</b><p>No tool combines personal data, goals and different health approaches into one plan.</p></div></li>
+  <li><span>05</span><div><b>Why does this matter?</b><p>People waste money on supplements and tests, drop routines, and miss the right questions at checkups.</p></div></li>
+</ol>
 
 <h2 id="research">Before designing, <span class="dim">I listened.</span></h2>
 
 <div class="a-bignums"><div class="a-bignum"><b>10</b><span>wearable users surveyed</span></div><div class="a-bignum"><b>4</b><span>in-depth interviews, 30 to 45 minutes each</span></div></div>
 
-<div class="carousel carousel--peek" data-carousel data-label="Research">
+<div class="carousel carousel--peek" data-carousel data-label="Research · swipe to explore">
 <div class="carousel__track">
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">Who I interviewed</span>
@@ -125,16 +148,6 @@ People get scores and charts, but not what they mean, what to do next, or how to
   <div class="asset-slot">Placeholder · survey charts (devices used, what people want from their data, willingness to pay)</div>
 </div></div>
 <div class="carousel__slide"><div class="c-card">
-  <span class="mono">The 5 whys</span>
-  <ul class="c-list">
-    <li><span class="mono">01</span><b>Numbers, no meaning</b>Apps show HRV and heart rate but rarely explain them.</li>
-    <li><span class="mono">02</span><b>No context</b>Goals, labs and symptoms live somewhere else.</li>
-    <li><span class="mono">03</span><b>Conflicting advice</b>Social media, AI chats and forums disagree.</li>
-    <li><span class="mono">04</span><b>No single plan</b>Nothing combines data, goals and care approach.</li>
-    <li><span class="mono">05</span><b>The real cost</b>Wasted money, dropped routines, missed questions at checkups.</li>
-  </ul>
-</div></div>
-<div class="carousel__slide"><div class="c-card">
   <span class="mono">The competition</span>
   <p class="c-text">None of them let you choose your care approach or find matching providers nearby.</p>
   <div class="a-table-wrap"><table class="c-mini-table">
@@ -148,16 +161,14 @@ People get scores and charts, but not what they mean, what to do next, or how to
     </tbody>
   </table></div>
 </div></div>
-<div class="carousel__slide"><div class="c-card">
-  <span class="mono">Empathy map · Maya</span>
-<div class="a-empathy">
-  <div class="a-empathy__q a-empathy__q--says"><span class="mono">Says</span><ul><li>Why is my BP still high?</li><li>What do these scores mean?</li><li>Is this supplement safe?</li><li>“Let's start a statin”</li><li>Can my doctors work together?</li><li>I need a plan that fits my week</li><li>Is it stress or my diet?</li><li>Who can I see near me?</li></ul></div>
-  <div class="a-empathy__q a-empathy__q--thinks"><span class="mono">Thinks</span><ul><li>Am I doing this right?</li><li>Do I really need statins?</li><li>Who should I trust?</li><li>Is this worth the money?</li><li>Why is my BP up today?</li><li>There must be a root cause</li><li>What am I missing?</li><li>I don't want more pills</li></ul></div>
-  <div class="a-empathy__q a-empathy__q--does"><span class="mono">Does</span><ul><li>Checks Oura every morning</li><li>Asks ChatGPT about symptoms</li><li>Meal-preps heart-healthy</li><li>Listens to health podcasts</li><li>Buys supplements online</li><li>Logs her BP readings</li><li>Googles doctors nearby</li><li>Works through lunch</li></ul></div>
-  <div class="a-empathy__q a-empathy__q--feels"><span class="mono">Feels</span><ul><li>Overwhelmed</li><li>Dismissed</li><li>Anxious</li><li>Hopeful</li><li>Curious</li><li>Unsure who to trust</li><li>Frustrated</li><li>Motivated</li></ul></div>
-  <div class="a-empathy__c"><b>Maya</b><span class="mono">Persona 01</span></div>
 </div>
-</div></div>
+</div>
+
+
+<h2 id="journeys">Journeys <span class="dim">and empathy.</span></h2>
+
+<div class="carousel" data-carousel data-label="Maps · swipe to explore">
+<div class="carousel__track">
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">Journey map · Maya and Kevin</span>
 <div class="a-journey">
@@ -166,6 +177,16 @@ People get scores and charts, but not what they mean, what to do next, or how to
   <div class="a-journey__row a-journey__maya"><span class="mono">Maya</span><span>Hears about Allyn from a friend</span><span>Connects Oura and uploads labs</span><span>Picks functional; goal: lower BP</span><span>Sees a BP spike after short sleep</span><span>Brings a one-page brief to her doctor</span><span>Books a functional clinic nearby</span></div>
   <div class="a-journey__row a-journey__kevin"><span class="mono">Kevin</span><span>Sees Allyn on a sleep thread</span><span>Connects WHOOP, skips labs</span><span>Picks Western + Chinese; goal: sleep</span><span>Learns late coffee hurts his sleep</span><span>Asks his doctor about acupuncture</span><span>Finds an acupuncturist near work</span></div>
   <div class="a-journey__row a-journey__for"><span class="mono">Design for</span><span>A sample insight before sign-up</span><span>Lab uploads that are optional</span><span>Mixing care approaches</span><span>Beginner lessons in plain language</span><span>A brief shared by PDF or link</span><span>Telehealth when none is nearby</span></div>
+</div>
+</div></div>
+<div class="carousel__slide"><div class="c-card">
+  <span class="mono">Empathy map · Maya</span>
+<div class="a-empathy">
+  <div class="a-empathy__q a-empathy__q--says"><span class="mono">Says</span><ul><li>Why is my BP still high?</li><li>What do these scores mean?</li><li>Is this supplement safe?</li><li>“Let's start a statin”</li><li>Can my doctors work together?</li><li>I need a plan that fits my week</li><li>Is it stress or my diet?</li><li>Who can I see near me?</li></ul></div>
+  <div class="a-empathy__q a-empathy__q--thinks"><span class="mono">Thinks</span><ul><li>Am I doing this right?</li><li>Do I really need statins?</li><li>Who should I trust?</li><li>Is this worth the money?</li><li>Why is my BP up today?</li><li>There must be a root cause</li><li>What am I missing?</li><li>I don't want more pills</li></ul></div>
+  <div class="a-empathy__q a-empathy__q--does"><span class="mono">Does</span><ul><li>Checks Oura every morning</li><li>Asks ChatGPT about symptoms</li><li>Meal-preps heart-healthy</li><li>Listens to health podcasts</li><li>Buys supplements online</li><li>Logs her BP readings</li><li>Googles doctors nearby</li><li>Works through lunch</li></ul></div>
+  <div class="a-empathy__q a-empathy__q--feels"><span class="mono">Feels</span><ul><li>Overwhelmed</li><li>Dismissed</li><li>Anxious</li><li>Hopeful</li><li>Curious</li><li>Unsure who to trust</li><li>Frustrated</li><li>Motivated</li></ul></div>
+  <div class="a-empathy__c"><b>Maya</b><span class="mono">Persona 01</span></div>
 </div>
 </div></div>
 </div>
@@ -193,10 +214,10 @@ People get scores and charts, but not what they mean, what to do next, or how to
 <h2 id="insights">What real users <span class="dim">taught me.</span></h2>
 
 <div class="a-insights">
-  <div class="a-insight"><span class="mono">01</span><h4>People mix care, and their doctors don't always agree.</h4><blockquote>“I'm open to any kind of practitioner that will improve my health.”<cite>Vera</cite></blockquote></div>
-  <div class="a-insight"><span class="mono">02</span><h4>Data needs context before people trust it.</h4><blockquote>“There are some markers here that the doctor will not request if you didn't mention it.”<cite>Vera</cite></blockquote></div>
-  <div class="a-insight"><span class="mono">03</span><h4>Accountability keeps people coming back.</h4><blockquote>“The most important thing I can add is the push. A daily push.”<cite>Rennie</cite></blockquote></div>
-  <div class="a-insight"><span class="mono">04</span><h4>Finding a provider needs trust signals.</h4><blockquote>“How do I know that that doctor or that practitioner is actually good?”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Vera</div><span class="mono">01</span><h4>People mix care, and their doctors don't always agree.</h4><blockquote>“I'm open to any kind of practitioner that will improve my health.”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Vera</div><span class="mono">02</span><h4>Data needs context before people trust it.</h4><blockquote>“There are some markers here that the doctor will not request if you didn't mention it.”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Rennie</div><span class="mono">03</span><h4>Accountability keeps people coming back.</h4><blockquote>“The most important thing I can add is the push. A daily push.”<cite>Rennie</cite></blockquote></div>
+  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Vera</div><span class="mono">04</span><h4>Finding a provider needs trust signals.</h4><blockquote>“How do I know that that doctor or that practitioner is actually good?”<cite>Vera</cite></blockquote></div>
 </div>
 
 <h2 id="features">Four core features. <span class="dim">Everything else can wait.</span></h2>
