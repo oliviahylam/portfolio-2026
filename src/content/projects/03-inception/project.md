@@ -19,6 +19,7 @@ parts:
   - { label: Overview, anchor: the-idea }
   - { label: Notable elements, anchor: notable-elements }
   - { label: Code, anchor: under-the-hood }
+deliverables: "An interactive web screenplay, designed and coded"
 ---
 
 Inception is an interactive, immersive screenplay experience that reimagines storytelling through expressive typography and creative front-end design. Built with HTML, CSS and JavaScript, each page represents a different “dream layer” from the film, using custom type treatments and motion to mirror the tone and storyline of each scene.

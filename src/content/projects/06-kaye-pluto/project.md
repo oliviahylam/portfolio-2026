@@ -13,6 +13,7 @@ client: Kaye Pluto
 timeline: Ongoing WIP
 tools: [Adobe Illustrator, Adobe Photoshop, Procreate]
 skills: [Branding, Creative direction, Art direction, Styling, Photography, Photo editing, Graphic design, Illustration]
+deliverables: "Album cover, photoshoots and visual identity"
 ---
 
 This project focused on the creative direction and branding of an emerging Spotify artist. I designed the album cover, led photoshoots, and developed a cohesive visual identity that reflected both the artist’s sound and personality.

@@ -20,6 +20,7 @@ parts:
   - { label: Development, anchor: design-development }
   - { label: Final designs, anchor: final-designs }
   - { label: Reflection, anchor: reflection }
+deliverables: "Editorial platform for desktop and mobile, with a style guide and components"
 ---
 
 Styled is an editorial platform that explores the intersection of technology and culture in the modern digital age through the lens of fashion. The website examines how algorithms, AI and media systems shape our perception of style and taste: how what we wear, like and share is increasingly influenced by digital curation rather than individual choice.

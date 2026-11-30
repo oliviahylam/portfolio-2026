@@ -31,6 +31,9 @@ parts:
   - { label: High fidelity, anchor: high-fidelity-wireframes }
   - { label: Launch, anchor: officially-launched-design }
   - { label: Impact, anchor: impact--outcome }
+deliverables: "Gambit Mode user flows, wireframes, high-fidelity screens and UI assets"
+extraFacts:
+  - { label: Context, value: "Internship at Animoca Brands" }
 ---
 
 During my internship at Animoca Brands, I was tasked with designing and integrating a new gameplay feature called **Gambit Mode** — a token-based competitive system that allows players to place buy-ins and compete for higher-stake rewards. My goal was to design a frictionless, intuitive experience that simplified blockchain interactions while aligning with the product’s business objectives.

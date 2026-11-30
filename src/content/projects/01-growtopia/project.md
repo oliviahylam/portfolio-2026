@@ -27,6 +27,7 @@ parts:
   - { label: Features, anchor: key-implementation-features }
   - { label: Final product, anchor: final-product--special-game-features }
   - { label: Impact, anchor: impact--outcome }
+deliverables: "Brand and UI design, asset library and a deployed web app"
 ---
 
 ## Product glimpse

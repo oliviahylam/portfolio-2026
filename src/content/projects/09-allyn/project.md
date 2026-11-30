@@ -15,10 +15,8 @@ coverRatio: 1.778
 thumbVideo: /media/allyn/thumbnail.mp4
 thumbRatio: 1.778
 role: "AI Product Designer (solo): research, strategy, branding, UI, prototyping"
-timeline: "Sept – Nov 2026 [confirm]"
-extraFacts:
-  - { label: Context, value: "AI digital product design class, The New School" }
-  - { label: Deliverables, value: "Brand identity, UI design system, 25-screen high-fidelity prototype, visit brief PDF concept" }
+timeline: "3 months"
+deliverables: "Brand identity, UI design system, 25-screen high-fidelity prototype, campaign video"
 outcome: "Concept rated 4.9 / 5 by interviewees; 4 of 4 said they'd use it"
 industry: Health · Wearables · AI
 tools: [Figma, Claude, Zoom, Seedance, Nano Banana]

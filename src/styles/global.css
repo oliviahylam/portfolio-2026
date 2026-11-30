@@ -307,7 +307,7 @@ html[data-lens='brand'] .footer { border-top: 0; }
 .reflect__item { border: 1px solid var(--line); border-radius: 16px; padding: 24px; background: var(--surface); }
 .reflect__item h3 { margin: 10px 0 8px; font-size: 18px; font-weight: 500; }
 .reflect__item p { margin: 0; color: var(--muted); font-size: 15px; }
-.ed-tools { display: flex; flex-direction: column; gap: 12px; }
+.ed-tools { display: flex; flex-direction: column; gap: 20px; }
 
 /* ── Work grid (reference layout) ─────────────────────────── */
 .wrap--wide { max-width: 1760px; padding-inline: clamp(16px, 2.4vw, 36px); }
@@ -923,3 +923,5 @@ body:has(.theme-allyn) {
 .prose .c-person .asset-slot { flex: none; }
 .carousel__track { transition: height .35s ease; }
 .prose .asset-slot--video { aspect-ratio: 16 / 9; min-height: 0; }
+.ed-tools__row { display: flex; flex-direction: column; gap: 10px; }
+.ed-tools__row > .mono { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }

@@ -16,6 +16,7 @@ skills: [Typography, Bookbinding, Publication design, Illustration, Web design]
 parts:
   - { label: Book, anchor: book }
   - { label: Digital experience, anchor: digital-experience }
+deliverables: "Editorial book, illustrations and the Echoform digital platform"
 ---
 
 Silence is never truly silent. *Don’t Think of an Elephant* is an editorial book exploring how synesthesia shapes perception and memory. The title references the involuntary nature of synesthesia: just as being told not to think of an elephant immediately brings the image to mind, visual responses happen instinctively for people with synesthesia when listening to music.

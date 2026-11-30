@@ -42,6 +42,9 @@ parts:
   - { label: Statics, anchor: supporting-statics }
   - { label: Rollout, anchor: rollout }
   - { label: Outcome, anchor: outcome }
+deliverables: "A teaser, four 30-second episodes and four statics"
+extraFacts:
+  - { label: Context, value: "Intern capstone project at Silverside AI" }
 ---
 
 This project focused on creating a social campaign for M&M’S built around a real conversation happening online: the missing red M&M’S. As a team of four at Silverside AI, we used generative AI alongside creative direction and design to develop #MMysteries, a conspiracy series of 30-second episodes, each exploring a different theory about where the red M&M’S could have disappeared to, supported by an intro teaser (above) and four statics. The project was our intern capstone, with full creative control over the direction.

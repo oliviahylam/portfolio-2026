@@ -32,6 +32,7 @@ const projects = defineCollection({
       role: z.string().optional(),
       team: z.string().optional(),
       timeline: z.string().optional(),
+      deliverables: z.string().optional(),
       client: z.string().optional(),
       tools: z.array(z.string()).default([]),
       outcome: z.string().optional(),

@@ -13,6 +13,9 @@ role: "Brand Designer"
 client: "Danish Museum of Science and Technology (student project)"
 tools: [Adobe Photoshop, Adobe Illustrator, After Effects]
 skills: [Rebrand, Logo design, Colour systems, Poster design, Motion graphics]
+deliverables: "Logo, typeface, colour system, posters, tickets and applications"
+extraFacts:
+  - { label: Context, value: "Student project" }
 ---
 
 This project focused on the rebrand of Danmarks Tekniske Museum, the Danish Museum of Science and Technology. The museum welcomes a wide audience, from school groups to engineers, so the goal was to create an identity that reflected science and technology while still feeling approachable for every age.

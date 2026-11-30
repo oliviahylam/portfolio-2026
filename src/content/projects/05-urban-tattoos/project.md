@@ -15,6 +15,7 @@ role: "Editorial & Print Designer, Interaction, Web & AR Designer"
 tools: [Adobe InDesign, Adobe Photoshop, Figma, 8th Wall, After Effects]
 skills: [Typography, Bookbinding, Editorial print, Augmented reality, Figma prototyping]
 timeline: "4 weeks (2 print, 2 digital)"
+deliverables: "Coffee table book, website prototype and AR experience"
 ---
 
 Urban Tattoos translates the impermanent marks of city life into print. It is an editorial coffee table book that explores how design can preserve urban expression. Compiling stickers and wall fragments collected from across New York, the publication uses layered photography, typography and layout to reflect the texture, depth and impermanence of street culture.
