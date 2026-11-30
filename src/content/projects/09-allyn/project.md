@@ -269,8 +269,6 @@ parts:
 
 <h2 id="brand">Align → Attune → <span class="dim">Allyn.</span></h2>
 
-During her interview, Jillian suggested spelling it like *ally*: “It's like your health ally.”
-
 <div class="carousel" data-carousel data-label="Brand identity">
 <div class="carousel__track">
 <div class="carousel__slide"><div class="c-card"><span class="mono">Brand identity</span><div class="asset-slot">Placeholder · brand identity overview (logo, colours and type on one board)</div></div></div>
