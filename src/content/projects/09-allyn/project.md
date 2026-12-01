@@ -32,7 +32,9 @@ ai:
 parts:
   - { label: At a glance, anchor: glance }
   - { label: Problem, anchor: problem }
+  - { label: Gaps, anchor: gaps }
   - { label: Solution, anchor: solution }
+  - { label: Key features, anchor: features }
   - { label: Outcome, anchor: outcome }
   - { label: Research, anchor: problem-statement }
   - { label: People, anchor: people }
@@ -93,6 +95,29 @@ parts:
   <div class="a-band__item"><b>37%</b><span>of US adults use complementary approaches like acupuncture, yoga or meditation</span><small>NIH · NCCIH, 2022</small></div>
 </div>
 
+<h2 id="gaps">The gaps</h2>
+
+My research showed four places where wearable users are left on their own. No product I looked at closes all four.
+
+<div class="a-gaps">
+  <div class="a-gap"><span class="a-gap__n">01</span><h4>Data without meaning</h4><p>Trackers report scores but rarely explain them or say what to do next.</p><div class="a-gap__ev"><b>4 / 4</b><span>interviewees had moments where their tracker felt wrong</span></div></div>
+  <div class="a-gap"><span class="a-gap__n">02</span><h4>One-size-fits-all care</h4><p>Apps assume one way of healing, but most people mix approaches.</p><div class="a-gap__ev"><b>3 / 4</b><span>interviewees already mix Western, functional and Chinese medicine</span></div></div>
+  <div class="a-gap"><span class="a-gap__n">03</span><h4>No bridge to the doctor</h4><p>The data rarely makes it into the appointment, and checkups happen unprepared.</p><div class="a-gap__ev"><b>2 / 4</b><span>interviewees do no preparation before checkups</span></div></div>
+  <div class="a-gap"><span class="a-gap__n">04</span><h4>Finding care runs on referrals</h4><p>No tool matches people with nearby providers who practise the care they want.</p><div class="a-gap__ev"><b>4 / 4</b><span>found their doctors through referrals, not search</span></div></div>
+</div>
+
+<span class="mono a-label">Where competitors stop</span>
+
+<div class="a-table-wrap"><table class="c-mini-table">
+  <thead><tr><th></th><th>January AI</th><th>Oura</th><th>Superpower</th><th>Parsley</th><th>ChatGPT</th><th class="is-us">Allyn</th></tr></thead>
+  <tbody>
+    <tr><td>01 · Explains your data</td><td>✓</td><td>✓</td><td>✓</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
+    <tr><td>02 · Choose your care approach</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
+    <tr><td>03 · Prepares you for the doctor</td><td>—</td><td>—</td><td>✓</td><td>✓</td><td>—</td><td class="is-us">✓</td></tr>
+    <tr><td>04 · Finds providers nearby</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
+  </tbody>
+</table></div>
+
 <section class="a-statement a-statement--solution" id="solution">
   <span class="mono">The solution</span>
   <p class="a-statement__line">What if your wearable <span class="dim">came with an ally?</span></p>
@@ -105,14 +130,21 @@ parts:
 
 <div class="asset-slot asset-slot--video">Placeholder · Allyn campaign video</div>
 
-<div class="ai-two">
-  <div class="ai-two__col ai-two__col--process"><span class="ai-note__tag">AI in my process</span><h4>How I built it</h4><p>Claude for research synthesis and prototyping. Nano Banana and Seedance for the hero visuals. Figma for design and prototyping.</p></div>
-  <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
+
+
+<span class="mono a-label">How each feature closes a gap</span>
+
+<div class="a-closes">
+  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 02</span><h4>Personal pathway</h4></div><ul><li>Choose Western, functional, Eastern or holistic care, or a mix, then set a goal and a deadline.</li><li>A health profile adds conditions, medication and supplements, so advice has context.</li><li>An AI agent builds a plan of small weekly steps. It still works without a tracker, through a daily check-in.</li></ul><p class="a-close__res"><span class="mono">From research</span>3 / 4 interviewees mix care, and their doctors don’t always agree.</p></div>
+  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 01</span><h4>Insights + experiments</h4></div><ul><li>A morning push and a 30-second check-in start each day.</li><li>Insights lead with why, show your own numbers and end with sources.</li><li>Each insight becomes one 14-day experiment, compared against your own baseline.</li></ul><p class="a-close__res"><span class="mono">From research</span>All 4 had moments where their tracker felt wrong. Rennie: “The most important thing I can add is the push.”</p></div>
+  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 03</span><h4>Checkup prep</h4></div><ul><li>Questions adapt to your doctor type: Western, functional or Chinese medicine.</li><li>Tests are framed as questions to ask, never diagnoses, with space for your own concerns.</li><li>A one-page visit brief shares your trends by PDF or link. The doctor decides.</li></ul><p class="a-close__res"><span class="mono">From research</span>Vera: “There are some markers here that the doctor will not request if you didn’t mention it.”</p></div>
+  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 04</span><h4>Provider finder</h4></div><ul><li>Filter by care approach, provider type, distance, price and insurance.</li><li>A map ranks matches for your goal, with ratings, reviews and nearby blood test labs.</li><li>Book, add it to your calendar and rate the visit after. Telehealth if nothing is nearby.</li></ul><p class="a-close__res"><span class="mono">From research</span>Vera: “How do I know that that doctor or that practitioner is actually good?”</p></div>
+  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Works across all four</span><h4>Ask Allyn</h4></div><ul><li>Ask about your health in your own words, by typing or hold-to-speak.</li><li>Answers use your connected wearables and show what they are based on, for example “Oura Ring + Fitbit · last 14 days”.</li><li>Never gives dosing advice, and points back to your doctor when it matters.</li></ul><p class="a-close__res"><span class="mono">From research</span>Vera wanted to ask questions about her own data.</p></div>
 </div>
 
-<h2 id="features">Four core features, <span class="dim">one clear next step.</span></h2>
+<h2 id="features">Key features <span class="dim">&amp; screens.</span></h2>
 
-<span class="mono a-label" id="prototype">Prototype · key features</span>
+<span class="mono a-label" id="prototype">From the prototype</span>
 
 <div class="feature-vid feature-vid--phone">
   <figure><video src="/media/allyn/proto-onboarding.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Personal pathway"></video></figure>
@@ -291,28 +323,40 @@ parts:
   <span class="a-matrix__chip" style="left:68%;top:28%">Provider finder</span>
 </div>
 
-<div class="even-row">
-  <figure style="--ar:1.667"><img src="/media/allyn/user-flow.webp" width="1600" height="960" alt="User flow: goal-first" loading="lazy" /><figcaption><b>User flow · goal-first, works with or without a tracker</b></figcaption></figure>
-</div>
+<figure class="a-flow-wrap">
+<span class="mono">User flow · goal-first</span>
+<svg class="a-flow" viewBox="0 0 1180 790" role="img" aria-label="User flow, goal-first: download, welcome, choose care approach, set a goal, connect a tracker or set up daily check-ins, AI builds a pathway, then Today leads to symptoms, insights, checkup prep and the care map, ending in booking a provider.">
+<defs><marker id="fa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" class="f-arrow"/></marker></defs>
+<rect x="30" y="34" width="120" height="52" rx="26" class="f-pill"/><text x="90" y="65" class="f-t f-t--inv">Download Allyn</text><rect x="180.0" y="32.0" width="140" height="56" rx="12" class="f-box"/><text x="250" y="57" class="f-t">Welcome</text><text x="250" y="74" class="f-s">sample insight</text><rect x="340.0" y="32.0" width="140" height="56" rx="12" class="f-box"/><text x="410" y="57" class="f-t">Care approach</text><text x="410" y="74" class="f-s">Western · functional</text><rect x="500.0" y="32.0" width="140" height="56" rx="12" class="f-box"/><text x="570" y="57" class="f-t">Set your goal</text><text x="570" y="74" class="f-s">sleep · heart · more</text><path d="M735 26 L801 60 L735 94 L669 60 Z" class="f-dia"/><text x="735" y="64" class="f-t">Have a tracker?</text><rect x="830.0" y="32.0" width="140" height="56" rx="12" class="f-box"/><text x="900" y="57" class="f-t">Connect tracker</text><text x="900" y="74" class="f-s">Oura · WHOOP · Fitbit</text><rect x="990.0" y="32.0" width="140" height="56" rx="12" class="f-box"/><text x="1060" y="57" class="f-t">Upload labs</text><text x="1060" y="74" class="f-s">optional · skip</text><rect x="665.0" y="162.0" width="140" height="56" rx="12" class="f-box"/><text x="735" y="187" class="f-t">Daily check-in</text><text x="735" y="204" class="f-s">energy · sleep</text><rect x="830.0" y="162.0" width="140" height="56" rx="12" class="f-box f-ai"/><text x="900" y="187" class="f-t">AI builds pathway</text><text x="900" y="204" class="f-s">approach + goal</text><rect x="990.0" y="162.0" width="140" height="56" rx="12" class="f-box f-ai"/><text x="1060" y="187" class="f-t">Today (home)</text><text x="1060" y="204" class="f-s">insight · one action</text><rect x="310.0" y="322.0" width="140" height="56" rx="12" class="f-box"/><text x="380" y="347" class="f-t">Log symptoms</text><text x="380" y="364" class="f-s">chips + severity</text><rect x="490.0" y="322.0" width="140" height="56" rx="12" class="f-box f-ai"/><text x="560" y="347" class="f-t">Insight detail</text><text x="560" y="364" class="f-s">why · evidence</text><rect x="670.0" y="322.0" width="140" height="56" rx="12" class="f-box f-ai"/><text x="740" y="347" class="f-t">Checkup prep</text><text x="740" y="364" class="f-s">what to ask</text><rect x="850.0" y="322.0" width="140" height="56" rx="12" class="f-box f-ai"/><text x="920" y="347" class="f-t">Care map</text><text x="920" y="364" class="f-s">by care approach</text><path d="M380 446 L446 480 L380 514 L314 480 Z" class="f-dia"/><text x="380" y="484" class="f-t">Red flag?</text><rect x="490.0" y="452.0" width="140" height="56" rx="12" class="f-box"/><text x="560" y="477" class="f-t">14-day experiment</text><text x="560" y="494" class="f-s">plan · daily tick</text><rect x="670.0" y="452.0" width="140" height="56" rx="12" class="f-box"/><text x="740" y="477" class="f-t">Visit brief</text><text x="740" y="494" class="f-s">PDF · share link</text><path d="M920 446 L986 480 L920 514 L854 480 Z" class="f-dia"/><text x="920" y="484" class="f-t">Match nearby?</text><rect x="140" y="454" width="120" height="52" rx="26" class="f-pill"/><text x="200" y="485" class="f-t f-t--inv">Back to Today</text><rect x="310.0" y="582.0" width="140" height="56" rx="12" class="f-box f-safe"/><text x="380" y="607" class="f-t">Seek care now</text><text x="380" y="624" class="f-s">call · directions</text><rect x="1020.0" y="452.0" width="140" height="56" rx="12" class="f-box"/><text x="1090" y="477" class="f-t">Telehealth</text><text x="1090" y="494" class="f-s">online by approach</text><rect x="850.0" y="582.0" width="140" height="56" rx="12" class="f-box"/><text x="920" y="607" class="f-t">Provider detail</text><text x="920" y="624" class="f-s">approach · distance</text><rect x="860" y="704" width="120" height="52" rx="26" class="f-pill"/><text x="920" y="735" class="f-t f-t--inv">Book or save</text><path d="M150 60 L180.0 60" class="f-l" marker-end="url(#fa)"/><path d="M320.0 60 L340.0 60" class="f-l" marker-end="url(#fa)"/><path d="M480.0 60 L500.0 60" class="f-l" marker-end="url(#fa)"/><path d="M640.0 60 L669 60" class="f-l" marker-end="url(#fa)"/><path d="M801 60 L830.0 60" class="f-l" marker-end="url(#fa)"/><text x="812" y="52" class="f-y">YES</text><path d="M970.0 60 L990.0 60" class="f-l" marker-end="url(#fa)"/><path d="M735 94 L735 162" class="f-l" marker-end="url(#fa)"/><text x="745" y="120" class="f-y">NO</text><path d="M805.0 190 L830.0 190" class="f-l" marker-end="url(#fa)"/><path d="M1060 88 L1060 124 L900 124 L900 162" class="f-l" marker-end="url(#fa)"/><path d="M970.0 190 L990.0 190" class="f-l" marker-end="url(#fa)"/><path d="M1060 218 L1060 270 L380 270" class="f-l"/><text x="1050" y="262" class="f-y" text-anchor="end">FROM TODAY</text><path d="M380 270 L380 322" class="f-l" marker-end="url(#fa)"/><path d="M560 270 L560 322" class="f-l" marker-end="url(#fa)"/><path d="M740 270 L740 322" class="f-l" marker-end="url(#fa)"/><path d="M920 270 L920 322" class="f-l" marker-end="url(#fa)"/><path d="M380 378 L380 446" class="f-l" marker-end="url(#fa)"/><path d="M560 378 L560 452" class="f-l" marker-end="url(#fa)"/><path d="M740 378 L740 452" class="f-l" marker-end="url(#fa)"/><path d="M920 378 L920 446" class="f-l" marker-end="url(#fa)"/><path d="M314 480 L260 480" class="f-l" marker-end="url(#fa)"/><text x="292" y="472" class="f-y">NO</text><path d="M380 514 L380 582" class="f-l" marker-end="url(#fa)"/><text x="390" y="538" class="f-y">YES</text><path d="M986 480 L1020.0 480" class="f-l" marker-end="url(#fa)"/><text x="1000" y="472" class="f-y">NO</text><path d="M920 514 L920 582" class="f-l" marker-end="url(#fa)"/><text x="930" y="538" class="f-y">YES</text><path d="M920 638 L920 704" class="f-l" marker-end="url(#fa)"/>
+<text x="40" y="610" class="f-k">WHY GOAL-FIRST</text>
+<text x="40" y="632" class="f-n">Personal from the first screen, and still</text>
+<text x="40" y="652" class="f-n">works without a tracker. Fits Maya and Kevin.</text>
+<rect x="40" y="692" width="18" height="18" rx="5" class="f-box"/><text x="66" y="705" class="f-lg">Screen</text><rect x="150" y="692" width="18" height="18" rx="5" class="f-box f-ai"/><text x="176" y="705" class="f-lg">AI agent</text><path d="M269 692 L278 701 L269 710 L260 701 Z" class="f-dia"/><text x="286" y="705" class="f-lg">Decision</text><rect x="370" y="692" width="18" height="18" rx="5" class="f-box f-safe"/><text x="396" y="705" class="f-lg">Safety</text>
+</svg>
+</figure>
 
 <h2 id="testing">Testing reshaped <span class="dim">the product.</span></h2>
 
 <div class="a-bignum"><b>11</b><span>changes from testing mid-fidelity wireframes with all four interviewees</span></div>
 
-<div class="even-row">
-  <figure style="--ar:.46"><img src="/media/allyn/midfi-wearables.webp" width="440" height="956" alt="Wearables: mid-fidelity before testing" loading="lazy" /><figcaption><b>Before</b>Wearables · mid-fi</figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-wearables.webp" width="393" height="852" alt="Wearables: after testing" loading="lazy" /><figcaption><b>After</b>Wearables · v3</figcaption></figure>
-  <figure style="--ar:.46"><img src="/media/allyn/midfi-what-to-ask.webp" width="440" height="956" alt="What to ask: mid-fidelity before testing" loading="lazy" /><figcaption><b>Before</b>What to ask · mid-fi</figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-what-to-ask.webp" width="393" height="852" alt="What to ask: after testing" loading="lazy" /><figcaption><b>After</b>What to ask · v3</figcaption></figure>
-  <figure style="--ar:.46"><img src="/media/allyn/midfi-provider.webp" width="440" height="956" alt="Provider: mid-fidelity before testing" loading="lazy" /><figcaption><b>Before</b>Provider · mid-fi</figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-provider.webp" width="393" height="852" alt="Provider: after testing" loading="lazy" /><figcaption><b>After</b>Provider · v3</figcaption></figure>
+<div class="a-iter">
+  <div class="a-iter__text"><span class="mono">01 · Personal pathway</span><h3>Make setup feel personal in under a minute, and respect every way of healing.</h3><span class="a-iter__k mono">How I redesigned it</span><ul><li>Tiles gained icons and one-line descriptions, and became multi-select with a free-text or voice option.</li><li>Added a health profile step for conditions and medication, after interviewees said trackers lack context.</li><li>The wearables wheel became multi-select, since 3 of 4 interviewees use two or more devices.</li></ul></div>
+  <div class="a-iter__screens"><figure><img src="/media/allyn/mid-onboard-approach.webp" width="704" height="1530" alt="Care approach: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Care approach</figcaption></figure><figure><img src="/media/allyn/screen-care-approach.webp" width="393" height="852" alt="Care approach: final" loading="lazy" /><figcaption><b>Final</b>Care approach</figcaption></figure><figure><img src="/media/allyn/mid-onboard-wearables.webp" width="704" height="1530" alt="Wearables: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Wearables</figcaption></figure><figure><img src="/media/allyn/screen-wearables.webp" width="393" height="852" alt="Wearables: final" loading="lazy" /><figcaption><b>Final</b>Wearables</figcaption></figure></div>
 </div>
 
-<div class="card-grid card-grid--4">
-  <div class="info-card"><h4>Mixed care</h4><p>Questions adapt to your doctor type.</p></div>
-  <div class="info-card"><h4>Context</h4><p>A health profile for conditions and medications.</p></div>
-  <div class="info-card"><h4>Accountability</h4><p>A morning push and Ask Allyn chat.</p></div>
-  <div class="info-card"><h4>Trust</h4><p>Ratings, price and insurance on every provider.</p></div>
+<div class="a-iter">
+  <div class="a-iter__text"><span class="mono">02 · Insights + experiments</span><h3>Replace the dashboard with one clear next step, and make the data feel trustworthy.</h3><span class="a-iter__k mono">How I redesigned it</span><ul><li>Added a morning push and a daily check-in, after Rennie called the daily push the most important feature.</li><li>Insights now compare your own numbers, lead with why, add a “your approach” note and end with sources.</li><li>The action became a clear 14-day experiment, with progress shown as a pixel ring.</li></ul></div>
+  <div class="a-iter__screens"><figure><img src="/media/allyn/mid-today.webp" width="704" height="1530" alt="Today: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Today</figcaption></figure><figure><img src="/media/allyn/screen-today.webp" width="393" height="852" alt="Today: final" loading="lazy" /><figcaption><b>Final</b>Today</figcaption></figure><figure><img src="/media/allyn/mid-insight.webp" width="704" height="1530" alt="Insight: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Insight</figcaption></figure><figure><img src="/media/allyn/screen-insight.webp" width="393" height="852" alt="Insight: final" loading="lazy" /><figcaption><b>Final</b>Insight</figcaption></figure></div>
+</div>
+
+<div class="a-iter">
+  <div class="a-iter__text"><span class="mono">03 · Checkup prep</span><h3>Help people walk in prepared, without feeling like they are diagnosing themselves.</h3><span class="a-iter__k mono">How I redesigned it</span><ul><li>Questions now adapt to doctor type, after Jillian pointed out a Western doctor would push back on functional advice.</li><li>Added an “other concerns” box for anything the data does not show.</li><li>The brief shows trends as small charts and shares by PDF or link, with “your doctor decides” on every page.</li></ul></div>
+  <div class="a-iter__screens"><figure><img src="/media/allyn/mid-whattoask.webp" width="704" height="1530" alt="What to ask: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>What to ask</figcaption></figure><figure><img src="/media/allyn/screen-what-to-ask.webp" width="393" height="852" alt="What to ask: final" loading="lazy" /><figcaption><b>Final</b>What to ask</figcaption></figure><figure><img src="/media/allyn/mid-brief.webp" width="704" height="1530" alt="Visit brief: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Visit brief</figcaption></figure><figure><img src="/media/allyn/screen-visit-brief.webp" width="393" height="852" alt="Visit brief: final" loading="lazy" /><figcaption><b>Final</b>Visit brief</figcaption></figure></div>
+</div>
+
+<div class="a-iter">
+  <div class="a-iter__text"><span class="mono">04 · Provider finder</span><h3>Help people trust a provider they found without a referral.</h3><span class="a-iter__k mono">How I redesigned it</span><ul><li>Added ratings, reviews, price and insurance to every match, because people rely on referrals.</li><li>A “suggested for your goal” match score ranks results, with blood test labs and physio filters added.</li><li>Booking now adds the visit to your calendar and asks you to rate it afterwards.</li></ul></div>
+  <div class="a-iter__screens"><figure><img src="/media/allyn/mid-map.webp" width="704" height="1530" alt="Care map: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Care map</figcaption></figure><figure><img src="/media/allyn/screen-care-map.webp" width="393" height="852" alt="Care map: final" loading="lazy" /><figcaption><b>Final</b>Care map</figcaption></figure><figure><img src="/media/allyn/mid-provider.webp" width="704" height="1530" alt="Provider profile: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Provider profile</figcaption></figure><figure><img src="/media/allyn/screen-provider.webp" width="393" height="852" alt="Provider profile: final" loading="lazy" /><figcaption><b>Final</b>Provider profile</figcaption></figure></div>
 </div>
 
 <h2 id="brand">Align → Attune → <span class="dim">Allyn.</span></h2>
@@ -416,13 +460,18 @@ Speculative concepts for smart glasses and mixed reality, following Kevin and Ma
 
 <div class="carousel" data-carousel data-label="Glasses & XR concepts">
 <div class="carousel__track">
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-walk.webp" width="1280" height="800" alt="Walking to your appointment" loading="lazy" /><figcaption><b class="c-cap-t">Walking to your appointment</b><span class="c-cap-d">A ground arrow and one small card guide Kevin to the clinic.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-morning.webp" width="1280" height="800" alt="Morning push" loading="lazy" /><figcaption><b class="c-cap-t">Morning push</b><span class="c-cap-d">The phone’s morning push cut to one number, one line and one action.</span></figcaption></figure></div>
 <div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-cafe.webp" width="1280" height="800" alt="Café nudge" loading="lazy" /><figcaption><b class="c-cap-t">Café nudge</b><span class="c-cap-d">One gentle reason at the right moment, at most one nudge a day.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-voice.webp" width="1280" height="800" alt="“Hey Allyn” voice" loading="lazy" /><figcaption><b class="c-cap-t">“Hey Allyn” voice</b><span class="c-cap-d">Hands-free questions; answers stay to two lines and the detail goes to the phone.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-workout.webp" width="1280" height="800" alt="Mid-workout check" loading="lazy" /><figcaption><b class="c-cap-t">Mid-workout check</b><span class="c-cap-d">Heart-rate zones and hydration reminders, calm and never alarming.</span></figcaption></figure></div>
 <div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-visit.webp" width="1280" height="800" alt="Visit mode at the doctor" loading="lazy" /><figcaption><b class="c-cap-t">Visit mode at the doctor</b><span class="c-cap-d">Maya’s brief stays small and private in her eyeline.</span></figcaption></figure></div>
+<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">A · Smart glasses</span><img src="/media/allyn/xr-walk.webp" width="1280" height="800" alt="Walking to your appointment" loading="lazy" /><figcaption><b class="c-cap-t">Walking to your appointment</b><span class="c-cap-d">A ground arrow and one small card guide Kevin to the clinic.</span></figcaption></figure></div>
 <div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">B · Mixed reality</span><img src="/media/allyn/xr-spatial.webp" width="1280" height="800" alt="Spatial home" loading="lazy" /><figcaption><b class="c-cap-t">Spatial home</b><span class="c-cap-d">Phone tabs become floating panels you place around the room.</span></figcaption></figure></div>
 <div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">B · Mixed reality</span><img src="/media/allyn/xr-telehealth.webp" width="1280" height="800" alt="Telehealth with your brief" loading="lazy" /><figcaption><b class="c-cap-t">Telehealth with your brief</b><span class="c-cap-d">The brief sits beside the doctor’s video in one shared view.</span></figcaption></figure></div>
 <div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">B · VR</span><img src="/media/allyn/xr-winddown.webp" width="1280" height="800" alt="Immersive wind-down" loading="lazy" /><figcaption><b class="c-cap-t">Immersive wind-down</b><span class="c-cap-d">A guided breath before bed, compared against nights without it.</span></figcaption></figure></div>
 </div>
+</div>
+
 </div>
 
 <div class="carousel" data-carousel data-label="Design elements for glasses">
@@ -458,6 +507,10 @@ How one reading becomes something you can act on:
 
 I used different AI tools for different jobs, checked every output, and kept the design decisions with me.
 
+<div class="ai-two">
+  <div class="ai-two__col ai-two__col--process"><span class="ai-note__tag">AI in my process</span><h4>How I built it</h4><p>Claude for research synthesis and prototyping. Nano Banana and Seedance for the hero visuals. Figma for design and prototyping.</p></div>
+  <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
+</div>
 <div class="a-tools">
   <div class="a-tool"><img src="/tools/claude.svg" alt="" width="40" height="40" /><div><b>Claude <span class="a-tool__tag">Research &amp; prototyping</span></b><p>Synthesising the survey and interviews into clear patterns, and supporting prototyping from mid-fidelity to v3.</p></div></div>
   <div class="a-tool"><img src="/tools/figma.svg" alt="" width="40" height="40" /><div><b>Figma <span class="a-tool__tag">Design &amp; prototyping</span></b><p>Design, prototyping and variables for the UI system, plus Figma Slides for the start-up deck.</p></div></div>
