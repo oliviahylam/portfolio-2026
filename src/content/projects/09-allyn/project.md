@@ -139,7 +139,7 @@ parts:
   <div class="feature-vid__text"><span class="mono">AI · Ask Allyn</span><h3>Answers from your own data</h3><p>Ask anything about your health and Allyn answers using your connected wearables, showing what each answer is based on, for example “Oura Ring + Fitbit · last 14 days”.</p></div>
 </div>
 
-<p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?node-id=267-360&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=239%3A251&page-id=183%3A1229" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
+<p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?page-id=183%3A1229&amp;node-id=267-360&amp;viewport=132%2C-2880%2C0.33&amp;t=NqJ1yP21BvQuCjeg-8&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=267%3A360&amp;show-proto-sidebar=1&amp;hide-ui=1" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
 </div>
 
 <h2 id="outcome">The outcome</h2>
