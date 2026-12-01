@@ -345,7 +345,12 @@ parts:
 
 <span class="mono a-label" id="prototype">Prototype walkthrough</span>
 
-<div class="asset-slot">Placeholder · full prototype walkthrough video, onboarding to booking</div>
+<div class="a-features a-protos">
+  <div class="a-feature"><video src="/media/allyn/proto-onboarding.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Onboarding"></video><span class="mono">01</span><b>Onboarding</b><span>Pick your care approach, goals and wearables.</span></div>
+  <div class="a-feature"><video src="/media/allyn/proto-insights.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Insights"></video><span class="mono">02</span><b>Insights</b><span>Morning push, check-in, Today and your pathway.</span></div>
+  <div class="a-feature"><video src="/media/allyn/proto-prep.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Checkup prep"></video><span class="mono">03</span><b>Checkup prep</b><span>What to ask, then a one-page brief to share.</span></div>
+  <div class="a-feature"><video src="/media/allyn/proto-provider.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Provider finder"></video><span class="mono">04</span><b>Provider finder</b><span>Filter, compare on the map, then book.</span></div>
+</div>
 
 <p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?node-id=267-360&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=239%3A251&page-id=183%3A1229" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
 
@@ -416,6 +421,11 @@ Speculative concepts for smart glasses and mixed reality, following Kevin and Ma
 </div>
 
 <h2 id="designing-for-ai">Show the evidence. <span class="dim">The doctor decides.</span></h2>
+
+<div class="feature-vid feature-vid--phone">
+  <figure><video src="/media/allyn/proto-ask-allyn.mp4" autoplay muted loop playsinline data-expand aria-label="Ask Allyn AI chat"></video></figure>
+  <div class="feature-vid__text"><span class="mono">AI in the product · Ask Allyn</span><h3>Answers from your own data</h3><p>Ask Allyn answers using your connected wearables, and shows what each answer is based on, for example “Oura Ring + Fitbit · last 14 days”, so people can see where it comes from.</p></div>
+</div>
 
 How one reading becomes something you can act on:
 

@@ -972,3 +972,9 @@ body:has(.theme-allyn) {
 @media (max-width: 760px) { .prose .a-band { grid-template-columns: 1fr; } .a-band__item { border-left: 0; border-top: 1px solid rgba(201, 214, 250, .14); padding-left: var(--gutter) !important; } .a-band__item:first-child { border-top: 0; } }
 .prose .a-statement--solution { margin-top: 2em; margin-bottom: 1.2em; }
 .prose .a-statement .a-lead--wide { margin: 0; max-width: 34ch; color: rgba(255,255,255,.75); }
+.a-feature video { width: 100%; aspect-ratio: 1 / 2; height: auto; object-fit: cover; border-radius: 20px; background: #000; display: block; }
+.prose .a-protos { margin-top: 1em; }
+.feature-vid--phone video { width: min(300px, 100%); aspect-ratio: 1 / 2; height: auto; border-radius: 24px; background: #000; }
+.prose .feature-vid--phone video { height: auto; width: min(300px, 70vw); aspect-ratio: 1 / 2; }
+.prose .feature-vid--phone { width: min(860px, calc(100vw - 2 * var(--gutter))); }
+.prose .feature-vid--phone .feature-vid__text h3 { line-height: 1.1; }
