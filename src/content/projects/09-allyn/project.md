@@ -87,15 +87,19 @@ parts:
   <div class="asset-slot asset-slot--video">Placeholder · wearables visual: Oura, WHOOP, Apple Watch and Fitbit, with their scores floating around</div>
 </section>
 
-<div class="a-stats">
-  <div class="a-stat"><b>3 / 4</b><span>already mix Western, functional and Chinese medicine</span></div>
-  <div class="a-stat"><b>4 / 4</b><span>found their doctors through referrals, not search</span></div>
-  <div class="a-stat"><b>2 / 4</b><span>do no preparation before checkups</span></div>
+<div class="a-band" aria-label="The problem in numbers">
+  <div class="a-band__item"><b>41%</b><span>of US adults now use a wearable to track their health</span><small>Yale School of Medicine · HINTS, 2024</small></div>
+  <div class="a-band__item"><b>27%</b><span>have ever shared that data with a doctor, though 78% say they would</span><small>JMIR · HINTS 6, 2022</small></div>
+  <div class="a-band__item"><b>37%</b><span>of US adults use complementary approaches like acupuncture, yoga or meditation</span><small>NIH · NCCIH, 2022</small></div>
 </div>
 
-<h2 id="solution">What if your wearable <span class="dim">came with an ally?</span></h2>
+<section class="a-statement a-statement--solution" id="solution">
+  <span class="mono">The solution</span>
+  <p class="a-statement__line">What if your wearable <span class="dim">came with an ally?</span></p>
+  <p class="a-lead a-lead--wide">Allyn is an AI health ally for any wearable. It explains your data in plain words, builds a pathway around how you choose to heal, and walks you into your doctor's office prepared.</p>
+</section>
 
-<p class="a-lead">Allyn is an AI health ally for any wearable. It explains your data in plain words, builds a pathway around how you choose to heal, and walks you into your doctor's office prepared.</p>
+
 
 <span class="mono a-label" id="campaign">Campaign video</span>
 
