@@ -32,20 +32,20 @@ ai:
 parts:
   - { label: At a glance, anchor: glance }
   - { label: Problem, anchor: problem }
-  - { label: Who · what · why, anchor: who-what-why }
-  - { label: 5 whys, anchor: five-whys }
-  - { label: Research, anchor: research }
+  - { label: Solution, anchor: solution }
+  - { label: Outcome, anchor: outcome }
+  - { label: Research, anchor: problem-statement }
   - { label: People, anchor: people }
   - { label: Insights, anchor: insights }
-  - { label: Features, anchor: features }
+  - { label: Priorities, anchor: priorities }
   - { label: Testing, anchor: testing }
   - { label: Brand, anchor: brand }
   - { label: Product, anchor: product }
   - { label: Beyond the phone, anchor: beyond-the-phone }
   - { label: Designing for AI, anchor: designing-for-ai }
-  - { label: Outcome, anchor: outcome }
+  - { label: AI workflow, anchor: ai-workflow }
+  - { label: Next, anchor: next }
 ---
-
 <h2 id="glance">At a glance</h2>
 
 <div class="carousel" data-carousel data-label="Allyn in 5 slides">
@@ -81,6 +81,22 @@ parts:
 </div>
 </div>
 
+<section class="a-statement" id="problem">
+  <span class="mono">The problem</span>
+  <p class="a-statement__line">Wearables collect everything. <span class="dim">Nobody explains it.</span></p>
+  <div class="asset-slot asset-slot--video">Placeholder · wearables visual: Oura, WHOOP, Apple Watch and Fitbit, with their scores floating around</div>
+</section>
+
+<div class="a-stats">
+  <div class="a-stat"><b>3 / 4</b><span>already mix Western, functional and Chinese medicine</span></div>
+  <div class="a-stat"><b>4 / 4</b><span>found their doctors through referrals, not search</span></div>
+  <div class="a-stat"><b>2 / 4</b><span>do no preparation before checkups</span></div>
+</div>
+
+<h2 id="solution">What if your wearable <span class="dim">came with an ally?</span></h2>
+
+<p class="a-lead">Allyn is an AI health ally for any wearable. It explains your data in plain words, builds a pathway around how you choose to heal, and walks you into your doctor's office prepared.</p>
+
 <span class="mono a-label" id="campaign">Campaign video</span>
 
 <div class="asset-slot asset-slot--video">Placeholder · Allyn campaign video</div>
@@ -90,13 +106,24 @@ parts:
   <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
 </div>
 
-<section class="a-statement" id="problem">
-  <span class="mono">The problem</span>
-  <p class="a-statement__line">Wearables collect everything. <span class="dim">Nobody explains it.</span></p>
-  <div class="asset-slot asset-slot--video">Placeholder · wearables visual: Oura, WHOOP, Apple Watch and Fitbit, with their scores floating around</div>
-</section>
+<h2 id="features">Four core features, <span class="dim">one clear next step.</span></h2>
 
-<h2 id="problem-statement">Problem statement</h2>
+<div class="a-features">
+  <div class="a-feature"><img src="/media/allyn/screen-pathway.webp" width="393" height="852" alt="Pathway tab" loading="lazy" /><span class="mono">01</span><b>Personal pathway</b><span>An AI agent builds your plan from your care approach and goals.</span></div>
+  <div class="a-feature"><img src="/media/allyn/screen-today.webp" width="393" height="852" alt="Today screen with insight" loading="lazy" /><span class="mono">02</span><b>Insights + experiments</b><span>Your data in plain words, with one small action to test.</span></div>
+  <div class="a-feature"><img src="/media/allyn/screen-visit-brief.webp" width="393" height="852" alt="Visit brief" loading="lazy" /><span class="mono">03</span><b>Checkup prep</b><span>What to ask, plus a one-page visit brief.</span></div>
+  <div class="a-feature"><img src="/media/allyn/screen-care-map.webp" width="393" height="852" alt="Care map" loading="lazy" /><span class="mono">04</span><b>Provider finder</b><span>Providers that match your goal and care approach.</span></div>
+</div>
+
+<h2 id="outcome">The outcome</h2>
+
+<div class="a-stats">
+  <div class="a-stat"><b>4.9/5</b><span>concept rating from interviewees</span></div>
+  <div class="a-stat"><b>4 / 4</b><span>said they'd use it</span></div>
+  <div class="a-stat"><b>11</b><span>changes from testing</span></div>
+</div>
+
+<h2 id="problem-statement">Discovery <span class="dim">and research.</span></h2>
 
 <p class="a-lead">Wearables collect huge amounts of data, but most people don't know what it means, what to do about it, or how to bring it to their doctor. Existing apps report numbers but ignore <em>how</em> someone wants to heal, so health decisions end up scattered across devices, doctors and Google.</p>
 
@@ -221,14 +248,7 @@ parts:
   <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Vera</div><span class="mono">04</span><h4>Finding a provider needs trust signals.</h4><blockquote>“How do I know that that doctor or that practitioner is actually good?”<cite>Vera</cite></blockquote></div>
 </div>
 
-<h2 id="features">Four core features. <span class="dim">Everything else can wait.</span></h2>
-
-<div class="a-features">
-  <div class="a-feature"><img src="/media/allyn/screen-pathway.webp" width="393" height="852" alt="Pathway tab" loading="lazy" /><span class="mono">01</span><b>Personal pathway</b><span>An AI agent builds your plan from your care approach and goals.</span></div>
-  <div class="a-feature"><img src="/media/allyn/screen-today.webp" width="393" height="852" alt="Today screen with insight" loading="lazy" /><span class="mono">02</span><b>Insights + experiments</b><span>Your data in plain words, with one small action to test.</span></div>
-  <div class="a-feature"><img src="/media/allyn/screen-visit-brief.webp" width="393" height="852" alt="Visit brief" loading="lazy" /><span class="mono">03</span><b>Checkup prep</b><span>What to ask, plus a one-page visit brief.</span></div>
-  <div class="a-feature"><img src="/media/allyn/screen-care-map.webp" width="393" height="852" alt="Care map" loading="lazy" /><span class="mono">04</span><b>Provider finder</b><span>Providers that match your goal and care approach.</span></div>
-</div>
+<h2 id="priorities">From insights <span class="dim">to priorities.</span></h2>
 
 <span class="mono a-label">Impact vs effort · how I chose the four</span>
 
@@ -409,13 +429,19 @@ How one reading becomes something you can act on:
   <div class="info-card"><h4>Human limits</h4><p>Data access, privacy and trust need partnerships and people.</p></div>
 </div>
 
-<h2 id="outcome">4.9 out of 5. <span class="dim">And what comes next.</span></h2>
+<h2 id="ai-workflow">Designing with AI <span class="dim">as a creative partner.</span></h2>
 
-<div class="a-stats">
-  <div class="a-stat"><b>4.9/5</b><span>concept rating from interviewees</span></div>
-  <div class="a-stat"><b>4 / 4</b><span>said they'd use it</span></div>
-  <div class="a-stat"><b>11</b><span>changes from testing</span></div>
+I used different AI tools for different jobs, checked every output, and kept the design decisions with me.
+
+<div class="a-tools">
+  <div class="a-tool"><img src="/tools/claude.svg" alt="" width="40" height="40" /><div><b>Claude <span class="a-tool__tag">Research &amp; prototyping</span></b><p>Synthesising the survey and interviews into clear patterns, and supporting prototyping from mid-fidelity to v3.</p></div></div>
+  <div class="a-tool"><img src="/tools/figma.svg" alt="" width="40" height="40" /><div><b>Figma <span class="a-tool__tag">Design &amp; prototyping</span></b><p>Design, prototyping and variables for the UI system, plus Figma Slides for the start-up deck.</p></div></div>
+  <div class="a-tool"><img src="/tools/nano-banana.svg" alt="" width="40" height="40" /><div><b>Nano Banana <span class="a-tool__tag">Image generation</span></b><p>Staging the screens as floating devices for the hero visuals.</p></div></div>
+  <div class="a-tool"><img src="/tools/seedance.svg" alt="" width="40" height="40" /><div><b>Seedance <span class="a-tool__tag">Video generation</span></b><p>Animating the hero mockup into the cover film.</p></div></div>
+  <div class="a-tool"><img src="/tools/zoom.svg" alt="" width="40" height="40" /><div><b>Zoom <span class="a-tool__tag">Interviews</span></b><p>Running the four in-depth interviews and mid-fidelity walkthroughs.</p></div></div>
 </div>
+
+<h2 id="next">What comes <span class="dim">next.</span></h2>
 
 <div class="card-grid card-grid--4">
   <div class="info-card"><h4>01</h4><p>Test the v3 prototype with users.</p></div>

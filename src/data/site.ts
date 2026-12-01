@@ -51,6 +51,7 @@ export const site = {
     Kling: '/tools/kling.svg',
     Suno: '/tools/suno.svg',
     'Nano Banana': '/tools/nano-banana.svg',
+    Zoom: '/tools/zoom.svg',
     Seedance: '/tools/seedance.svg', // ByteDance logo (Seedance is ByteDance's video model)
     ElevenLabs: '/tools/elevenlabs.svg',
     'Meshy AI': '/tools/meshy.svg',

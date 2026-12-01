@@ -951,3 +951,13 @@ body:has(.theme-allyn) {
 .c-cap-t { color: #fff; font-size: 18px; font-weight: 600; }
 .c-cap-d { color: rgba(255, 255, 255, .6); font-size: 15px; }
 .prose .a-proto-cta { text-align: center; margin: -0.6em 0 2em; }
+
+/* AI workflow tool grid (Allyn) */
+.prose .a-tools { width: min(1100px, calc(100vw - 2 * var(--gutter))); margin: 2em 0 3em 50%; transform: translateX(-50%); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: rgba(201, 214, 250, .14); border: 1px solid rgba(201, 214, 250, .14); border-radius: 20px; overflow: hidden; }
+.a-tool { display: flex; gap: 16px; padding: 28px; background: #121A3A; align-items: flex-start; }
+.prose .a-tool img { width: 40px; height: 40px; border-radius: 10px; background: #fff; padding: 6px; flex: none; object-fit: contain; }
+.a-tool b { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: #fff; font-size: 17px; font-weight: 600; }
+.a-tool__tag { font-family: var(--font-mono); font-size: 10px; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; color: var(--a-sky); border: 1px solid rgba(157, 180, 245, .35); border-radius: 6px; padding: 3px 7px; }
+.prose .a-tool p { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, .62); }
+.a-tools > .a-tool:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 720px) { .prose .a-tools { grid-template-columns: 1fr; } }
