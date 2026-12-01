@@ -441,7 +441,7 @@ Speculative concepts for smart glasses and mixed reality, following Kevin and Ma
 How one reading becomes something you can act on:
 
 <div class="card-grid card-grid--4">
-  <div class="info-card"><h4>Your tracker says</h4><p><b style="font-family:'Doto';font-size:32px;color:#fff">71 bpm</b><br>Resting heart rate, up from 64 last week.</p></div>
+  <div class="info-card"><h4>Your tracker says</h4><p><b class="a-inline-num">71 bpm</b><br>Resting heart rate, up from 64 last week.</p></div>
   <div class="info-card"><h4>Why</h4><p>It rose after three late nights and two evenings with alcohol, which both tend to raise resting heart rate.</p></div>
   <div class="info-card"><h4>Try</h4><p>A 14-day experiment: alcohol-free weeknights, lights out by 11 pm, and a 20-minute morning walk.</p></div>
   <div class="info-card"><h4>If it stays high</h4><p>Ask your doctor whether a thyroid panel and iron levels make sense. <em>Evidence label: emerging research.</em></p></div>
