@@ -112,11 +112,34 @@ parts:
 
 <h2 id="features">Four core features, <span class="dim">one clear next step.</span></h2>
 
-<div class="a-features">
-  <div class="a-feature"><img src="/media/allyn/screen-pathway.webp" width="393" height="852" alt="Pathway tab" loading="lazy" /><span class="mono">01</span><b>Personal pathway</b><span>An AI agent builds your plan from your care approach and goals.</span></div>
-  <div class="a-feature"><img src="/media/allyn/screen-today.webp" width="393" height="852" alt="Today screen with insight" loading="lazy" /><span class="mono">02</span><b>Insights + experiments</b><span>Your data in plain words, with one small action to test.</span></div>
-  <div class="a-feature"><img src="/media/allyn/screen-visit-brief.webp" width="393" height="852" alt="Visit brief" loading="lazy" /><span class="mono">03</span><b>Checkup prep</b><span>What to ask, plus a one-page visit brief.</span></div>
-  <div class="a-feature"><img src="/media/allyn/screen-care-map.webp" width="393" height="852" alt="Care map" loading="lazy" /><span class="mono">04</span><b>Provider finder</b><span>Providers that match your goal and care approach.</span></div>
+<span class="mono a-label" id="prototype">Prototype · key features</span>
+
+<div class="feature-vid feature-vid--phone">
+  <figure><video src="/media/allyn/proto-onboarding.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Personal pathway"></video></figure>
+  <div class="feature-vid__text"><span class="mono">01 · Personal pathway</span><h3>Set up in a few taps</h3><p>Pick how you like to heal, your goals and a deadline, then connect any wearable. An AI agent builds your plan from there.</p></div>
+</div>
+
+<div class="feature-vid feature-vid--phone feature-vid--flip">
+  <figure><video src="/media/allyn/proto-insights.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Insights + experiments"></video></figure>
+  <div class="feature-vid__text"><span class="mono">02 · Insights + experiments</span><h3>One clear next step</h3><p>A morning push and a quick check-in lead to Today: your data in plain words, with one small action to test for 14 days.</p></div>
+</div>
+
+<div class="feature-vid feature-vid--phone">
+  <figure><video src="/media/allyn/proto-ask-allyn.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Ask Allyn"></video></figure>
+  <div class="feature-vid__text"><span class="mono">AI · Ask Allyn</span><h3>Answers from your own data</h3><p>Ask anything about your health and Allyn answers using your connected wearables, showing what each answer is based on, for example “Oura Ring + Fitbit · last 14 days”.</p></div>
+</div>
+
+<div class="feature-vid feature-vid--phone feature-vid--flip">
+  <figure><video src="/media/allyn/proto-prep.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Checkup prep"></video></figure>
+  <div class="feature-vid__text"><span class="mono">03 · Checkup prep</span><h3>Walk in prepared</h3><p>Questions adapt to your doctor type. Pick the tests to ask about, add your own concerns, and share a one-page visit brief.</p></div>
+</div>
+
+<div class="feature-vid feature-vid--phone">
+  <figure><video src="/media/allyn/proto-provider.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Provider finder"></video></figure>
+  <div class="feature-vid__text"><span class="mono">04 · Provider finder</span><h3>Care that matches you</h3><p>Filter by care approach, compare matches on the map with ratings, price and insurance, then book and add it to your calendar.</p></div>
+</div>
+
+<p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?node-id=267-360&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=239%3A251&page-id=183%3A1229" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
 </div>
 
 <h2 id="outcome">The outcome</h2>
@@ -343,16 +366,7 @@ parts:
 
 ![Allyn high-fidelity screens](/media/allyn/hero.webp)
 
-<span class="mono a-label" id="prototype">Prototype walkthrough</span>
 
-<div class="a-features a-protos">
-  <div class="a-feature"><video src="/media/allyn/proto-onboarding.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Onboarding"></video><span class="mono">01</span><b>Onboarding</b><span>Pick your care approach, goals and wearables.</span></div>
-  <div class="a-feature"><video src="/media/allyn/proto-insights.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Insights"></video><span class="mono">02</span><b>Insights</b><span>Morning push, check-in, Today and your pathway.</span></div>
-  <div class="a-feature"><video src="/media/allyn/proto-prep.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Checkup prep"></video><span class="mono">03</span><b>Checkup prep</b><span>What to ask, then a one-page brief to share.</span></div>
-  <div class="a-feature"><video src="/media/allyn/proto-provider.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Provider finder"></video><span class="mono">04</span><b>Provider finder</b><span>Filter, compare on the map, then book.</span></div>
-</div>
-
-<p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?node-id=267-360&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=239%3A251&page-id=183%3A1229" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
 
 <div class="carousel" data-carousel data-label="Key flows">
 <div class="carousel__track">
@@ -422,10 +436,7 @@ Speculative concepts for smart glasses and mixed reality, following Kevin and Ma
 
 <h2 id="designing-for-ai">Show the evidence. <span class="dim">The doctor decides.</span></h2>
 
-<div class="feature-vid feature-vid--phone">
-  <figure><video src="/media/allyn/proto-ask-allyn.mp4" autoplay muted loop playsinline data-expand aria-label="Ask Allyn AI chat"></video></figure>
-  <div class="feature-vid__text"><span class="mono">AI in the product · Ask Allyn</span><h3>Answers from your own data</h3><p>Ask Allyn answers using your connected wearables, and shows what each answer is based on, for example “Oura Ring + Fitbit · last 14 days”, so people can see where it comes from.</p></div>
-</div>
+
 
 How one reading becomes something you can act on:
 
