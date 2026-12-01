@@ -125,18 +125,18 @@ parts:
 </div>
 
 <div class="feature-vid feature-vid--phone">
-  <figure><video src="/media/allyn/proto-ask-allyn.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Ask Allyn"></video></figure>
-  <div class="feature-vid__text"><span class="mono">AI · Ask Allyn</span><h3>Answers from your own data</h3><p>Ask anything about your health and Allyn answers using your connected wearables, showing what each answer is based on, for example “Oura Ring + Fitbit · last 14 days”.</p></div>
-</div>
-
-<div class="feature-vid feature-vid--phone feature-vid--flip">
   <figure><video src="/media/allyn/proto-prep.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Checkup prep"></video></figure>
   <div class="feature-vid__text"><span class="mono">03 · Checkup prep</span><h3>Walk in prepared</h3><p>Questions adapt to your doctor type. Pick the tests to ask about, add your own concerns, and share a one-page visit brief.</p></div>
 </div>
 
-<div class="feature-vid feature-vid--phone">
+<div class="feature-vid feature-vid--phone feature-vid--flip">
   <figure><video src="/media/allyn/proto-provider.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Provider finder"></video></figure>
   <div class="feature-vid__text"><span class="mono">04 · Provider finder</span><h3>Care that matches you</h3><p>Filter by care approach, compare matches on the map with ratings, price and insurance, then book and add it to your calendar.</p></div>
+</div>
+
+<div class="feature-vid feature-vid--phone">
+  <figure><video src="/media/allyn/proto-ask-allyn.mp4" autoplay muted loop playsinline data-expand aria-label="Prototype: Ask Allyn"></video></figure>
+  <div class="feature-vid__text"><span class="mono">AI · Ask Allyn</span><h3>Answers from your own data</h3><p>Ask anything about your health and Allyn answers using your connected wearables, showing what each answer is based on, for example “Oura Ring + Fitbit · last 14 days”.</p></div>
 </div>
 
 <p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?node-id=267-360&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=239%3A251&page-id=183%3A1229" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
