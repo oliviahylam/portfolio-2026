@@ -383,7 +383,7 @@ I used a different tool for each job, from the first idea to the final cut. I ch
 </div>
 <h2 id="campaign">The campaign <span class="dim">video.</span></h2>
 
-<div class="asset-slot asset-slot--video">Placeholder · Allyn campaign video</div>
+<figure class="a-wide a-campaign"><video src="/media/allyn/campaign.mp4" poster="/media/allyn/campaign-poster.jpg" autoplay muted loop playsinline preload="metadata" data-sound data-expand aria-label="Allyn campaign video"></video></figure>
 
 <h2 id="next">What comes <span class="dim">next.</span></h2>
 

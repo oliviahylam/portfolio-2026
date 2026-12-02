@@ -1205,3 +1205,4 @@ img[data-zoom] { cursor: zoom-in; }
 @media (max-width: 860px) { .prose .a-survey { grid-template-columns: 1fr; } .sv-grid { grid-template-columns: 1fr; } }
 .prose .a-wide { width: min(1100px, calc(100vw - 2 * var(--gutter))); margin: 1.6em 0 1.6em 50%; transform: translateX(-50%); }
 .prose figure.a-wide img { width: 100%; height: auto; border-radius: 20px; display: block; cursor: zoom-in; }
+.prose .a-campaign video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 20px; display: block; background: #000; }
