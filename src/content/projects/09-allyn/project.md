@@ -19,7 +19,7 @@ timeline: "3 months"
 deliverables: "Brand identity, UI design system, 25-screen high-fidelity prototype, campaign video"
 outcome: "Concept rated 4.9 / 5 by interviewees; 4 of 4 said they'd use it"
 industry: Health · Wearables · AI
-tools: [Figma, Claude, Zoom, Seedance, Nano Banana]
+tools: [Figma, Claude, Zoom, Seedance, Nano Banana, Premiere Pro]
 skills: [AI product design, UX research, Product strategy, Branding, UI design system, Prototyping]
 ai:
   inProduct: "An AI agent builds a personal pathway from your care approach and goals, explains your data in plain words, and Ask Allyn answers questions using your connected wearable data."
@@ -505,20 +505,31 @@ How one reading becomes something you can act on:
 
 <h2 id="ai-workflow">Designing with AI <span class="dim">as a creative partner.</span></h2>
 
-I used different AI tools for different jobs, checked every output, and kept the design decisions with me.
+Each tool had one job, from the first idea to the final cut. I checked every output and kept the design decisions with me.
+
+<div class="a-pipe" aria-label="AI workflow from ideation to final edit">
+  <div class="a-stage"><span class="a-stage__n">01</span><span class="a-stage__s">Think</span><div class="a-stage__logos"><img src="/tools/claude.svg" alt="" width="28" height="28" /></div><b>Claude</b><p>Ideation, planning, research, logic flows</p></div>
+  <div class="a-stage"><span class="a-stage__n">02</span><span class="a-stage__s">Design</span><div class="a-stage__logos"><img src="/tools/figma.svg" alt="" width="28" height="28" /></div><b>Figma</b><p>User flows and mid-fidelity wireframes</p></div>
+  <div class="a-stage"><span class="a-stage__n">03</span><span class="a-stage__s">Refine</span><div class="a-stage__logos"><img src="/tools/figma.svg" alt="" width="28" height="28" /><img src="/tools/claude.svg" alt="" width="28" height="28" /></div><b>Figma → Claude MCP</b><p>Polished screens and end cards</p></div>
+  <div class="a-stage"><span class="a-stage__n">04</span><span class="a-stage__s">Prototype</span><div class="a-stage__logos"><img src="/tools/figma.svg" alt="" width="28" height="28" /></div><b>Figma agent</b><p>High-fidelity prototype and micro-interactions</p></div>
+  <div class="a-stage"><span class="a-stage__n">05</span><span class="a-stage__s">Generate</span><div class="a-stage__logos"><img src="/tools/nano-banana.svg" alt="" width="28" height="28" /><img src="/tools/seedance.svg" alt="" width="28" height="28" /></div><b>Nano Banana + Seedance</b><p>Stills, product animations, campaign video</p></div>
+  <div class="a-stage"><span class="a-stage__n">06</span><span class="a-stage__s">Edit</span><div class="a-stage__logos"><img src="/tools/adobe-premiere.svg" alt="" width="28" height="28" /></div><b>Premiere Pro</b><p>Editing and putting it all together</p></div>
+</div>
+
+<div class="a-tools">
+  <div class="a-tool"><img src="/tools/claude.svg" alt="" width="40" height="40" /><div><b>Claude <span class="a-tool__tag">Ideation &amp; research</span></b><p>Brainstorming, planning, research synthesis, organising findings and mapping the logic flows behind each feature.</p></div></div>
+  <div class="a-tool"><img src="/tools/figma.svg" alt="" width="40" height="40" /><div><b>Figma <span class="a-tool__tag">User flows &amp; wireframes</span></b><p>Designing the user flows and the mid-fidelity wireframes I tested with all four interviewees.</p></div></div>
+  <div class="a-tool"><span class="a-tool__pair"><img src="/tools/figma.svg" alt="" width="40" height="40" /><img src="/tools/claude.svg" alt="" width="40" height="40" /></span><div><b>Figma → Claude MCP <span class="a-tool__tag">Polished designs</span></b><p>Connecting Figma to Claude to push the screens to a more polished level and build the end cards.</p></div></div>
+  <div class="a-tool"><img src="/tools/figma.svg" alt="" width="40" height="40" /><div><b>Figma agent <span class="a-tool__tag">Hi-fi prototyping</span></b><p>Wiring the high-fidelity prototype and building the micro-interactions.</p></div></div>
+  <div class="a-tool"><img src="/tools/nano-banana.svg" alt="" width="40" height="40" /><div><b>Nano Banana <span class="a-tool__tag">Image generation</span></b><p>Still images for the product and keyframes for the campaign video.</p></div></div>
+  <div class="a-tool"><img src="/tools/seedance.svg" alt="" width="40" height="40" /><div><b>Seedance <span class="a-tool__tag">Video generation</span></b><p>Product animations, short videos and the official campaign video.</p></div></div>
+  <div class="a-tool"><img src="/tools/adobe-premiere.svg" alt="" width="40" height="40" /><div><b>Premiere Pro <span class="a-tool__tag">Editing</span></b><p>Editing every video and putting everything together.</p></div></div>
+</div>
 
 <div class="ai-two">
-  <div class="ai-two__col ai-two__col--process"><span class="ai-note__tag">AI in my process</span><h4>How I built it</h4><p>Claude for research synthesis and prototyping. Nano Banana and Seedance for the hero visuals. Figma for design and prototyping.</p></div>
+  <div class="ai-two__col ai-two__col--process"><span class="ai-note__tag">AI in my process</span><h4>How I built it</h4><p>Claude to think and plan, Figma and the Figma agent to design and prototype, Nano Banana and Seedance to generate, and Premiere Pro to edit it all together.</p></div>
   <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
 </div>
-<div class="a-tools">
-  <div class="a-tool"><img src="/tools/claude.svg" alt="" width="40" height="40" /><div><b>Claude <span class="a-tool__tag">Research &amp; prototyping</span></b><p>Synthesising the survey and interviews into clear patterns, and supporting prototyping from mid-fidelity to v3.</p></div></div>
-  <div class="a-tool"><img src="/tools/figma.svg" alt="" width="40" height="40" /><div><b>Figma <span class="a-tool__tag">Design &amp; prototyping</span></b><p>Design, prototyping and variables for the UI system, plus Figma Slides for the start-up deck.</p></div></div>
-  <div class="a-tool"><img src="/tools/nano-banana.svg" alt="" width="40" height="40" /><div><b>Nano Banana <span class="a-tool__tag">Image generation</span></b><p>Staging the screens as floating devices for the hero visuals.</p></div></div>
-  <div class="a-tool"><img src="/tools/seedance.svg" alt="" width="40" height="40" /><div><b>Seedance <span class="a-tool__tag">Video generation</span></b><p>Animating the hero mockup into the cover film.</p></div></div>
-  <div class="a-tool"><img src="/tools/zoom.svg" alt="" width="40" height="40" /><div><b>Zoom <span class="a-tool__tag">Interviews</span></b><p>Running the four in-depth interviews and mid-fidelity walkthroughs.</p></div></div>
-</div>
-
 <h2 id="next">What comes <span class="dim">next.</span></h2>
 
 <div class="card-grid card-grid--4">
