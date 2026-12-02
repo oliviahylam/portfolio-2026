@@ -1059,3 +1059,5 @@ img[data-zoom] { cursor: zoom-in; }
 .prose img.c-person__img { width: 100%; aspect-ratio: 1; height: auto; border-radius: 18px; margin-bottom: 8px; display: block; }
 .prose img.a-insight__img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: center; margin: 0; }
 .prose img.persona__img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: center; flex: none; margin: 0; }
+.prose h2#competition + p + .a-table-wrap { margin-bottom: 2em; }
+.prose #research + .a-bignums { margin-top: 2.4em; }

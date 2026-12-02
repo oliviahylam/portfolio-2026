@@ -36,9 +36,10 @@ parts:
   - { label: Solution, anchor: solution }
   - { label: Key features, anchor: features }
   - { label: Outcome, anchor: outcome }
-  - { label: Research, anchor: problem-statement }
-  - { label: People, anchor: people }
+  - { label: Desk research, anchor: problem-statement }
+  - { label: User research, anchor: research }
   - { label: Insights, anchor: insights }
+  - { label: Personas, anchor: people }
   - { label: Priorities, anchor: priorities }
   - { label: Testing, anchor: testing }
   - { label: Brand, anchor: brand }
@@ -182,7 +183,7 @@ My research showed four places where wearable users are left on their own. No pr
   <div class="a-stat"><b>11</b><span>changes from testing</span></div>
 </div>
 
-<h2 id="problem-statement">Discovery <span class="dim">and research.</span></h2>
+<h2 id="problem-statement">Desk research <span class="dim">and discovery.</span></h2>
 
 <p class="a-lead">Wearables collect huge amounts of data, but most people don't know what it means, what to do about it, or how to bring it to their doctor. Existing apps report numbers but ignore <em>how</em> someone wants to heal, so health decisions end up scattered across devices, doctors and Google.</p>
 
@@ -206,11 +207,29 @@ My research showed four places where wearable users are left on their own. No pr
   <li><span>05</span><div><b>Why does this matter?</b><p>People waste money on supplements and tests, drop routines, and miss the right questions at checkups.</p></div></li>
 </ol>
 
-<h2 id="research">Before designing, <span class="dim">I listened.</span></h2>
+<h2 id="competition">The competition</h2>
+
+None of them let you choose your care approach or find matching providers nearby.
+
+<div class="a-table-wrap"><table class="c-mini-table">
+    <thead><tr><th></th><th>January AI</th><th>Oura</th><th>Superpower</th><th>Parsley</th><th>ChatGPT</th><th class="is-us">Allyn</th></tr></thead>
+    <tbody>
+      <tr><td>AI insights</td><td>✓</td><td>✓</td><td>✓</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
+      <tr><td>Any wearable brand</td><td>✓</td><td>—</td><td>✓</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
+      <tr><td>Nothing to sell</td><td>✓</td><td>—</td><td>—</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
+      <tr><td>Choose care approach</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
+      <tr><td>Find providers nearby</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
+    </tbody>
+  </table></div>
+
+<section class="a-statement a-statement--solution" id="research">
+  <span class="mono">User research</span>
+  <p class="a-statement__line">Before designing, <span class="dim">I listened.</span></p>
+</section>
 
 <div class="a-bignums"><div class="a-bignum"><b>10</b><span>wearable users surveyed</span></div><div class="a-bignum"><b>4</b><span>in-depth interviews, 30 to 45 minutes each</span></div></div>
 
-<div class="carousel carousel--peek" data-carousel data-label="Research">
+<div class="carousel carousel--peek" data-carousel data-label="Interviews &amp; survey">
 <div class="carousel__track">
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">Who I interviewed</span>
@@ -234,23 +253,33 @@ My research showed four places where wearable users are left on their own. No pr
   <span class="mono">Survey results · n=10</span>
   <div class="asset-slot">Placeholder · survey charts (devices used, what people want from their data, willingness to pay)</div>
 </div></div>
-<div class="carousel__slide"><div class="c-card">
-  <span class="mono">The competition</span>
-  <p class="c-text">None of them let you choose your care approach or find matching providers nearby.</p>
-  <div class="a-table-wrap"><table class="c-mini-table">
-    <thead><tr><th></th><th>January AI</th><th>Oura</th><th>Superpower</th><th>Parsley</th><th>ChatGPT</th><th class="is-us">Allyn</th></tr></thead>
-    <tbody>
-      <tr><td>AI insights</td><td>✓</td><td>✓</td><td>✓</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
-      <tr><td>Any wearable brand</td><td>✓</td><td>—</td><td>✓</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
-      <tr><td>Nothing to sell</td><td>✓</td><td>—</td><td>—</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
-      <tr><td>Choose care approach</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
-      <tr><td>Find providers nearby</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
-    </tbody>
-  </table></div>
-</div></div>
 </div>
 </div>
 
+
+<h2 id="insights">What real users <span class="dim">taught me.</span></h2>
+
+<div class="a-insights">
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">01</span><h4>People mix care, and their doctors don't always agree.</h4><blockquote>“I'm open to any kind of practitioner that will improve my health.”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">02</span><h4>Data needs context before people trust it.</h4><blockquote>“There are some markers here that the doctor will not request if you didn't mention it.”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-rennie-face.webp" width="320" height="320" alt="Rennie" loading="lazy" /><span class="mono">03</span><h4>Accountability keeps people coming back.</h4><blockquote>“The most important thing I can add is the push. A daily push.”<cite>Rennie</cite></blockquote></div>
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">04</span><h4>Finding a provider needs trust signals.</h4><blockquote>“How do I know that that doctor or that practitioner is actually good?”<cite>Vera</cite></blockquote></div>
+</div>
+
+<h2 id="people">Personas: two people, <span class="dim">two ways of healing.</span></h2>
+
+<div class="card-grid card-grid--2">
+  <div class="persona">
+    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-maya-face.webp" width="320" height="320" alt="Maya, persona" loading="lazy" /><div><h4>Maya, 31</h4><span>Marketing manager · Oura · functional</span></div></div>
+    <blockquote>“I want to lower my numbers naturally, with a plan that fits 60-hour weeks.”</blockquote>
+    <dl><dt>Goal</dt><dd>Lower blood pressure and cholesterol</dd><dt>Allyn helps</dt><dd>A functional heart pathway and clinics near work</dd></dl>
+  </div>
+  <div class="persona">
+    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-kevin-face.webp" width="320" height="320" alt="Kevin, persona" loading="lazy" /><div><h4>Kevin, 27</h4><span>Finance · WHOOP · Western + Chinese</span></div></div>
+    <blockquote>“WHOOP says my recovery is in the red. I don't know where to start.”</blockquote>
+    <dl><dt>Goal</dt><dd>Sleep better</dd><dt>Allyn helps</dt><dd>Beginner sleep lessons and acupuncturists nearby</dd></dl>
+  </div>
+</div>
 
 <h2 id="journeys">Journeys <span class="dim">and empathy.</span></h2>
 
@@ -280,30 +309,6 @@ My research showed four places where wearable users are left on their own. No pr
 </div>
 
 <div class="ai-note ai-note--process"><span class="ai-note__tag">AI in my process · Claude</span><p>I used Claude to synthesise the survey answers and four interviews into clear patterns.</p></div>
-
-<h2 id="people">Two people, <span class="dim">two ways of healing.</span></h2>
-
-<div class="card-grid card-grid--2">
-  <div class="persona">
-    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-maya-face.webp" width="320" height="320" alt="Maya, persona" loading="lazy" /><div><h4>Maya, 31</h4><span>Marketing manager · Oura · functional</span></div></div>
-    <blockquote>“I want to lower my numbers naturally, with a plan that fits 60-hour weeks.”</blockquote>
-    <dl><dt>Goal</dt><dd>Lower blood pressure and cholesterol</dd><dt>Allyn helps</dt><dd>A functional heart pathway and clinics near work</dd></dl>
-  </div>
-  <div class="persona">
-    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-kevin-face.webp" width="320" height="320" alt="Kevin, persona" loading="lazy" /><div><h4>Kevin, 27</h4><span>Finance · WHOOP · Western + Chinese</span></div></div>
-    <blockquote>“WHOOP says my recovery is in the red. I don't know where to start.”</blockquote>
-    <dl><dt>Goal</dt><dd>Sleep better</dd><dt>Allyn helps</dt><dd>Beginner sleep lessons and acupuncturists nearby</dd></dl>
-  </div>
-</div>
-
-<h2 id="insights">What real users <span class="dim">taught me.</span></h2>
-
-<div class="a-insights">
-  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">01</span><h4>People mix care, and their doctors don't always agree.</h4><blockquote>“I'm open to any kind of practitioner that will improve my health.”<cite>Vera</cite></blockquote></div>
-  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">02</span><h4>Data needs context before people trust it.</h4><blockquote>“There are some markers here that the doctor will not request if you didn't mention it.”<cite>Vera</cite></blockquote></div>
-  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-rennie-face.webp" width="320" height="320" alt="Rennie" loading="lazy" /><span class="mono">03</span><h4>Accountability keeps people coming back.</h4><blockquote>“The most important thing I can add is the push. A daily push.”<cite>Rennie</cite></blockquote></div>
-  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">04</span><h4>Finding a provider needs trust signals.</h4><blockquote>“How do I know that that doctor or that practitioner is actually good?”<cite>Vera</cite></blockquote></div>
-</div>
 
 <h2 id="priorities">From insights <span class="dim">to priorities.</span></h2>
 
