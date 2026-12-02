@@ -327,57 +327,11 @@ I interviewed four wearable users and walked them through the mid-fidelity wiref
   <div class="a-iter__screens"><figure><img src="/media/allyn/mid-map.webp" width="704" height="1530" alt="Care map: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Care map</figcaption></figure><figure><img src="/media/allyn/screen-care-map.webp" width="393" height="852" alt="Care map: final" loading="lazy" /><figcaption><b>Final</b>Care map</figcaption></figure><figure><img src="/media/allyn/mid-provider.webp" width="704" height="1530" alt="Provider profile: mid-fidelity" loading="lazy" /><figcaption><b>Mid-fi</b>Provider profile</figcaption></figure><figure><img src="/media/allyn/screen-provider.webp" width="393" height="852" alt="Provider profile: final" loading="lazy" /><figcaption><b>Final</b>Provider profile</figcaption></figure></div>
 </div>
 
-<h2 id="brand">Align → Attune → <span class="dim">Allyn.</span></h2>
+<h2 id="brand">Brand <span class="dim">identity.</span></h2>
 
-<div class="carousel" data-carousel data-label="Brand identity">
-<div class="carousel__track">
-<div class="carousel__slide"><div class="c-card"><span class="mono">Brand identity</span><div class="asset-slot">Placeholder · brand identity overview (logo, colours and type on one board)</div></div></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><img src="/media/allyn/logo-v2.webp" width="1600" height="568" alt="Symbol directions v2" loading="lazy" /><figcaption class="mono">Symbols from the meaning of the word</figcaption></figure></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><img src="/media/allyn/logo-v4.webp" width="1600" height="568" alt="Symbol directions v4" loading="lazy" /><figcaption class="mono">Unity, support and alignment</figcaption></figure></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><img src="/media/allyn/logo-clasp.webp" width="1600" height="659" alt="Clasp refinement" loading="lazy" /><figcaption class="mono">Refining the clasp</figcaption></figure></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><img src="/media/allyn/logo-final.webp" width="1600" height="765" alt="Final Allyn logo" loading="lazy" /><figcaption class="mono">The clasp: two hooks, one hold, for you and your ally</figcaption></figure></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><img src="/media/allyn/stylescape.webp" width="1600" height="1138" alt="Allyn stylescape" loading="lazy" /><figcaption class="mono">Stylescape · night sky, one confident blue, soft auras per health area</figcaption></figure></div>
-<div class="carousel__slide"><div class="c-card"><span class="mono">Colour · a night sky and one confident blue</span>
-<div class="swatches">
-  <div class="swatch" style="--c:#121A3A"><span>Night sky</span><code>#121A3A</code></div>
-  <div class="swatch" style="--c:#4F74E0"><span>Allyn blue</span><code>#4F74E0</code></div>
-  <div class="swatch swatch--light" style="--c:#9DB4F5"><span>Sky</span><code>#9DB4F5</code></div>
-  <div class="swatch swatch--light" style="--c:#C9D6FA"><span>Mist</span><code>#C9D6FA</code></div>
-  <div class="swatch swatch--light" style="--c:#C1D1FF"><span>Nav idle</span><code>#C1D1FF</code></div>
-  <div class="swatch swatch--light" style="--c:#FFFFFF"><span>White</span><code>#FFFFFF</code></div>
-</div>
+<figure class="a-wide"><img src="/media/allyn/brand-stylescape.webp" width="2200" height="1599" alt="Allyn brand stylescape: logo, gradients, typography, signature UI and icons" loading="lazy" data-zoom /></figure>
 
-<div class="swatches">
-  <div class="swatch" style="--c:linear-gradient(135deg,#9AAFED,#597CE2);background:linear-gradient(135deg,#9AAFED,#597CE2)"><span>Selected gradient</span><code>#9AAFED → #597CE2</code></div>
-  <div class="swatch swatch--light" style="--c:#F29AB4"><span>Rose</span><code>#F29AB4</code></div>
-  <div class="swatch swatch--light" style="--c:#B8A3F2"><span>Lilac</span><code>#B8A3F2</code></div>
-  <div class="swatch swatch--light" style="--c:#93D9BC"><span>Mint</span><code>#93D9BC</code></div>
-  <div class="swatch swatch--light" style="--c:#FFF1C2"><span>Cream</span><code>#FFF1C2</code></div>
-</div>
-<div class="a-auras">
-  <div class="a-aura" style="background:radial-gradient(circle at 30% 30%,#9DB4F5,#4F74E0 55%,#121A3A)">Sleep</div>
-  <div class="a-aura" style="background:radial-gradient(circle at 30% 30%,#F29AB4,#B05278 55%,#121A3A)">Heart</div>
-  <div class="a-aura" style="background:radial-gradient(circle at 30% 30%,#B8A3F2,#6E57C9 55%,#121A3A)">Stress</div>
-  <div class="a-aura" style="background:radial-gradient(circle at 30% 30%,#93D9BC,#3E9A7A 55%,#121A3A)">Recovery</div>
-  <div class="a-aura" style="background:radial-gradient(circle at 30% 30%,#FFF1C2,#D9A94E 55%,#121A3A)">Energy</div>
-  <div class="a-aura" style="background:radial-gradient(circle at 30% 30%,#C9D6FA,#597CE2 55%,#121A3A)">Care</div>
-</div>
-</div></div>
-<div class="carousel__slide"><div class="c-card"><span class="mono">Type</span>
-<div class="a-type">
-  <div><span class="mono">Urbanist · text</span><span class="a-type__sample">Morning, Kevin. <span class="dim">Sleep was short.</span></span><p>Display 40 · H1 34 two-tone · H2 24 · H3 18 · Body 15 · Caption 12</p></div>
-  <div><span class="mono">JetBrains Mono · labels</span><span class="a-type__sample" style="font-family:'JetBrains Mono';font-size:18px;letter-spacing:.08em;text-transform:uppercase">Today's insight · Day 9 of 14</span><p>11 pt, uppercase, for small labels</p></div>
-  <div><span class="mono">Doto · metrics</span><span class="a-type__sample" style="font-family:'Doto';font-weight:900;font-size:64px">62</span><p>84 / 56 / 28 for scores and numbers</p></div>
-</div>
-</div></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><img src="/media/allyn/design-system.webp" width="1600" height="1008" alt="Allyn UI design system" loading="lazy" /><figcaption class="mono">UI design system</figcaption></figure></div>
-</div>
-</div>
-
-  <div class="asset-slot">Placeholder · wearable ring glowing on</div>
-  <div class="asset-slot">Placeholder · hold-to-speak, “Listening…”</div>
-  <div class="asset-slot">Placeholder · pulsing top-match pin</div>
-</div>
+<div class="asset-slot asset-slot--video a-wide">Placeholder · product mockup</div>
 
 <h2 id="beyond-the-phone">Allyn <span class="dim">beyond the phone.</span></h2>
 
