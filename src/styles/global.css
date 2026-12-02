@@ -1142,3 +1142,4 @@ img[data-zoom] { cursor: zoom-in; }
 .prose .a-gaps:not(.a-gaps--3) .a-gap { grid-template-rows: auto auto auto 1fr; }
 .prose .a-gaps:not(.a-gaps--3) .a-gap > p { min-height: 5.9em; }
 .prose .a-gaps:not(.a-gaps--3) .a-gap__hmw { margin-top: 0; align-self: start; }
+.prose .a-gaps:not(.a-gaps--3) .a-gap { grid-template-rows: auto auto 1fr; }

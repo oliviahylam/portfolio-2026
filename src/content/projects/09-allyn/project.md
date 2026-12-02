@@ -92,10 +92,10 @@ parts:
 My research showed four places where wearable users are left on their own. I turned each one into a How Might We, and each later becomes a design goal and a feature.
 
 <div class="a-gaps">
-  <div class="a-gap"><span class="a-gap__n">01</span><h4>Data without meaning</h4><p>Trackers report scores but rarely explain them or say what to do next.</p><div class="a-gap__hmw"><span class="mono">HMW 01</span><p>How might we turn wearable scores into plain-language explanations and one clear next step?</p></div></div>
-  <div class="a-gap"><span class="a-gap__n">02</span><h4>One-size-fits-all care</h4><p>Apps assume one way of healing, but most people mix approaches.</p><div class="a-gap__hmw"><span class="mono">HMW 02</span><p>How might we tailor health guidance to the way each person chooses to heal?</p></div></div>
-  <div class="a-gap"><span class="a-gap__n">03</span><h4>No bridge to the doctor</h4><p>The data rarely makes it into the appointment, and checkups happen unprepared.</p><div class="a-gap__hmw"><span class="mono">HMW 03</span><p>How might we help people bring their data to their doctor and walk in prepared?</p></div></div>
-  <div class="a-gap"><span class="a-gap__n">04</span><h4>Finding care runs on referrals</h4><p>No tool matches people with nearby providers who practise the care they want.</p><div class="a-gap__hmw"><span class="mono">HMW 04</span><p>How might we help people find and trust nearby providers who practise the care they want?</p></div></div>
+  <div class="a-gap"><span class="a-gap__n">01</span><h4>Data without meaning</h4><div class="a-gap__hmw"><span class="mono">HMW 01</span><p>How might we turn wearable scores into plain-language explanations and one clear next step?</p></div></div>
+  <div class="a-gap"><span class="a-gap__n">02</span><h4>One-size-fits-all care</h4><div class="a-gap__hmw"><span class="mono">HMW 02</span><p>How might we tailor health guidance to the way each person chooses to heal?</p></div></div>
+  <div class="a-gap"><span class="a-gap__n">03</span><h4>No bridge to the doctor</h4><div class="a-gap__hmw"><span class="mono">HMW 03</span><p>How might we help people bring their data to their doctor and walk in prepared?</p></div></div>
+  <div class="a-gap"><span class="a-gap__n">04</span><h4>Finding care runs on referrals</h4><div class="a-gap__hmw"><span class="mono">HMW 04</span><p>How might we help people find and trust nearby providers who practise the care they want?</p></div></div>
 </div>
 
 <section class="a-statement a-statement--solution" id="solution">
