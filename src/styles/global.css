@@ -829,8 +829,7 @@ img[data-zoom] { cursor: zoom-in; }
 .carousel__count { margin-left: auto; font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-right: 6px; }
 .carousel__btn { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: inherit; font-size: 16px; cursor: pointer; transition: background .2s, opacity .2s; }
 .carousel__btn:hover:not(:disabled) { background: rgba(255, 255, 255, .08); }
-.carousel__btn:disabled { opacity: .3; cursor: default; }
-.carousel__track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; outline: none; }
+.carousel__track { display: flex; gap: 16px; overflow: hidden; touch-action: pan-y; scrollbar-width: none; outline: none; }
 .carousel__track::-webkit-scrollbar { display: none; }
 .carousel__slide { flex: 0 0 100%; scroll-snap-align: start; min-width: 0; display: flex; }
 .carousel__slide > * { flex: 1; min-width: 0; }

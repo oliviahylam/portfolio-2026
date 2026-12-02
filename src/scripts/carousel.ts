@@ -1,5 +1,9 @@
-// Swipeable carousels: <div class="carousel" data-carousel> with a .carousel__track of .carousel__slide.
-// Adds prev/next buttons, a counter and a progress bar. Works with touch, trackpad and arrow keys.
+// Carousels: <div class="carousel" data-carousel> with a .carousel__track of .carousel__slide.
+// Auto-rotates every few seconds, pauses on hover/focus or when off-screen, and is
+// navigated only with the arrow buttons (no swiping or horizontal scrolling).
+const INTERVAL = 5000;
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
   const track = root.querySelector<HTMLElement>('.carousel__track');
   if (!track) return;
@@ -20,35 +24,36 @@ document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
   const [prev, next] = [...bar.querySelectorAll<HTMLButtonElement>('.carousel__btn')];
   const fill = prog.querySelector<HTMLElement>('i')!;
   const pad = (n: number) => String(n).padStart(2, '0');
-  const current = () => {
-    const x = track.scrollLeft;
-    let best = 0, d = Infinity;
-    slides.forEach((s, i) => { const dd = Math.abs(s.offsetLeft - track.offsetLeft - x); if (dd < d) { d = dd; best = i; } });
-    return best;
-  };
-  const update = () => {
-    const i = current();
-    const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-    const idx = atEnd ? slides.length - 1 : i;
+
+  let idx = 0;
+  const show = (i: number, smooth = true) => {
+    idx = (i + slides.length) % slides.length;
+    track.scrollTo({ left: slides[idx].offsetLeft - track.offsetLeft, behavior: smooth ? 'smooth' : 'auto' });
     count.textContent = `${pad(idx + 1)} / ${pad(slides.length)}`;
     fill.style.width = `${((idx + 1) / slides.length) * 100}%`;
-    prev.disabled = track.scrollLeft <= 4;
-    next.disabled = atEnd;
     track.style.height = `${slides[idx].offsetHeight}px`;
+    slides.forEach((s, k) => s.setAttribute('aria-hidden', String(k !== idx)));
   };
-  const go = (dir: number) => {
-    const i = Math.min(slides.length - 1, Math.max(0, current() + dir));
-    track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+
+  // autoplay
+  let timer = 0, hovering = false, visible = false;
+  const stop = () => { clearInterval(timer); timer = 0; };
+  const start = () => {
+    stop();
+    if (reduced || hovering || !visible || slides.length < 2) return;
+    timer = window.setInterval(() => show(idx + 1), INTERVAL);
   };
-  prev.addEventListener('click', () => go(-1));
-  next.addEventListener('click', () => go(1));
-  track.tabIndex = 0;
-  track.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
-  });
-  let raf = 0;
-  track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(update); }, { passive: true });
-  window.addEventListener('resize', update);
-  update();
+  root.addEventListener('mouseenter', () => { hovering = true; stop(); });
+  root.addEventListener('mouseleave', () => { hovering = false; start(); });
+  root.addEventListener('focusin', () => { hovering = true; stop(); });
+  root.addEventListener('focusout', () => { hovering = false; start(); });
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; start(); }, { threshold: 0.35 }).observe(root);
+
+  prev.addEventListener('click', () => { show(idx - 1); start(); });
+  next.addEventListener('click', () => { show(idx + 1); start(); });
+
+  // block swipes / trackpad scrolling; arrows are the only navigation
+  track.addEventListener('wheel', (e) => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) e.preventDefault(); }, { passive: false });
+  window.addEventListener('resize', () => show(idx, false));
+  show(0, false);
 });
