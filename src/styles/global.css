@@ -1117,3 +1117,5 @@ img[data-zoom] { cursor: zoom-in; }
 .a-learn blockquote cite { display: block; margin-top: 6px; font-style: normal; font-family: var(--font-mono); font-size: 10px; color: var(--accent); text-transform: uppercase; }
 .a-learn__who { display: none; }
 @media (max-width: 760px) { .prose .a-survey, .prose .a-wins { grid-template-columns: 1fr; } }
+.a-ambient { border-radius: 20px; overflow: hidden; }
+.a-ambient video { display: block; width: 100%; height: auto; pointer-events: none; }

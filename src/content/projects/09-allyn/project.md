@@ -87,7 +87,7 @@ parts:
 <section class="a-statement" id="problem">
   <span class="mono">The problem</span>
   <p class="a-statement__line">Wearables collect everything. <span class="dim">Nobody explains it.</span></p>
-  <div class="asset-slot asset-slot--video">Placeholder · wearables visual: Oura, WHOOP, Apple Watch and Fitbit, with their scores floating around</div>
+  <div class="a-ambient"><video src="/media/allyn/wearables.mp4" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback tabindex="-1" aria-label="Wearables surrounded by floating health data"></video></div>
 </section>
 
 <div class="a-band" aria-label="The problem in numbers">
