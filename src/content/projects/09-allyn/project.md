@@ -37,6 +37,7 @@ parts:
   - { label: Beyond the phone, anchor: beyond-the-phone }
   - { label: Designing for AI, anchor: designing-for-ai }
   - { label: AI workflow, anchor: ai-workflow }
+  - { label: Campaign, anchor: campaign }
   - { label: Next, anchor: next }
 ---
 <h2 id="glance">At a glance</h2>
@@ -104,10 +105,6 @@ My research showed four places where wearable users are left on their own. I tur
 </section>
 
 
-
-<span class="mono a-label" id="campaign">Campaign video</span>
-
-<div class="asset-slot asset-slot--video">Placeholder · Allyn campaign video</div>
 
 
 
@@ -436,6 +433,10 @@ I used a different tool for each job, from the first idea to the final cut. I ch
 <div class="ai-two ai-two--single">
   <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
 </div>
+<h2 id="campaign">The campaign <span class="dim">video.</span></h2>
+
+<div class="asset-slot asset-slot--video">Placeholder · Allyn campaign video</div>
+
 <h2 id="next">What comes <span class="dim">next.</span></h2>
 
 <div class="card-grid card-grid--4">
