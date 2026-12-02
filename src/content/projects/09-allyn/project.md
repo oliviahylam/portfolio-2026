@@ -35,7 +35,6 @@ parts:
   - { label: Gaps, anchor: gaps }
   - { label: Solution, anchor: solution }
   - { label: Key features, anchor: features }
-  - { label: Outcome, anchor: outcome }
   - { label: Research, anchor: problem-statement }
   - { label: Initial research, anchor: market }
   - { label: Personas, anchor: research }
@@ -77,7 +76,7 @@ parts:
 </div></div>
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">05 · The result</span>
-  <div class="c-stats"><div class="c-stat"><b>4.9</b><span>out of 5, concept rating from user testing</span></div><div class="c-stat"><b>4/4</b><span>said they would use it</span></div><div class="c-stat"><b>11</b><span>parts of the product reshaped by testing</span></div></div>
+  <div class="c-stats"><div class="c-stat"><b>4.9</b><span>out of 5, concept rating from user testing</span></div><div class="c-stat"><b>11</b><span>parts of the product reshaped by testing</span></div></div>
   <div class="c-ctas"><a class="c-cta" href="#problem">Read the full story ↓</a><a class="c-cta c-cta--ghost" href="#prototype">Watch the prototype</a></div>
 </div></div>
 </div>
@@ -172,14 +171,6 @@ My research showed four places where wearable users are left on their own. No pr
 </div>
 
 <p class="a-proto-cta"><a class="c-cta" href="https://www.figma.com/proto/840PbjV95dEV8CyYgIV4ON/Allyn?page-id=183%3A1229&amp;node-id=267-360&amp;viewport=132%2C-2880%2C0.33&amp;t=NqJ1yP21BvQuCjeg-8&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=267%3A360&amp;show-proto-sidebar=1&amp;hide-ui=1" target="_blank" rel="noopener">Try the live prototype ↗</a></p>
-</div>
-
-<h2 id="outcome">The outcome</h2>
-
-<div class="a-stats">
-  <div class="a-stat"><b>4.9/5</b><span>concept rating from interviewees</span></div>
-  <div class="a-stat"><b>4 / 4</b><span>said they'd use it</span></div>
-  <div class="a-stat"><b>11</b><span>changes from testing</span></div>
 </div>
 
 <section class="a-statement a-statement--solution" id="problem-statement">
