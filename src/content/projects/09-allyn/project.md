@@ -123,7 +123,7 @@ My research showed four places where wearable users are left on their own. I tur
 
 <h2 id="market">Initial research</h2>
 
-Before talking to anyone one-on-one, I looked at the market and surveyed 10 wearable users to see where the opportunity was.
+Before talking to anyone one-on-one, I looked at the market and surveyed 6 wearable users to see where the opportunity was.
 
 <div class="a-gaps a-gaps--3">
   <div class="a-gap"><span class="a-gap__n">Market size</span><div class="a-gap__ev a-gap__ev--top"><b>$87B</b><span>global wearable technology market in 2025</span></div><p>Projected to reach $239B by 2032, growing about 15% a year.</p><small class="a-src">MarketsandMarkets, 2025</small></div>
@@ -132,9 +132,19 @@ Before talking to anyone one-on-one, I looked at the market and surveyed 10 wear
 </div>
 
 <div class="a-survey">
-  <div class="a-survey__head"><span class="mono">Survey · 10 wearable users</span><p>What people use, what they want from their data, and what they'd pay for.</p></div>
-  <div class="asset-slot">Placeholder · survey results (send the numbers and I'll chart them here)</div>
+  <div class="a-survey__head"><span class="mono">Survey · 6 wearable users</span><p>Which devices people use, how often they check, how well they understand it, and what they do when something looks off.</p>
+    <div class="sv-keys"><div><b>67%</b><span>check their data several times a day</span></div><div><b>1 in 6</b><span>brings unusual data to a doctor</span></div><div><b>50%+</b><span>mix Western medicine with another approach</span></div></div>
+  </div>
+  <div class="sv-grid">
+    <div class="sv-card"><span class="sv-q">Which wearable do you use?</span><b class="sv-take">Apple Watch leads, but people spread across seven devices</b><div class="sv-bars"><div class="sv-bar is-top"><span class="sv-bar__l">Apple Watch</span><span class="sv-bar__t"><i style="width:66.7%"></i></span><span class="sv-bar__v">4 · 67%</span></div><div class="sv-bar"><span class="sv-bar__l">Oura</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div><div class="sv-bar"><span class="sv-bar__l">WHOOP</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div><div class="sv-bar"><span class="sv-bar__l">Fitbit</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div><div class="sv-bar"><span class="sv-bar__l">Garmin</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div><div class="sv-bar"><span class="sv-bar__l">Ultrahuman Ring</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div><div class="sv-bar"><span class="sv-bar__l">F45 LionHeart</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div></div></div>
+    <div class="sv-card"><span class="sv-q">When your data looks abnormal, what do you do?</span><b class="sv-take">AI and Google come first. The doctor comes almost last.</b><div class="sv-bars"><div class="sv-bar is-top"><span class="sv-bar__l">Ask AI (ChatGPT, Claude…)</span><span class="sv-bar__t"><i style="width:50.0%"></i></span><span class="sv-bar__v">3 · 50%</span></div><div class="sv-bar is-top"><span class="sv-bar__l">Google it</span><span class="sv-bar__t"><i style="width:50.0%"></i></span><span class="sv-bar__v">3 · 50%</span></div><div class="sv-bar"><span class="sv-bar__l">Ignore it</span><span class="sv-bar__t"><i style="width:33.3%"></i></span><span class="sv-bar__v">2 · 33%</span></div><div class="sv-bar"><span class="sv-bar__l">Bring it to my doctor</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div><div class="sv-bar"><span class="sv-bar__l">Just be conscious of it</span><span class="sv-bar__t"><i style="width:16.7%"></i></span><span class="sv-bar__v">1 · 17%</span></div><div class="sv-bar"><span class="sv-bar__l">Ask friends</span><span class="sv-bar__t"><i style="width:0.0%"></i></span><span class="sv-bar__v">0 · 0%</span></div></div></div>
+    <div class="sv-card"><span class="sv-q">How often do you check your data?</span><b class="sv-take">Most check several times a day</b><div class="sv-stack" role="img" aria-label="4 of 6 several times a day, 1 once a day, 1 once a week or less"><i style="flex:4"></i><i style="flex:1"></i><i style="flex:1"></i></div>
+<ul class="sv-legend"><li><b>4</b> Several times a day</li><li><b>1</b> Once a day</li><li><b>0</b> A few times a week</li><li><b>1</b> Once a week or less</li></ul></div>
+    <div class="sv-card"><span class="sv-q">How well do you understand your stats?</span><b class="sv-take">People feel confident, yet still turn to AI and Google to explain it</b><div class="sv-cols"><div class="sv-col"><span class="sv-col__v">0</span><span class="sv-col__b"><i style="height:0%"></i></span><span class="sv-col__l">1</span></div><div class="sv-col"><span class="sv-col__v">0</span><span class="sv-col__b"><i style="height:0%"></i></span><span class="sv-col__l">2</span></div><div class="sv-col"><span class="sv-col__v">1</span><span class="sv-col__b"><i style="height:25%"></i></span><span class="sv-col__l">3</span></div><div class="sv-col is-top"><span class="sv-col__v">4</span><span class="sv-col__b"><i style="height:100%"></i></span><span class="sv-col__l">4</span></div><div class="sv-col"><span class="sv-col__v">1</span><span class="sv-col__b"><i style="height:25%"></i></span><span class="sv-col__l">5</span></div></div><div class="sv-scale"><span>1 · I just look at the score</span><span>5 · I could explain it to a friend</span></div></div>
+    <div class="sv-card sv-card--wide"><span class="sv-q">Which health care approaches do you prefer?</span><b class="sv-take">Everyone uses Western medicine; half also use Eastern or functional care</b><div class="sv-bars"><div class="sv-bar is-top"><span class="sv-bar__l">Western medicine</span><span class="sv-bar__t"><i style="width:100.0%"></i></span><span class="sv-bar__v">6 · 100%</span></div><div class="sv-bar"><span class="sv-bar__l">Eastern (Chinese medicine, acupuncture)</span><span class="sv-bar__t"><i style="width:50.0%"></i></span><span class="sv-bar__v">3 · 50%</span></div><div class="sv-bar"><span class="sv-bar__l">Functional &amp; holistic</span><span class="sv-bar__t"><i style="width:50.0%"></i></span><span class="sv-bar__v">3 · 50%</span></div></div></div>
+  </div>
 </div>
+
 
 <span class="mono a-label">Competitive landscape</span>
 
@@ -270,7 +280,7 @@ I interviewed four wearable users and walked them through the mid-fidelity wiref
 
 <div class="a-ur-cards">
   <div class="a-ur-card"><h4>Goal</h4><div><p class="a-ur-quote">“Help wearable users <em>understand</em> and <em>act</em> on their health data, in a way that respects <em>how they heal</em>.”</p><ol><li>Find where tracker data stops being useful.</li><li>Learn how people choose care and find providers.</li><li>Test whether the four core features feel worth using.</li></ol></div></div>
-  <div class="a-ur-card"><h4>Tested with</h4><div><div class="a-ur-big"><b>10</b><span>wearable users surveyed</span></div><div class="a-ur-big"><b>4</b><span>in-depth interviews, 30 to 45 minutes each, ages 19 to 60</span></div></div></div>
+  <div class="a-ur-card"><h4>Tested with</h4><div><div class="a-ur-big"><b>6</b><span>wearable users surveyed</span></div><div class="a-ur-big"><b>4</b><span>in-depth interviews, 30 to 45 minutes each, ages 19 to 60</span></div></div></div>
   <div class="a-ur-card"><h4>How it's tested</h4><div><ul class="a-ur-list"><li>Online survey</li><li>1:1 interviews over Zoom</li><li>Concept testing</li><li>Feature ranking</li><li>Mid-fidelity walkthroughs</li><li>Synthesis with Claude</li><li>Iterating features and wireframes</li></ul></div></div>
 </div>
 
