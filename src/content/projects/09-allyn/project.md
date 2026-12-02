@@ -36,10 +36,11 @@ parts:
   - { label: Solution, anchor: solution }
   - { label: Key features, anchor: features }
   - { label: Outcome, anchor: outcome }
-  - { label: Desk research, anchor: problem-statement }
-  - { label: User research, anchor: research }
+  - { label: Research, anchor: problem-statement }
+  - { label: User testing, anchor: research }
   - { label: Insights, anchor: insights }
   - { label: Personas, anchor: people }
+  - { label: Design goals, anchor: design-goals }
   - { label: Priorities, anchor: priorities }
   - { label: Testing, anchor: testing }
   - { label: Brand, anchor: brand }
@@ -183,7 +184,10 @@ My research showed four places where wearable users are left on their own. No pr
   <div class="a-stat"><b>11</b><span>changes from testing</span></div>
 </div>
 
-<h2 id="problem-statement">Desk research <span class="dim">and discovery.</span></h2>
+<section class="a-statement a-statement--solution" id="problem-statement">
+  <span class="mono">Research</span>
+  <p class="a-statement__line">Understanding <span class="dim">the problem space.</span></p>
+</section>
 
 <p class="a-lead">Wearables collect huge amounts of data, but most people don't know what it means, what to do about it, or how to bring it to their doctor. Existing apps report numbers but ignore <em>how</em> someone wants to heal, so health decisions end up scattered across devices, doctors and Google.</p>
 
@@ -207,7 +211,23 @@ My research showed four places where wearable users are left on their own. No pr
   <li><span>05</span><div><b>Why does this matter?</b><p>People waste money on supplements and tests, drop routines, and miss the right questions at checkups.</p></div></li>
 </ol>
 
-<h2 id="competition">The competition</h2>
+<h2 id="market">Market opportunity</h2>
+
+Wearables are growing fast, and AI is where the growth is heading. But the data still stops at the user: most people never bring it to their doctor.
+
+<div class="a-gaps a-gaps--3">
+  <div class="a-gap"><span class="a-gap__n">Market size</span><div class="a-gap__ev a-gap__ev--top"><b>$87B</b><span>global wearable technology market in 2025</span></div><p>Projected to reach $239B by 2032, growing about 15% a year.</p><small class="a-src">MarketsandMarkets, 2025</small></div>
+  <div class="a-gap"><span class="a-gap__n">Direction</span><div class="a-gap__ev a-gap__ev--top"><b>AI</b><span>AI-based wearables are expected to lead the market</span></div><p>Growth is shifting from devices to AI-enabled, health-focused ecosystems.</p><small class="a-src">MarketsandMarkets, 2025</small></div>
+  <div class="a-gap"><span class="a-gap__n">The gap</span><div class="a-gap__ev a-gap__ev--top"><b>78% → 27%</b><span>would share their data with a doctor, vs. have actually done it</span></div><p>People want their data to reach their care. Nothing gets it there.</p><small class="a-src">JMIR, 2025</small></div>
+</div>
+
+<div class="a-opps">
+  <div><span class="mono">Opportunity 01</span><p>An AI layer that works across every wearable brand, not one device.</p></div>
+  <div><span class="mono">Opportunity 02</span><p>Personal plans that respect Western, functional and Eastern care.</p></div>
+  <div><span class="mono">Opportunity 03</span><p>A bridge from wearable data to the doctor's office and nearby providers.</p></div>
+</div>
+
+<h2 id="competition">Competitive analysis</h2>
 
 None of them let you choose your care approach or find matching providers nearby.
 
@@ -223,11 +243,26 @@ None of them let you choose your care approach or find matching providers nearby
   </table></div>
 
 <section class="a-statement a-statement--solution" id="research">
-  <span class="mono">User research</span>
+  <span class="mono">User testing &amp; synthesis</span>
   <p class="a-statement__line">Before designing, <span class="dim">I listened.</span></p>
 </section>
 
-<div class="a-bignums"><div class="a-bignum"><b>10</b><span>wearable users surveyed</span></div><div class="a-bignum"><b>4</b><span>in-depth interviews, 30 to 45 minutes each</span></div></div>
+Through a survey and in-depth interviews, I learned what wearable users actually need. My most important goal was to understand where their data stops being useful, and what would make them trust a tool enough to act on it.
+
+<div class="a-ur-people">
+  <figure><img src="/media/allyn/person-rennie-face.webp" width="320" height="320" alt="Rennie" loading="lazy" /><figcaption>Rennie</figcaption></figure>
+  <figure><img src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><figcaption>Vera</figcaption></figure>
+  <figure><img src="/media/allyn/person-ian-face.webp" width="320" height="320" alt="Ian" loading="lazy" /><figcaption>Ian</figcaption></figure>
+  <figure><img src="/media/allyn/person-jillian-face.webp" width="320" height="320" alt="Jillian" loading="lazy" /><figcaption>Jillian</figcaption></figure>
+</div>
+
+<div class="a-ur-cards">
+  <div class="a-ur-card"><h4>Goal</h4><div><p class="a-ur-quote">“Help wearable users <em>understand</em> and <em>act</em> on their health data, in a way that respects <em>how they heal</em>.”</p><ol><li>Find where tracker data stops being useful.</li><li>Learn how people choose care and find providers.</li><li>Test whether the four core features feel worth using.</li></ol></div></div>
+  <div class="a-ur-card"><h4>Tested with</h4><div><div class="a-ur-big"><b>10</b><span>wearable users surveyed</span></div><div class="a-ur-big"><b>4</b><span>in-depth interviews, 30 to 45 minutes each, ages 19 to 60</span></div></div></div>
+  <div class="a-ur-card"><h4>How it's tested</h4><div><ul class="a-ur-list"><li>Online survey</li><li>1:1 interviews over Zoom</li><li>Concept testing</li><li>Feature ranking</li><li>Mid-fidelity walkthroughs</li><li>Synthesis with Claude</li><li>Iterating features and wireframes</li></ul></div></div>
+</div>
+
+
 
 <div class="carousel carousel--peek" data-carousel data-label="Interviews &amp; survey">
 <div class="carousel__track">
@@ -306,6 +341,25 @@ None of them let you choose your care approach or find matching providers nearby
 </div>
 </div></div>
 </div>
+</div>
+
+<h2 id="design-goals">User feedback &amp; <span class="dim">revised design goals.</span></h2>
+
+Based on the feedback, I refined my design goals so every feature answers something users actually told me.
+
+<div class="a-learns">
+  <div class="a-learn"><h4>Key learning 1</h4><div><b>Respect every way of healing</b><p>People already mix Western, functional and Chinese medicine, and their doctors don’t always agree.</p></div></div>
+  <div class="a-learn"><h4>Key learning 2</h4><div><b>Explain before advising</b><p>Data only becomes useful once it has context: why it changed, and what it means for you.</p></div></div>
+  <div class="a-learn"><h4>Key learning 3</h4><div><b>Keep people accountable</b><p>A small daily push matters more than another dashboard.</p></div></div>
+  <div class="a-learn"><h4>Key learning 4</h4><div><b>Make care feel trustworthy</b><p>Without a referral, people need proof a provider is good: ratings, price, insurance.</p></div></div>
+</div>
+
+<div class="a-goals">
+  <div class="a-goal"><span class="a-goal__n">Goal 01</span><div><b>Personalise around care approach</b><p>Care approach comes first in onboarding, and every pathway, insight and question adapts to it.</p></div><span class="a-goal__f">→ Personal pathway</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 02</span><div><b>Show the why, with evidence</b><p>Insights compare your own numbers, explain why, and end with sources. A health profile adds context.</p></div><span class="a-goal__f">→ Insights + experiments</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 03</span><div><b>One small nudge a day</b><p>A morning push, a 30-second check-in and one 14-day experiment at a time.</p></div><span class="a-goal__f">→ Insights + Ask Allyn</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 04</span><div><b>Prepare, then hand off to the doctor</b><p>Questions adapt to doctor type, and a one-page brief brings the data into the visit.</p></div><span class="a-goal__f">→ Checkup prep</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 05</span><div><b>Build trust into finding care</b><p>Ratings, reviews, price, insurance and a match score on every provider.</p></div><span class="a-goal__f">→ Provider finder</span></div>
 </div>
 
 <div class="ai-note ai-note--process"><span class="ai-note__tag">AI in my process · Claude</span><p>I used Claude to synthesise the survey answers and four interviews into clear patterns.</p></div>
