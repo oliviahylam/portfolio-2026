@@ -43,7 +43,6 @@ parts:
   - { label: Feedback & goals, anchor: insights }
   - { label: Testing, anchor: testing }
   - { label: Brand, anchor: brand }
-  - { label: Product, anchor: product }
   - { label: Beyond the phone, anchor: beyond-the-phone }
   - { label: Designing for AI, anchor: designing-for-ai }
   - { label: AI workflow, anchor: ai-workflow }
@@ -433,46 +432,9 @@ I interviewed four wearable users and walked them through the mid-fidelity wiref
 </div>
 </div>
 
-<h2 id="product">One clear next step, <span class="dim">on every screen.</span></h2>
+<span class="mono a-label">Brand in motion · micro-interactions</span>
 
-![Allyn high-fidelity screens](/media/allyn/hero.webp)
-
-
-
-<div class="carousel" data-carousel data-label="Key flows">
-<div class="carousel__track">
-<div class="carousel__slide"><div class="c-card"><span class="mono">Onboarding · Maya</span><p class="c-text">Care approach comes first, because everything else adapts to it.</p>
-<div class="even-row">
-  <figure style="--ar:.461"><img src="/media/allyn/screen-care-approach.webp" width="393" height="852" alt="Onboarding: choose your care approach" loading="lazy" /><figcaption><b>1.1 · Care approach</b></figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-health-profile.webp" width="393" height="852" alt="Health profile: conditions and medications" loading="lazy" /><figcaption><b>1.3 · Health profile</b></figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-wearables.webp" width="393" height="852" alt="Onboarding: connect your wearables" loading="lazy" /><figcaption><b>1.4 · Wearables</b>Multi-device ring</figcaption></figure>
-</div>
-</div></div>
-<div class="carousel__slide"><div class="c-card"><span class="mono">Insights & action · Kevin</span><p class="c-text">One clear next step instead of a dashboard.</p>
-<div class="even-row">
-  <figure style="--ar:.461"><img src="/media/allyn/screen-morning-push.webp" width="393" height="852" alt="Morning push notification" loading="lazy" /><figcaption><b>2.0 · Morning push</b></figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-today.webp" width="393" height="852" alt="Today: sleep score and today's insight" loading="lazy" /><figcaption><b>2.1 · Today</b>Pixel sleep-score ring</figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-ask-allyn.webp" width="393" height="852" alt="Ask Allyn AI chat" loading="lazy" /><figcaption><b>2.5 · Ask Allyn</b></figcaption></figure>
-</div>
-</div></div>
-<div class="carousel__slide"><div class="c-card"><span class="mono">Checkup prep · Maya</span><p class="c-text">A one-page brief that hands off to the doctor, who decides.</p>
-<div class="even-row">
-  <figure style="--ar:.461"><img src="/media/allyn/screen-what-to-ask.webp" width="393" height="852" alt="What to ask your doctor" loading="lazy" /><figcaption><b>3.2 · What to ask</b></figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-visit-brief.webp" width="393" height="852" alt="Visit brief for a doctor's appointment" loading="lazy" /><figcaption><b>3.3 · Visit brief</b>One page for the doctor</figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-brief-share.webp" width="393" height="852" alt="Visit brief preview and share" loading="lazy" /><figcaption><b>3.4 · Preview & share</b></figcaption></figure>
-</div>
-</div></div>
-<div class="carousel__slide"><div class="c-card"><span class="mono">Provider finder · Kevin</span><p class="c-text">Trust signals like ratings, price and insurance, because people rely on referrals.</p>
-<div class="even-row">
-  <figure style="--ar:.461"><img src="/media/allyn/screen-care-map.webp" width="393" height="852" alt="Care map with matches" loading="lazy" /><figcaption><b>4.1 · Care map</b></figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-provider.webp" width="393" height="852" alt="Provider profile" loading="lazy" /><figcaption><b>4.2 · Provider profile</b></figcaption></figure>
-  <figure style="--ar:.461"><img src="/media/allyn/screen-book.webp" width="393" height="852" alt="Book a visit" loading="lazy" /><figcaption><b>4.3 · Book a visit</b></figcaption></figure>
-</div>
-</div></div>
-</div>
-</div>
-
-<span class="mono a-label">Micro-interactions</span>
+Calm, soft and never urgent: things glow and glide rather than flash or bounce.
 
 <div class="card-grid card-grid--4">
   <div class="asset-slot">Placeholder · sliding nav bubble</div>
