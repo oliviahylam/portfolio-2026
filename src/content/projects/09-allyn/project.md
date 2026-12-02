@@ -22,7 +22,6 @@ industry: Health · Wearables · AI
 tools: [Figma, Claude, Zoom, Seedance, Nano Banana, Premiere Pro]
 skills: [AI product design, UX research, Product strategy, Branding, UI design system, Prototyping]
 parts:
-  - { label: At a glance, anchor: glance }
   - { label: Problem, anchor: problem }
   - { label: Gaps, anchor: gaps }
   - { label: Solution, anchor: solution }
@@ -40,41 +39,6 @@ parts:
   - { label: Campaign, anchor: campaign }
   - { label: Next, anchor: next }
 ---
-<h2 id="glance">At a glance</h2>
-
-<div class="carousel" data-carousel data-label="Allyn in 5 slides">
-<div class="carousel__track">
-<div class="carousel__slide"><div class="c-card">
-  <span class="mono">01 · The problem</span>
-  <p class="c-big">Wearables collect everything. <span class="dim">Nobody explains it.</span></p>
-  <p class="c-text">Trackers show numbers without meaning, and ignore how people actually choose to heal.</p>
-  <div class="c-ctas"><a class="c-cta" href="#problem">Read the problem ↓</a></div>
-</div></div>
-<div class="carousel__slide"><div class="c-card">
-  <span class="mono">02 · My role</span>
-  <p class="c-big">Solo, from research <span class="dim">to a 25-screen prototype.</span></p>
-  <ul class="c-list"><li><b>Research</b>User research and testing</li><li><b>Strategy</b>Features and priorities</li><li><b>Brand</b>Name, logo, design system</li><li><b>Product</b>UI and prototype</li></ul>
-  <div class="c-ctas"><a class="c-cta" href="#research">See the research ↓</a></div>
-</div></div>
-<div class="carousel__slide"><div class="c-card">
-  <span class="mono">03 · Key insight</span>
-  <p class="c-big">People don't need more data. <span class="dim">They need it explained, in a way that respects how they heal.</span></p>
-  <div class="c-ctas"><a class="c-cta" href="#insights">See all insights ↓</a></div>
-</div></div>
-<div class="carousel__slide"><div class="c-card">
-  <span class="mono">04 · The solution</span>
-  <p class="c-big">An AI health ally <span class="dim">for any wearable.</span></p>
-  <ul class="c-list"><li><span class="mono">01</span><b>Personal pathway</b>Built around your care approach</li><li><span class="mono">02</span><b>Plain-word insights</b>With a 14-day experiment</li><li><span class="mono">03</span><b>Checkup prep</b>A one-page visit brief</li><li><span class="mono">04</span><b>Provider finder</b>Care that matches you, nearby</li></ul>
-  <div class="c-ctas"><a class="c-cta" href="#product">See the product ↓</a></div>
-</div></div>
-<div class="carousel__slide"><div class="c-card">
-  <span class="mono">05 · The result</span>
-  <div class="c-stats"><div class="c-stat"><b>4.9</b><span>out of 5, concept rating from user testing</span></div><div class="c-stat"><b>11</b><span>parts of the product reshaped by testing</span></div></div>
-  <div class="c-ctas"><a class="c-cta" href="#problem">Read the full story ↓</a><a class="c-cta c-cta--ghost" href="#prototype">Watch the prototype</a></div>
-</div></div>
-</div>
-</div>
-
 <section class="a-statement" id="problem">
   <span class="mono">The problem</span>
   <p class="a-statement__line">Wearables collect everything. <span class="dim">Nobody explains it.</span></p>
@@ -331,7 +295,7 @@ I interviewed four wearable users and walked them through the mid-fidelity wiref
 
 <h2 id="testing">Testing reshaped <span class="dim">the product.</span></h2>
 
-<div class="a-bignum"><b>11</b><span>changes from testing the mid-fidelity wireframes</span></div>
+<div class="a-bignums"><div class="a-bignum"><b>4.9</b><span>out of 5, concept rating in testing</span></div><div class="a-bignum"><b>11</b><span>changes from testing the mid-fidelity wireframes</span></div></div>
 
 <div class="a-iter">
   <div class="a-iter__text"><span class="mono">01 · Personal pathway</span><h3>Make setup feel personal in under a minute, and respect every way of healing.</h3><span class="a-iter__k mono">How I redesigned it</span><ul><li>Tiles gained icons and one-line descriptions, and became multi-select with a free-text or voice option.</li><li>Added a health profile step for conditions and medication, after interviewees said trackers lack context.</li><li>The wearables wheel became multi-select, since 3 of 4 interviewees use two or more devices.</li></ul></div>
