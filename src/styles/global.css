@@ -1132,3 +1132,13 @@ img[data-zoom] { cursor: zoom-in; }
 .prose .c-big { font-size: clamp(24px, 2.6vw, 34px); font-weight: 500; }
 .prose .a-lead { font-size: clamp(19px, 1.8vw, 23px); }
 .prose .a-statement .a-lead--wide { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.5; max-width: 52ch; }
+.a-gap__hmw { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.a-gap__hmw .mono { font-size: 10px; letter-spacing: .08em; color: var(--accent); }
+.prose .a-gap__hmw p { margin: 0; color: var(--fg) !important; font-size: 15px !important; line-height: 1.4; font-weight: 500; }
+.a-goal__n small { display: block; margin-top: 4px; font-size: 10px; color: var(--muted); text-transform: none; letter-spacing: .02em; }
+.prose .ai-two--single { grid-template-columns: 1fr; max-width: 720px; }
+.prose .a-gaps:not(.a-gaps--3) .a-gap { display: grid; grid-template-rows: auto auto 1fr auto; }
+.prose .a-gaps:not(.a-gaps--3) .a-gap h4 { min-height: 2.4em; }
+.prose .a-gaps:not(.a-gaps--3) .a-gap { grid-template-rows: auto auto auto 1fr; }
+.prose .a-gaps:not(.a-gaps--3) .a-gap > p { min-height: 5.9em; }
+.prose .a-gaps:not(.a-gaps--3) .a-gap__hmw { margin-top: 0; align-self: start; }

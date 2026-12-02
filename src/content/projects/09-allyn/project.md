@@ -96,26 +96,14 @@ parts:
 
 <h2 id="gaps">The gaps</h2>
 
-My research showed four places where wearable users are left on their own. No product I looked at closes all four.
+My research showed four places where wearable users are left on their own. I turned each one into a How Might We, and each later becomes a design goal and a feature.
 
 <div class="a-gaps">
-  <div class="a-gap"><span class="a-gap__n">01</span><h4>Data without meaning</h4><p>Trackers report scores but rarely explain them or say what to do next.</p><div class="a-gap__ev"><b>4 / 4</b><span>interviewees had moments where their tracker felt wrong</span></div></div>
-  <div class="a-gap"><span class="a-gap__n">02</span><h4>One-size-fits-all care</h4><p>Apps assume one way of healing, but most people mix approaches.</p><div class="a-gap__ev"><b>3 / 4</b><span>interviewees already mix Western, functional and Chinese medicine</span></div></div>
-  <div class="a-gap"><span class="a-gap__n">03</span><h4>No bridge to the doctor</h4><p>The data rarely makes it into the appointment, and checkups happen unprepared.</p><div class="a-gap__ev"><b>2 / 4</b><span>interviewees do no preparation before checkups</span></div></div>
-  <div class="a-gap"><span class="a-gap__n">04</span><h4>Finding care runs on referrals</h4><p>No tool matches people with nearby providers who practise the care they want.</p><div class="a-gap__ev"><b>4 / 4</b><span>found their doctors through referrals, not search</span></div></div>
+  <div class="a-gap"><span class="a-gap__n">01</span><h4>Data without meaning</h4><p>Trackers report scores but rarely explain them or say what to do next.</p><div class="a-gap__hmw"><span class="mono">HMW 01</span><p>How might we turn wearable scores into plain-language explanations and one clear next step?</p></div></div>
+  <div class="a-gap"><span class="a-gap__n">02</span><h4>One-size-fits-all care</h4><p>Apps assume one way of healing, but most people mix approaches.</p><div class="a-gap__hmw"><span class="mono">HMW 02</span><p>How might we tailor health guidance to the way each person chooses to heal?</p></div></div>
+  <div class="a-gap"><span class="a-gap__n">03</span><h4>No bridge to the doctor</h4><p>The data rarely makes it into the appointment, and checkups happen unprepared.</p><div class="a-gap__hmw"><span class="mono">HMW 03</span><p>How might we help people bring their data to their doctor and walk in prepared?</p></div></div>
+  <div class="a-gap"><span class="a-gap__n">04</span><h4>Finding care runs on referrals</h4><p>No tool matches people with nearby providers who practise the care they want.</p><div class="a-gap__hmw"><span class="mono">HMW 04</span><p>How might we help people find and trust nearby providers who practise the care they want?</p></div></div>
 </div>
-
-<span class="mono a-label">Where competitors stop</span>
-
-<div class="a-table-wrap"><table class="c-mini-table">
-  <thead><tr><th></th><th>January AI</th><th>Oura</th><th>Superpower</th><th>Parsley</th><th>ChatGPT</th><th class="is-us">Allyn</th></tr></thead>
-  <tbody>
-    <tr><td>01 · Explains your data</td><td>✓</td><td>✓</td><td>✓</td><td>—</td><td>✓</td><td class="is-us">✓</td></tr>
-    <tr><td>02 · Choose your care approach</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
-    <tr><td>03 · Prepares you for the doctor</td><td>—</td><td>—</td><td>✓</td><td>✓</td><td>—</td><td class="is-us">✓</td></tr>
-    <tr><td>04 · Finds providers nearby</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="is-us">✓</td></tr>
-  </tbody>
-</table></div>
 
 <section class="a-statement a-statement--solution" id="solution">
   <span class="mono">The solution</span>
@@ -130,16 +118,6 @@ My research showed four places where wearable users are left on their own. No pr
 <div class="asset-slot asset-slot--video">Placeholder · Allyn campaign video</div>
 
 
-
-<span class="mono a-label">How each feature closes a gap</span>
-
-<div class="a-closes">
-  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 02</span><h4>Personal pathway</h4></div><ul><li>Choose Western, functional, Eastern or holistic care, or a mix, then set a goal and a deadline.</li><li>A health profile adds conditions, medication and supplements, so advice has context.</li><li>An AI agent builds a plan of small weekly steps. It still works without a tracker, through a daily check-in.</li></ul><p class="a-close__res"><span class="mono">From research</span>3 / 4 interviewees mix care, and their doctors don’t always agree.</p></div>
-  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 01</span><h4>Insights + experiments</h4></div><ul><li>A morning push and a 30-second check-in start each day.</li><li>Insights lead with why, show your own numbers and end with sources.</li><li>Each insight becomes one 14-day experiment, compared against your own baseline.</li></ul><p class="a-close__res"><span class="mono">From research</span>All 4 had moments where their tracker felt wrong. Rennie: “The most important thing I can add is the push.”</p></div>
-  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 03</span><h4>Checkup prep</h4></div><ul><li>Questions adapt to your doctor type: Western, functional or Chinese medicine.</li><li>Tests are framed as questions to ask, never diagnoses, with space for your own concerns.</li><li>A one-page visit brief shares your trends by PDF or link. The doctor decides.</li></ul><p class="a-close__res"><span class="mono">From research</span>Vera: “There are some markers here that the doctor will not request if you didn’t mention it.”</p></div>
-  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Closes gap 04</span><h4>Provider finder</h4></div><ul><li>Filter by care approach, provider type, distance, price and insurance.</li><li>A map ranks matches for your goal, with ratings, reviews and nearby blood test labs.</li><li>Book, add it to your calendar and rate the visit after. Telehealth if nothing is nearby.</li></ul><p class="a-close__res"><span class="mono">From research</span>Vera: “How do I know that that doctor or that practitioner is actually good?”</p></div>
-  <div class="a-close"><div class="a-close__head"><span class="a-close__gap">Works across all four</span><h4>Ask Allyn</h4></div><ul><li>Ask about your health in your own words, by typing or hold-to-speak.</li><li>Answers use your connected wearables and show what they are based on, for example “Oura Ring + Fitbit · last 14 days”.</li><li>Never gives dosing advice, and points back to your doctor when it matters.</li></ul><p class="a-close__res"><span class="mono">From research</span>Vera wanted to ask questions about her own data.</p></div>
-</div>
 
 <h2 id="features">Key features <span class="dim">&amp; screens.</span></h2>
 
@@ -178,17 +156,7 @@ My research showed four places where wearable users are left on their own. No pr
   <p class="a-statement__line">Understanding <span class="dim">the problem space.</span></p>
 </section>
 
-<p class="a-lead">Wearables collect huge amounts of data, but most people don't know what it means, what to do about it, or how to bring it to their doctor. Existing apps report numbers but ignore <em>how</em> someone wants to heal, so health decisions end up scattered across devices, doctors and Google.</p>
-
 <div class="a-hmw-big"><span class="mono">How might we</span><p>help wearable users understand and act on their health data, so they can reach their health goals with confidence?</p></div>
-
-<h2 id="who-what-why">Who, what, <span class="dim">why.</span></h2>
-
-<div class="a-www">
-  <div><span class="mono">Who</span><p>Oura, WHOOP and Fitbit owners who want more from their data.</p></div>
-  <div><span class="mono">What</span><p>Explanations and next steps, not just scores and charts.</p></div>
-  <div><span class="mono">Why</span><p>Personal plans and nearby care that fit how they want to heal.</p></div>
-</div>
 
 <h2 id="five-whys">The 5 whys</h2>
 
@@ -343,11 +311,11 @@ I interviewed four wearable users and walked them through the mid-fidelity wiref
 <h2 id="design-goals">Revised <span class="dim">design goals.</span></h2>
 
 <div class="a-goals">
-  <div class="a-goal"><span class="a-goal__n">Goal 01</span><div><b>Personalise around care approach</b><p>Care approach comes first in onboarding, and every pathway, insight and question adapts to it.</p></div><span class="a-goal__f">→ Personal pathway</span></div>
-  <div class="a-goal"><span class="a-goal__n">Goal 02</span><div><b>Show the why, with evidence</b><p>Insights compare your own numbers, explain why, and end with sources. A health profile adds context.</p></div><span class="a-goal__f">→ Insights + experiments</span></div>
-  <div class="a-goal"><span class="a-goal__n">Goal 03</span><div><b>One small nudge a day</b><p>A morning push, a 30-second check-in and one 14-day experiment at a time.</p></div><span class="a-goal__f">→ Insights + Ask Allyn</span></div>
-  <div class="a-goal"><span class="a-goal__n">Goal 04</span><div><b>Prepare, then hand off to the doctor</b><p>Questions adapt to doctor type, and a one-page brief brings the data into the visit.</p></div><span class="a-goal__f">→ Checkup prep</span></div>
-  <div class="a-goal"><span class="a-goal__n">Goal 05</span><div><b>Build trust into finding care</b><p>Ratings, reviews, price, insurance and a match score on every provider.</p></div><span class="a-goal__f">→ Provider finder</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 01<small>answers HMW 02</small></span><div><b>Personalise around care approach</b><p>Care approach comes first in onboarding, and every pathway, insight and question adapts to it.</p></div><span class="a-goal__f">→ Personal pathway</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 02<small>answers HMW 01</small></span><div><b>Show the why, with evidence</b><p>Insights compare your own numbers, explain why, and end with sources. A health profile adds context.</p></div><span class="a-goal__f">→ Insights + experiments</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 03<small>answers HMW 01</small></span><div><b>One small nudge a day</b><p>A morning push, a 30-second check-in and one 14-day experiment at a time.</p></div><span class="a-goal__f">→ Insights + Ask Allyn</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 04<small>answers HMW 03</small></span><div><b>Prepare, then hand off to the doctor</b><p>Questions adapt to doctor type, and a one-page brief brings the data into the visit.</p></div><span class="a-goal__f">→ Checkup prep</span></div>
+  <div class="a-goal"><span class="a-goal__n">Goal 05<small>answers HMW 04</small></span><div><b>Build trust into finding care</b><p>Ratings, reviews, price, insurance and a match score on every provider.</p></div><span class="a-goal__f">→ Provider finder</span></div>
 </div>
 
 <div class="ai-note ai-note--process"><span class="ai-note__tag">AI in my process · Claude</span><p>I used Claude to synthesise the survey answers and four interviews into clear patterns.</p></div>
@@ -473,12 +441,6 @@ How one reading becomes something you can act on:
   <div class="info-card"><h4>If it stays high</h4><p>Ask your doctor whether a thyroid panel and iron levels make sense. <em>Evidence label: emerging research.</em></p></div>
 </div>
 
-<div class="card-grid card-grid--4">
-  <div class="info-card"><h4>Transparent</h4><p>Every insight shows why, with sources.</p></div>
-  <div class="info-card"><h4>Safe</h4><p>No dosing advice. Tests are questions, not diagnoses.</p></div>
-  <div class="info-card"><h4>In control</h4><p>Edit your approach, goals and brief at any time.</p></div>
-  <div class="info-card"><h4>Human limits</h4><p>Data access, privacy and trust need partnerships and people.</p></div>
-</div>
 
 <h2 id="ai-workflow">Designing with AI <span class="dim">as a creative partner.</span></h2>
 
@@ -503,8 +465,7 @@ Each tool had one job, from the first idea to the final cut. I checked every out
   <div class="a-tool"><img src="/tools/adobe-premiere.svg" alt="" width="40" height="40" /><div><b>Premiere Pro <span class="a-tool__tag">Editing</span></b><p>Editing every video and putting everything together.</p></div></div>
 </div>
 
-<div class="ai-two">
-  <div class="ai-two__col ai-two__col--process"><span class="ai-note__tag">AI in my process</span><h4>How I built it</h4><p>Claude to think and plan, Figma and the Figma agent to design and prototype, Nano Banana and Seedance to generate, and Premiere Pro to edit it all together.</p></div>
+<div class="ai-two ai-two--single">
   <div class="ai-two__col ai-two__col--product"><span class="ai-note__tag">AI in the product</span><h4>What it does for people</h4><p>An AI agent builds your pathway, explains your data in plain words, and Ask Allyn answers questions using your own wearable data.</p></div>
 </div>
 <h2 id="next">What comes <span class="dim">next.</span></h2>
