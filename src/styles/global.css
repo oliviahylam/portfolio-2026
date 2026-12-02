@@ -1054,3 +1054,8 @@ img[data-zoom] { cursor: zoom-in; }
 .a-xr figcaption span:last-child { font-size: 14px; line-height: 1.4; color: var(--muted); }
 @media (max-width: 860px) { .prose .a-xr { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .prose .a-xr { grid-template-columns: 1fr; } }
+
+/* Allyn: headshots */
+.prose img.c-person__img { width: 100%; aspect-ratio: 1; height: auto; border-radius: 18px; margin-bottom: 8px; display: block; }
+.prose img.a-insight__img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; margin: 0; }
+.prose img.persona__img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; flex: none; margin: 0; }

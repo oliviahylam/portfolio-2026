@@ -210,15 +210,15 @@ My research showed four places where wearable users are left on their own. No pr
 
 <div class="a-bignums"><div class="a-bignum"><b>10</b><span>wearable users surveyed</span></div><div class="a-bignum"><b>4</b><span>in-depth interviews, 30 to 45 minutes each</span></div></div>
 
-<div class="carousel carousel--peek" data-carousel data-label="Research · swipe to explore">
+<div class="carousel carousel--peek" data-carousel data-label="Research">
 <div class="carousel__track">
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">Who I interviewed</span>
   <div class="c-people">
-  <div class="c-person"><div class="asset-slot">Portrait · Rennie</div><b>Rennie, 60</b><span>Oral surgeon</span><span class="mono">Oura · Eight Sleep · Dexcom</span><span>Functional + Western</span></div>
-  <div class="c-person"><div class="asset-slot">Portrait · Vera</div><b>Vera, 54</b><span>Parent, trains 5× a week</span><span class="mono">Oura · Apple Watch</span><span>Functional + Western + acupuncture</span></div>
-  <div class="c-person"><div class="asset-slot">Portrait · Ian</div><b>Ian, 21</b><span>Biology and CS student</span><span class="mono">Apple Watch · Fitbit</span><span>Western</span></div>
-  <div class="c-person"><div class="asset-slot">Portrait · Jillian</div><b>Jillian, 19</b><span>Medical student</span><span class="mono">Apple Watch</span><span>Western + functional + Chinese</span></div>
+  <div class="c-person"><img class="c-person__img" src="/media/allyn/person-rennie.webp" width="900" height="900" alt="Rennie, interviewee" loading="lazy" /><b>Rennie, 60</b><span>Oral surgeon</span><span class="mono">Oura · Eight Sleep · Dexcom</span><span>Functional + Western</span></div>
+  <div class="c-person"><img class="c-person__img" src="/media/allyn/person-vera.webp" width="900" height="900" alt="Vera, interviewee" loading="lazy" /><b>Vera, 54</b><span>Parent, trains 5× a week</span><span class="mono">Oura · Apple Watch</span><span>Functional + Western + acupuncture</span></div>
+  <div class="c-person"><img class="c-person__img" src="/media/allyn/person-ian.webp" width="900" height="900" alt="Ian, interviewee" loading="lazy" /><b>Ian, 21</b><span>Biology and CS student</span><span class="mono">Apple Watch · Fitbit</span><span>Western</span></div>
+  <div class="c-person"><img class="c-person__img" src="/media/allyn/person-jillian.webp" width="900" height="900" alt="Jillian, interviewee" loading="lazy" /><b>Jillian, 19</b><span>Medical student</span><span class="mono">Apple Watch</span><span>Western + functional + Chinese</span></div>
   </div>
 </div></div>
 <div class="carousel__slide"><div class="c-card">
@@ -254,7 +254,7 @@ My research showed four places where wearable users are left on their own. No pr
 
 <h2 id="journeys">Journeys <span class="dim">and empathy.</span></h2>
 
-<div class="carousel" data-carousel data-label="Maps · swipe to explore">
+<div class="carousel" data-carousel data-label="Maps">
 <div class="carousel__track">
 <div class="carousel__slide"><div class="c-card">
   <span class="mono">Journey map · Maya and Kevin</span>
@@ -285,14 +285,12 @@ My research showed four places where wearable users are left on their own. No pr
 
 <div class="card-grid card-grid--2">
   <div class="persona">
-    <div class="asset-slot persona__photo">Placeholder · Maya persona image</div>
-    <div class="persona__head"><span class="persona__avatar" aria-hidden="true">M</span><div><h4>Maya, 31</h4><span>Marketing manager · Oura · functional</span></div></div>
+    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-maya-face.webp" width="320" height="320" alt="Maya, persona" loading="lazy" /><div><h4>Maya, 31</h4><span>Marketing manager · Oura · functional</span></div></div>
     <blockquote>“I want to lower my numbers naturally, with a plan that fits 60-hour weeks.”</blockquote>
     <dl><dt>Goal</dt><dd>Lower blood pressure and cholesterol</dd><dt>Allyn helps</dt><dd>A functional heart pathway and clinics near work</dd></dl>
   </div>
   <div class="persona">
-    <div class="asset-slot persona__photo">Placeholder · Kevin persona image</div>
-    <div class="persona__head"><span class="persona__avatar" aria-hidden="true">K</span><div><h4>Kevin, 27</h4><span>Finance · WHOOP · Western + Chinese</span></div></div>
+    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-kevin-face.webp" width="320" height="320" alt="Kevin, persona" loading="lazy" /><div><h4>Kevin, 27</h4><span>Finance · WHOOP · Western + Chinese</span></div></div>
     <blockquote>“WHOOP says my recovery is in the red. I don't know where to start.”</blockquote>
     <dl><dt>Goal</dt><dd>Sleep better</dd><dt>Allyn helps</dt><dd>Beginner sleep lessons and acupuncturists nearby</dd></dl>
   </div>
@@ -301,10 +299,10 @@ My research showed four places where wearable users are left on their own. No pr
 <h2 id="insights">What real users <span class="dim">taught me.</span></h2>
 
 <div class="a-insights">
-  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Vera</div><span class="mono">01</span><h4>People mix care, and their doctors don't always agree.</h4><blockquote>“I'm open to any kind of practitioner that will improve my health.”<cite>Vera</cite></blockquote></div>
-  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Vera</div><span class="mono">02</span><h4>Data needs context before people trust it.</h4><blockquote>“There are some markers here that the doctor will not request if you didn't mention it.”<cite>Vera</cite></blockquote></div>
-  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Rennie</div><span class="mono">03</span><h4>Accountability keeps people coming back.</h4><blockquote>“The most important thing I can add is the push. A daily push.”<cite>Rennie</cite></blockquote></div>
-  <div class="a-insight"><div class="a-insight__photo asset-slot">Photo · Vera</div><span class="mono">04</span><h4>Finding a provider needs trust signals.</h4><blockquote>“How do I know that that doctor or that practitioner is actually good?”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">01</span><h4>People mix care, and their doctors don't always agree.</h4><blockquote>“I'm open to any kind of practitioner that will improve my health.”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">02</span><h4>Data needs context before people trust it.</h4><blockquote>“There are some markers here that the doctor will not request if you didn't mention it.”<cite>Vera</cite></blockquote></div>
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-rennie-face.webp" width="320" height="320" alt="Rennie" loading="lazy" /><span class="mono">03</span><h4>Accountability keeps people coming back.</h4><blockquote>“The most important thing I can add is the push. A daily push.”<cite>Rennie</cite></blockquote></div>
+  <div class="a-insight"><img class="a-insight__img" src="/media/allyn/person-vera-face.webp" width="320" height="320" alt="Vera" loading="lazy" /><span class="mono">04</span><h4>Finding a provider needs trust signals.</h4><blockquote>“How do I know that that doctor or that practitioner is actually good?”<cite>Vera</cite></blockquote></div>
 </div>
 
 <h2 id="priorities">From insights <span class="dim">to priorities.</span></h2>
