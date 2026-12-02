@@ -1119,3 +1119,9 @@ img[data-zoom] { cursor: zoom-in; }
 @media (max-width: 760px) { .prose .a-survey, .prose .a-wins { grid-template-columns: 1fr; } }
 .a-ambient { border-radius: 20px; overflow: hidden; }
 .a-ambient video { display: block; width: 100%; height: auto; pointer-events: none; }
+/* stats band: content centred in a 1100px grid, three equal columns */
+.prose .a-band { padding-inline: calc((100vw - min(1100px, 100vw - 2 * var(--gutter))) / 2); }
+.prose .a-band .a-band__item { padding: clamp(36px, 5vw, 64px) 24px; align-items: center; text-align: center; }
+.prose .a-band .a-band__item:first-child { padding-left: 24px; border-left: 0; }
+.a-band__item span { max-width: 28ch; }
+@media (max-width: 760px) { .prose .a-band .a-band__item { padding: 36px 24px !important; } }
