@@ -1057,5 +1057,5 @@ img[data-zoom] { cursor: zoom-in; }
 
 /* Allyn: headshots */
 .prose img.c-person__img { width: 100%; aspect-ratio: 1; height: auto; border-radius: 18px; margin-bottom: 8px; display: block; }
-.prose img.a-insight__img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; margin: 0; }
-.prose img.persona__img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; flex: none; margin: 0; }
+.prose img.a-insight__img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: center; margin: 0; }
+.prose img.persona__img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: center; flex: none; margin: 0; }
