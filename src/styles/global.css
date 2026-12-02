@@ -1143,3 +1143,24 @@ img[data-zoom] { cursor: zoom-in; }
 .prose .a-gaps:not(.a-gaps--3) .a-gap > p { min-height: 5.9em; }
 .prose .a-gaps:not(.a-gaps--3) .a-gap__hmw { margin-top: 0; align-self: start; }
 .prose .a-gaps:not(.a-gaps--3) .a-gap { grid-template-rows: auto auto 1fr; }
+
+/* Allyn: full personas */
+.prose .a-personas { width: min(1100px, calc(100vw - 2 * var(--gutter))); margin: 1.4em 0 3em 50%; transform: translateX(-50%); display: flex; flex-direction: column; gap: 20px; }
+.a-persona { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.a-persona__id, .a-persona__detail { padding: 28px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
+.a-persona__id { display: grid; grid-template-columns: 96px 1fr; column-gap: 20px; row-gap: 18px; align-content: start; border-left: 4px solid var(--accent); }
+.prose .a-persona__id img { width: 96px; height: 96px; border-radius: 50%; margin: 0; grid-row: span 1; }
+.a-persona__id > div { align-self: center; }
+.prose .a-persona__id h4 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+.a-persona__tag { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; }
+.prose .a-persona__id dl { grid-column: 1 / -1; margin: 0; display: grid; grid-template-columns: 110px 1fr; row-gap: 8px; font-size: 14px; }
+.a-persona__id dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+.a-persona__id dd { margin: 0; }
+.prose .a-persona__id > p { grid-column: 1 / -1; margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.prose .a-persona__id blockquote { grid-column: 1 / -1; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--accent); font-size: 18px; line-height: 1.35; font-weight: 500; font-style: normal; }
+.a-persona__detail { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; align-content: start; }
+.a-persona__detail .mono { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.prose .a-persona__detail ul { margin: 8px 0 0; padding-left: 16px; display: grid; gap: 5px; font-size: 14px; line-height: 1.4; }
+.a-persona__helps { padding: 16px 18px; border-radius: 14px; background: color-mix(in srgb, var(--accent) 16%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+@media (max-width: 900px) { .a-persona { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .a-persona__detail { grid-template-columns: 1fr; } }

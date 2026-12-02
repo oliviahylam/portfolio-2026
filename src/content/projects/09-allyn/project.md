@@ -202,17 +202,37 @@ None of them let you choose your care approach or find matching providers nearby
 
 <span class="mono a-label" id="people">Personas</span>
 
-<div class="card-grid card-grid--2">
-  <div class="persona">
-    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-maya-face.webp" width="320" height="320" alt="Maya, persona" loading="lazy" /><div><h4>Maya, 31</h4><span>Marketing manager · Oura · functional</span></div></div>
-    <blockquote>“I want to lower my numbers naturally, with a plan that fits 60-hour weeks.”</blockquote>
-    <dl><dt>Goal</dt><dd>Lower blood pressure and cholesterol</dd><dt>Allyn helps</dt><dd>A functional heart pathway and clinics near work</dd></dl>
+<div class="a-personas">
+<div class="a-persona">
+  <div class="a-persona__id">
+    <img src="/media/allyn/person-maya-face.webp" width="320" height="320" alt="Maya Torres" loading="lazy" />
+    <div><h4>Maya Torres</h4><span class="a-persona__tag">The functional planner</span></div>
+    <dl><dt>Age</dt><dd>31</dd><dt>Occupation</dt><dd>Marketing manager</dd><dt>Health</dt><dd>High cholesterol &amp; hypertension</dd><dt>Tracker</dt><dd>Oura Ring</dd><dt>Care</dt><dd>Functional &amp; holistic</dd><dt>Goal</dt><dd>Lower blood pressure &amp; LDL naturally</dd></dl>
+    <p>Maya already reads her own labs and cooks healthy. But launch weeks, stress and desk lunches keep pushing her blood pressure and cholesterol up.</p>
+    <blockquote>“I know my numbers. I want to lower them naturally, with a plan that fits 60-hour weeks.”</blockquote>
   </div>
-  <div class="persona">
-    <div class="persona__head"><img class="persona__img" src="/media/allyn/person-kevin-face.webp" width="320" height="320" alt="Kevin, persona" loading="lazy" /><div><h4>Kevin, 27</h4><span>Finance · WHOOP · Western + Chinese</span></div></div>
-    <blockquote>“WHOOP says my recovery is in the red. I don't know where to start.”</blockquote>
-    <dl><dt>Goal</dt><dd>Sleep better</dd><dt>Allyn helps</dt><dd>Beginner sleep lessons and acupuncturists nearby</dd></dl>
+  <div class="a-persona__detail">
+    <div><span class="mono">Goals</span><ul><li>Lower BP and LDL without more pills</li><li>Build a functional plan for her heart</li><li>Find a functional doctor near her office</li></ul></div>
+    <div><span class="mono">Frustrations</span><ul><li>Lots of research, never enough time</li><li>Oura shows stress, not what to change</li><li>Doctors jump straight to statins</li></ul></div>
+    <div><span class="mono">Behaviours</span><ul><li>Checks her BP with a home cuff</li><li>Listens to functional health podcasts</li><li>Meal-preps Mediterranean on Sundays</li></ul></div>
+    <div class="a-persona__helps"><span class="mono">How Allyn helps</span><ul><li>A functional pathway for heart health</li><li>Links BP spikes to stress, sleep and food</li><li>Maps functional clinics near work</li></ul></div>
   </div>
+</div>
+<div class="a-persona">
+  <div class="a-persona__id">
+    <img src="/media/allyn/person-kevin-face.webp" width="320" height="320" alt="Kevin Liu" loading="lazy" />
+    <div><h4>Kevin Liu</h4><span class="a-persona__tag">The curious beginner</span></div>
+    <dl><dt>Age</dt><dd>27</dd><dt>Occupation</dt><dd>Finance (long hours)</dd><dt>Health</dt><dd>Beginner, curious to learn</dd><dt>Tracker</dt><dd>WHOOP</dd><dt>Care</dt><dd>Western + Chinese medicine</dd><dt>Goal</dt><dd>Improve his sleep quality</dd></dl>
+    <p>Kevin is a banking analyst who often works past midnight on late coffee. His WHOOP shows poor sleep, but he doesn’t know what to change. He grew up with Chinese remedies and wants to blend them safely with Western advice.</p>
+    <blockquote>“WHOOP says my recovery is in the red. I just want to sleep better, and I don’t know where to start.”</blockquote>
+  </div>
+  <div class="a-persona__detail">
+    <div><span class="mono">Goals</span><ul><li>Fall asleep faster and wake up rested</li><li>Learn health basics without hours of reading</li><li>Try Chinese medicine alongside Western advice</li></ul></div>
+    <div><span class="mono">Frustrations</span><ul><li>Recovery scores with no plan to fix them</li><li>Health advice online feels overwhelming</li><li>Unsure what in Chinese medicine is safe</li></ul></div>
+    <div><span class="mono">Behaviours</span><ul><li>Drinks coffee late to get through deals</li><li>Checks WHOOP but rarely changes habits</li><li>Asks friends and Reddit for sleep tips</li></ul></div>
+    <div class="a-persona__helps"><span class="mono">How Allyn helps</span><ul><li>A beginner Western + Chinese pathway</li><li>Short, plain-language sleep lessons</li><li>Finds acupuncturists or sleep clinics nearby</li></ul></div>
+  </div>
+</div>
 </div>
 
 <span class="mono a-label" id="journeys">Journey &amp; empathy maps</span>
