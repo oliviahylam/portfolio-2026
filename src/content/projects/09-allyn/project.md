@@ -21,14 +21,6 @@ outcome: "Concept rated 4.9 / 5 by interviewees; 4 of 4 said they'd use it"
 industry: Health · Wearables · AI
 tools: [Figma, Claude, Zoom, Seedance, Nano Banana, Premiere Pro]
 skills: [AI product design, UX research, Product strategy, Branding, UI design system, Prototyping]
-ai:
-  inProduct: "An AI agent builds a personal pathway from your care approach and goals, explains your data in plain words, and Ask Allyn answers questions using your connected wearable data."
-  inProcess:
-    - { tool: "Figma", role: "Design & prototyping", note: "Design, prototyping, variables and Figma Slides for the start-up deck." }
-    - { tool: "Claude", role: "Research synthesis & prototyping", note: "AI-assisted research synthesis and prototyping." }
-    - { tool: "Zoom", role: "Interviews", note: "Running the four in-depth interviews." }
-    - { tool: "Nano Banana", role: "Image generation", note: "Staging the screens as floating devices for the hero visuals." }
-    - { tool: "Seedance", role: "Video generation", note: "Animating the hero mockup into the cover film." }
 parts:
   - { label: At a glance, anchor: glance }
   - { label: Problem, anchor: problem }
@@ -391,12 +383,6 @@ I interviewed four wearable users and walked them through the mid-fidelity wiref
 </div>
 </div>
 
-<span class="mono a-label">Brand in motion · micro-interactions</span>
-
-Calm, soft and never urgent: things glow and glide rather than flash or bounce.
-
-<div class="card-grid card-grid--4">
-  <div class="asset-slot">Placeholder · sliding nav bubble</div>
   <div class="asset-slot">Placeholder · wearable ring glowing on</div>
   <div class="asset-slot">Placeholder · hold-to-speak, “Listening…”</div>
   <div class="asset-slot">Placeholder · pulsing top-match pin</div>
@@ -419,15 +405,6 @@ Speculative concepts for smart glasses and mixed reality, following Kevin and Ma
 
 </div>
 
-<div class="carousel" data-carousel data-label="Design elements for glasses">
-<div class="carousel__track">
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">01 · Where things go</span><img src="/media/allyn/glasses-el-1.webp" width="1040" height="800" alt="Glasses design elements: Where things go" loading="lazy" /></figure></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">02 · Glance cards & priority</span><img src="/media/allyn/glasses-el-2.webp" width="1040" height="800" alt="Glasses design elements: Glance cards & priority" loading="lazy" /></figure></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">03 · Input & voice</span><img src="/media/allyn/glasses-el-3.webp" width="1040" height="800" alt="Glasses design elements: Input & voice" loading="lazy" /></figure></div>
-<div class="carousel__slide"><figure class="c-card" style="margin:0;min-height:0"><span class="mono">04 · Colour & legibility</span><img src="/media/allyn/glasses-el-4.webp" width="1040" height="800" alt="Glasses design elements: Colour & legibility" loading="lazy" /></figure></div>
-</div>
-</div>
-
 <h2 id="designing-for-ai">Show the evidence. <span class="dim">The doctor decides.</span></h2>
 
 
@@ -444,16 +421,7 @@ How one reading becomes something you can act on:
 
 <h2 id="ai-workflow">Designing with AI <span class="dim">as a creative partner.</span></h2>
 
-Each tool had one job, from the first idea to the final cut. I checked every output and kept the design decisions with me.
-
-<div class="a-pipe" aria-label="AI workflow from ideation to final edit">
-  <div class="a-stage"><span class="a-stage__n">01</span><span class="a-stage__s">Think</span><div class="a-stage__logos"><img src="/tools/claude.svg" alt="" width="28" height="28" /></div><b>Claude</b><p>Ideation, planning, research, logic flows</p></div>
-  <div class="a-stage"><span class="a-stage__n">02</span><span class="a-stage__s">Design</span><div class="a-stage__logos"><img src="/tools/figma.svg" alt="" width="28" height="28" /></div><b>Figma</b><p>User flows and mid-fidelity wireframes</p></div>
-  <div class="a-stage"><span class="a-stage__n">03</span><span class="a-stage__s">Refine</span><div class="a-stage__logos"><img src="/tools/figma.svg" alt="" width="28" height="28" /><img src="/tools/claude.svg" alt="" width="28" height="28" /></div><b>Figma → Claude MCP</b><p>Polished screens and end cards</p></div>
-  <div class="a-stage"><span class="a-stage__n">04</span><span class="a-stage__s">Prototype</span><div class="a-stage__logos"><img src="/tools/figma.svg" alt="" width="28" height="28" /></div><b>Figma agent</b><p>High-fidelity prototype and micro-interactions</p></div>
-  <div class="a-stage"><span class="a-stage__n">05</span><span class="a-stage__s">Generate</span><div class="a-stage__logos"><img src="/tools/nano-banana.svg" alt="" width="28" height="28" /><img src="/tools/seedance.svg" alt="" width="28" height="28" /></div><b>Nano Banana + Seedance</b><p>Stills, product animations, campaign video</p></div>
-  <div class="a-stage"><span class="a-stage__n">06</span><span class="a-stage__s">Edit</span><div class="a-stage__logos"><img src="/tools/adobe-premiere.svg" alt="" width="28" height="28" /></div><b>Premiere Pro</b><p>Editing and putting it all together</p></div>
-</div>
+I used a different tool for each job, from the first idea to the final cut. I checked every output and kept the design decisions with me.
 
 <div class="a-tools">
   <div class="a-tool"><img src="/tools/claude.svg" alt="" width="40" height="40" /><div><b>Claude <span class="a-tool__tag">Ideation &amp; research</span></b><p>Brainstorming, planning, research synthesis, organising findings and mapping the logic flows behind each feature.</p></div></div>
