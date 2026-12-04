@@ -168,8 +168,6 @@ export const site = {
       ],
     },
     { title: 'Hand tracking', tool: 'TouchDesigner', note: 'A real-time hand-tracking experiment. A wireframe shape follows one hand, and a frame stretched between both hands turns the camera feed into pixels, colour and particles.', media: '/media/playground/hand-tracking.mp4' as string | null, controls: true, tools: ['TouchDesigner'] },
-    { title: '[Experiment title]', tool: 'Code', note: '[One line]', media: null as string | null },
-    { title: '[Experiment title]', tool: 'AI tools', note: '[One line]', media: null as string | null },
   ] as { title: string; tool: string; note: string; media: string | null; sound?: boolean; controls?: boolean; tools?: string[]; fit?: 'contain'; posters?: { title: string; note: string; src: string; w: number; h: number }[] }[],
 
   // Offscreen — the second Playground tab: drawing, painting and ceramics. Images in public/media/offscreen/.
