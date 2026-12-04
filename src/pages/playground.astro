@@ -34,7 +34,7 @@ const isVideo = (s: string) => /\.(mp4|webm|mov)$/i.test(s);
         </div>
       ) : (
         <div class="pg-item">
-          <div class:list={["tile", { "tile--contain": x.fit === "contain" }]}>{x.media && (isVideo(x.media) ? <video src={x.media} autoplay muted loop playsinline data-sound={x.sound ? "" : undefined} data-expand={x.sound ? "" : undefined} aria-label={x.title} /> : <img src={x.media} alt={x.title} loading="lazy" data-zoom={x.fit === "contain" ? "" : undefined} />)}</div>
+          <div class:list={["tile", { "tile--contain": x.fit === "contain" }]}>{x.media && (isVideo(x.media) ? <video src={x.media} autoplay muted loop playsinline data-sound={x.sound ? "" : undefined} data-expand={x.sound || x.controls ? "" : undefined} data-controls={x.controls ? "" : undefined} aria-label={x.title} /> : <img src={x.media} alt={x.title} loading="lazy" data-zoom={x.fit === "contain" ? "" : undefined} />)}</div>
           <div class="pg-item__head"><h3>{x.title}</h3><span class="mono muted">{x.tool}</span></div>
           <p>{x.note}</p>
           {x.tools && <Tools tools={x.tools} />}

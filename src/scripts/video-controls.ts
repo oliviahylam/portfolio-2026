@@ -13,7 +13,7 @@ const ICON = {
 };
 const LONG = 12;
 
-document.querySelectorAll<HTMLVideoElement>('.prose video, .story-cover video, .ed-cover video, .cover video, .pg-item video[data-sound]').forEach((v) => {
+document.querySelectorAll<HTMLVideoElement>('.prose video, .story-cover video, .ed-cover video, .cover video, .pg-item video[data-sound], .pg-item video[data-controls]').forEach((v) => {
   if (v.closest('.a-ambient')) return; // ambient loops: no controls
   const wrap = document.createElement('span');
   wrap.className = 'vid';
@@ -107,7 +107,7 @@ document.querySelectorAll<HTMLVideoElement>('.prose video, .story-cover video, .
     ex.type = 'button';
     ex.className = 'vid__btn';
     ex.innerHTML = ICON.expand;
-    ex.setAttribute('aria-label', 'Watch fullscreen with sound');
+    ex.setAttribute('aria-label', v.hasAttribute('data-sound') ? 'Watch fullscreen with sound' : 'Watch fullscreen');
     ex.addEventListener('click', open);
     bar.appendChild(ex);
     v.addEventListener('click', open);
