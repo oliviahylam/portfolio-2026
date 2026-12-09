@@ -1,4 +1,7 @@
 // "Ask AI Olivia": answers only from /ask-index.json (built from the case studies + site data).
+// When ANTHROPIC_API_KEY is set in Vercel, every typed question goes to /api/ask first (Claude,
+// grounded in the same index, with the conversation so far). If that isn't available, the
+// built-in rule-based answers below take over:
 // 1) general questions → overview + category buttons
 // 2) category buttons → blurb + project cards that link to the case studies
 // 3) skill / tool searches → the projects that best show it
@@ -26,6 +29,8 @@ export function initAsk() {
   const input = panel.querySelector<HTMLInputElement>('[data-ask-input]')!;
   const starters = panel.querySelector<HTMLElement>('[data-ask-starters]');
 
+  const history: { role: 'user' | 'assistant'; content: string }[] = [];
+  let aiOff = false; // set once /api/ask says it isn't configured, so we stop trying
   const scroll = () => (log.scrollTop = log.scrollHeight);
   const bubble = (who: 'me' | 'bot') => {
     const el = document.createElement('div');
@@ -38,6 +43,15 @@ export function initAsk() {
     const p = document.createElement('p');
     p.textContent = text;
     el.appendChild(p);
+    scroll();
+    history.push({ role: who === 'me' ? 'user' : 'assistant', content: text });
+    return el;
+  };
+  const typing = () => {
+    const el = bubble('bot');
+    el.classList.add('msg--typing');
+    el.innerHTML = '<span></span><span></span><span></span>';
+    el.setAttribute('aria-label', 'Thinking');
     scroll();
     return el;
   };
@@ -121,6 +135,34 @@ export function initAsk() {
     try { ix = await load(); } catch { say(`Sorry, I couldn't load my notes. Email the real Olivia at ${(window as any).__ASK_EMAIL__ ?? ''}.`); return; }
     const nq = norm(q);
 
+    // 0. real AI first (when configured): it reads the case studies and writes the answer
+    if (!aiOff) {
+      const wait = typing();
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 15000);
+        const res = await fetch('/api/ask', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ q, history: history.slice(0, -1).slice(-8) }),
+          signal: ctrl.signal,
+        });
+        clearTimeout(timer);
+        wait.remove();
+        if (res.status === 503 || res.status === 404 || res.status === 405) aiOff = true;
+        if (res.ok) {
+          const data = await res.json();
+          const el = say(data.answer);
+          const list = (data.projects ?? []).map((id: string) => byId(ix, id)).filter(Boolean) as Project[];
+          if (list.length) cards(el, list);
+          if (data.areas) categoryButtons(ix, el);
+          return;
+        }
+      } catch {
+        wait.remove();
+      }
+    }
+
     // 1. a specific project by name
     const named = ix.projects.filter((p) => p.title.length > 3 && has(q, p.title.split(/[:/(]/)[0].trim()));
     if (named.length === 1) {
@@ -190,16 +232,6 @@ export function initAsk() {
       return;
     }
 
-    // 5. open question → grounded AI (if set up), otherwise a helpful fallback
-    try {
-      const res = await fetch('/api/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q }) });
-      if (!res.ok) throw new Error();
-      const data = await res.json();
-      const el = say(data.answer);
-      const list = (data.projects ?? []).map((id: string) => byId(ix, id)).filter(Boolean) as Project[];
-      if (list.length) cards(el, list);
-      return;
-    } catch {}
     say(`I don't have that in my portfolio notes, so the real Olivia is the best person to ask: ${ix.email}. I can tell you about her projects, skills, process or experience.`);
   }
 

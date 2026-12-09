@@ -6,6 +6,18 @@ import { ask } from '../data/ask';
 
 const clean = (s?: string) => (s ?? '').replace(/\s+/g, ' ').trim();
 const isPlaceholder = (s?: string) => !s || /\[[^\]]+\]/.test(s);
+// plain text of a case study body for the AI (no HTML, markdown, links or media)
+const bodyText = (md?: string) =>
+  clean(
+    (md ?? '')
+      .replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/[#*_>`|]+/g, ' ')
+      .replace(/\[[^\]]*placeholder[^\]]*\]/gi, ' ')
+      .replace(/&[a-z]+;/g, ' ')
+  ).slice(0, 9000);
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
 export const GET: APIRoute = async () => {
@@ -24,6 +36,10 @@ export const GET: APIRoute = async () => {
         tools: (d.tools ?? []).map(clean),
         url: `/work/${p.id}`,
         locked: Boolean(d.locked),
+        timeline: clean(d.timeline),
+        deliverables: clean(d.deliverables),
+        // password-protected case studies keep their text private
+        text: d.locked ? '' : bodyText((p as any).body),
         thumb: d.thumb?.src ?? (typeof d.cover === 'object' ? d.cover?.src : null) ?? null,
       };
     });
