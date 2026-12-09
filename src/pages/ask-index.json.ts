@@ -46,11 +46,11 @@ export const GET: APIRoute = async () => {
 
   const fill = (s: string) =>
     s
-      .replace('{email}', site.email)
-      .replace('{location}', site.location)
+      .replaceAll('{email}', site.email)
+      .replaceAll('{location}', site.location)
       .replace('{status}', site.status)
-      .replace('{currently}', site.currently)
-      .replace('{previously}', site.previously)
+      .replaceAll('{currently}', site.currently)
+      .replaceAll('{previously}', site.previously)
       .replace('{tools}', site.about.tools.join(', '));
 
   const body = {
@@ -63,6 +63,7 @@ export const GET: APIRoute = async () => {
     followUp: ask.followUp,
     categories: ask.categories,
     facts: ask.facts.map((f) => ({ terms: f.terms, answer: fill(f.answer) })),
+    topics: ask.topics.map((t) => ({ ...t, answer: fill(t.answer) })),
     projects: [...projects, ...playground],
   };
   return new Response(JSON.stringify(body), { headers: { 'content-type': 'application/json' } });

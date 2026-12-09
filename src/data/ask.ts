@@ -65,6 +65,32 @@ export const ask = {
     },
   ] as AskCategory[],
 
+  // Questions answered with a written reply (no buttons). Placeholders are filled from site.ts.
+  topics: [
+    {
+      id: 'personal',
+      terms: ['like doing', 'likes doing', 'enjoy doing', 'hobbies', 'hobby', 'free time', 'spare time', 'outside of work', 'off the clock', 'for fun', 'weekend', 'interests', 'personality', 'fun fact', 'coffee', 'music', 'favourite', 'favorite'],
+      answer: "Outside of design, Olivia is usually planning her next trip to try new cuisines and learn about different cultures. Brunch is her favourite meal, fall is her favourite season, and she loves all things fashion and makeup. A few more: she has KAYTRANADA on repeat, orders an almond matcha latte, and always has her earphones.",
+    },
+    {
+      id: 'enjoy',
+      terms: ['enjoy', 'passionate', 'passion', 'love about design', 'favourite kind', 'favorite kind', 'excited', 'motivat', 'inspire', 'drives her', 'what kind of work', 'kind of projects', 'dream'],
+      answer: "Olivia is happiest on work that is new: projects that use emerging technology or AI to push past what's already possible, without losing visual craft. Her favourite projects mix the two, like Allyn, an AI health product she branded and designed solo, and the M&M'S campaign, where generative AI was the whole production pipeline.",
+      projects: ['allyn', 'silverside-mms'],
+    },
+    {
+      id: 'process',
+      terms: ['process', 'approach', 'how does she work', 'how she works', 'workflow', 'method', 'philosophy', 'values', 'principles', 'how does she design', 'way of working'],
+      answer: "Olivia's process starts wide and ends sharp: she explores lots of directions, then edits ruthlessly. She uses AI and technology to move fast, but never rushes the visual craft. On product work that means research and interviews first, then flows, mid-fidelity testing and iteration. Allyn shows the full process from survey to high-fidelity prototype.",
+      projects: ['allyn'],
+    },
+    {
+      id: 'who',
+      terms: ['who is', 'who are you', 'background', 'where is she from', 'where are you from', 'hong kong', 'introduce', 'tell me about olivia', 'tell me about her', 'about olivia', 'about yourself', 'bio'],
+      answer: "Olivia is a Hong Kong-born designer and AI creative technologist based in {location}. She has worked with emerging tech and AI since its early days, including design internships at {previously} and {currently}, and she cares a lot about visual craft.",
+    },
+  ] as { id: string; terms: string[]; answer: string; projects?: string[] }[],
+
   // Plain facts the assistant can answer directly.
   facts: [
     { terms: ['contact', 'email', 'reach', 'hire', 'get in touch'], answer: 'You can email Olivia at {email}.' },
