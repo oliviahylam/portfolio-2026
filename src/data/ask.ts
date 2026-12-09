@@ -18,7 +18,7 @@ export const ask = {
     "Hi! I'm the AI version of Olivia. Ask me what she can do, or search for a skill and I'll point you to the projects that show it.",
 
   overview:
-    'Olivia has a foundation in traditional design, brand and identity, and a lot of experience with emerging tech: designing AI products, using generative AI in her process, and designing for XR and other advanced technology.',
+    'Olivia has a foundation in traditional design, brand and identity, and hands-on experience with emerging tech: designing AI products, using generative AI in her process, and designing for XR and other advanced technology.',
 
   followUp: 'What would you like to know more about?',
 
