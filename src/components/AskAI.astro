@@ -16,17 +16,17 @@ const first = raw.startsWith('[') ? 'me' : raw.split(' ')[0];
       <div><strong>Chat with AI {first}</strong><small>Answers come only from my portfolio and resume</small></div>
     </div>
     <div class="ask-log" data-ask-log aria-live="polite">
-      <p class="msg msg--bot">Hey! I'm the AI version of {first} — the real one is busy designing. Ask me about my work, process or resume.</p>
+      <p class="msg msg--bot">Hi! I'm the AI version of {first}. Ask me what she can do, or search for a skill and I'll point you to the projects that show it.</p>
     </div>
-    <div class="ask-suggest" data-show="product">
-      {site.lenses.product.suggestions.map((s) => <button type="button" class="chip" data-ask-suggest>{s}</button>)}
-    </div>
-    <div class="ask-suggest" data-show="brand">
-      {site.lenses.brand.suggestions.map((s) => <button type="button" class="chip" data-ask-suggest>{s}</button>)}
+    <div class="ask-suggest" data-ask-starters>
+      <button type="button" class="chip" data-ask-suggest>What can Olivia do?</button>
+      <button type="button" class="chip" data-ask-suggest>Show me her AI work</button>
+      <button type="button" class="chip" data-ask-suggest>Has she done branding?</button>
+      <button type="button" class="chip" data-ask-suggest>Any XR or AR work?</button>
     </div>
     <form class="ask-form" data-ask-form>
       <label for="ask-input" class="skip">Your question</label>
-      <input id="ask-input" name="q" autocomplete="off" placeholder="Ask me anything…" data-ask-input />
+      <input id="ask-input" name="q" autocomplete="off" placeholder="Ask about a skill, project or experience…" data-ask-input />
       <button type="submit">Ask →</button>
     </form>
     <p class="ask-note">AI can make mistakes. For anything important, email me.</p>
@@ -37,10 +37,10 @@ const first = raw.startsWith('[') ? 'me' : raw.split(' ')[0];
   window.__ASK_EMAIL__ = email;
 </script>
 <script>
+  import { initAsk } from '../scripts/ask';
   const root = document.querySelector<HTMLElement>('.ask')!;
   const toggle = root.querySelector<HTMLButtonElement>('[data-ask-toggle]')!;
   const panel = root.querySelector<HTMLElement>('[data-ask-panel]')!;
-  const log = panel.querySelector<HTMLElement>('[data-ask-log]')!;
   const input = panel.querySelector<HTMLInputElement>('[data-ask-input]')!;
   const setOpen = (open: boolean) => {
     panel.hidden = !open;
@@ -49,34 +49,7 @@ const first = raw.startsWith('[') ? 'me' : raw.split(' ')[0];
   };
   toggle.addEventListener('click', () => setOpen(panel.hidden));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) { setOpen(false); toggle.focus(); } });
-  document.addEventListener('click', (e) => { if (!panel.hidden && !root.contains(e.target as Node)) setOpen(false); });
+  document.addEventListener('click', (e) => { if (!panel.hidden && !root.contains(e.target as Node) && (e.target as Element).isConnected) setOpen(false); });
   document.querySelectorAll('[data-ask-open]').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); setOpen(true); }));
-
-  const add = (text: string, who: 'me' | 'bot') => {
-    const p = document.createElement('p');
-    p.className = `msg msg--${who}`;
-    p.textContent = text;
-    log.appendChild(p);
-    log.scrollTop = log.scrollHeight;
-  };
-  async function ask(q: string) {
-    add(q, 'me');
-    try {
-      // Next step: an /api/ask endpoint that answers only from the portfolio + resume.
-      const res = await fetch('/api/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q }) });
-      if (!res.ok) throw new Error('not ready');
-      const data = await res.json();
-      add(data.answer, 'bot');
-    } catch {
-      add(`I'm still being trained on my portfolio — for now, email the real me at ${(window as any).__ASK_EMAIL__}.`, 'bot');
-    }
-  }
-  panel.querySelector('[data-ask-form]')!.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const q = input.value.trim();
-    if (!q) return;
-    input.value = '';
-    ask(q);
-  });
-  panel.querySelectorAll<HTMLButtonElement>('[data-ask-suggest]').forEach((b) => b.addEventListener('click', () => ask(b.textContent || '')));
+  initAsk();
 </script>

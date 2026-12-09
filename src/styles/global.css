@@ -1206,3 +1206,19 @@ img[data-zoom] { cursor: zoom-in; }
 .prose .a-wide { width: min(1100px, calc(100vw - 2 * var(--gutter))); margin: 1.6em 0 1.6em 50%; transform: translateX(-50%); }
 .prose figure.a-wide img { width: 100%; height: auto; border-radius: 20px; display: block; cursor: zoom-in; }
 .prose .a-campaign video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 20px; display: block; background: #000; }
+
+/* Ask AI: rich answers */
+.msg p { margin: 0; }
+.msg--bot { max-width: 100%; display: flex; flex-direction: column; gap: 10px; }
+.msg__sub { font-size: 12px !important; color: var(--muted); font-family: var(--font-mono); letter-spacing: .02em; }
+.msg__chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.msg__chips .chip { font-size: 13px; cursor: pointer; background: var(--bg); }
+.msg__chips .chip:hover { border-color: var(--accent); color: var(--fg); }
+.msg__cards { display: grid; gap: 6px; }
+.ask-card { position: relative; display: flex; flex-direction: column; gap: 2px; padding: 10px 34px 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); text-decoration: none; transition: border-color .2s; }
+.ask-card:hover { border-color: var(--accent); }
+.ask-card__t { font-size: 14px; font-weight: 600; }
+.ask-card__c { font-size: 12px; color: var(--muted); }
+.ask-card__w { font-size: 11px; color: var(--accent); font-family: var(--font-mono); margin-top: 2px; }
+.ask-card__go { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.ask-card:hover .ask-card__go { color: var(--accent); }
