@@ -1,7 +1,6 @@
 ---
 title: Allyn
 year: 2026
-inProgress: true
 lens: [product]
 template: case-study
 theme: allyn
@@ -330,8 +329,6 @@ I interviewed four wearable users and walked them through the mid-fidelity wiref
 <h2 id="brand">Brand <span class="dim">identity.</span></h2>
 
 <figure class="a-wide"><img src="/media/allyn/brand-stylescape.webp" width="2200" height="1599" alt="Allyn brand stylescape: logo, gradients, typography, signature UI and icons" loading="lazy" data-zoom /></figure>
-
-<div class="asset-slot asset-slot--video a-wide">Placeholder · product mockup</div>
 
 <h2 id="beyond-the-phone">Allyn <span class="dim">beyond the phone.</span></h2>
 
