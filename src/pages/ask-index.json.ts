@@ -37,6 +37,7 @@ export const GET: APIRoute = async () => {
         url: `/work/${p.id}`,
         locked: Boolean(d.locked),
         timeline: clean(d.timeline),
+        context: clean((d.extraFacts ?? []).find((f: any) => f.label === 'Context')?.value),
         deliverables: clean(d.deliverables),
         // password-protected case studies keep their text private
         text: d.locked ? '' : bodyText((p as any).body),
