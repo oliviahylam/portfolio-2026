@@ -8,7 +8,9 @@ type Turn = { role: 'user' | 'assistant'; content: string };
 
 let cached: { at: number; system: string; ids: Set<string>; cats: Set<string> } | null = null;
 
+// RESUME_TEXT is set privately in Vercel (not in this public repo), so the resume itself stays off the site.
 async function buildSystem(origin: string) {
+  const resume = String(process.env.RESUME_TEXT ?? '').slice(0, 12000).trim();
   if (cached && Date.now() - cached.at < 10 * 60 * 1000) return cached;
   const index = await (await fetch(`${origin}/ask-index.json`)).json();
   const data = {
@@ -37,6 +39,7 @@ async function buildSystem(origin: string) {
 
 RULES
 - Answer ONLY from the PORTFOLIO DATA below. Never invent projects, employers, dates, numbers, clients, tools or skills.
+- You may also use the RESUME section (if present) for experience, education, clients, skills and software. Never share a phone number, address or any password.
 - If the answer isn't in the data, say so plainly and suggest emailing ${index.email}.
 - Speak about Olivia in the third person. Warm, confident but modest, specific. Never say "a lot of". UK spelling. No em dashes.
 - Be concise: usually 2 to 4 sentences. Use concrete details from the case studies (what she did, how, the result) rather than generic praise.
@@ -48,7 +51,7 @@ RULES
 Return JSON only, no prose around it: {"answer": string, "projects": string[], "areas": boolean}
 
 PORTFOLIO DATA
-${JSON.stringify(data)}`;
+${JSON.stringify(data)}${resume ? `\n\nRESUME\n${resume}` : ''}`;
   cached = { at: Date.now(), system, ids: new Set(index.projects.map((p: any) => p.id)), cats: new Set() };
   return cached;
 }
