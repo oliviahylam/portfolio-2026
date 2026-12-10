@@ -34,7 +34,6 @@ const role = d.role && !d.role.startsWith('[') ? d.role : null;
     <div class="card__main">
       <span class="mono muted">{num} {d.category} · {d.year}</span>
       <h3 class="card__title">{d.title}</h3>
-      {role && <span class="card__role mono">Role · {role}</span>}
       <p class="card__summary">{d.summary}</p>
     </div>
     <div class="card__side">

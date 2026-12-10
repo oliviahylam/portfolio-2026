@@ -18,10 +18,10 @@ const { Content } = await render(project);
 const siblings = (await getProjects(lens, d.group)).filter((p) => !p.data.comingSoon);
 const i = siblings.findIndex((p) => p.id === project.id);
 const next = siblings[(i + 1) % siblings.length];
-// Opening box: role, deliverables, timeline and (occasionally) context. Skills and software sit below.
+// Opening box: deliverables, timeline and (occasionally) context. Skills and software sit below.
 const contextFact = d.extraFacts.find((f) => f.label === 'Context')?.value;
 const facts = [
-  ['Role', d.role], ['Deliverables', d.deliverables], ['Timeline', d.timeline], ['Context', contextFact],
+  ['Deliverables', d.deliverables], ['Timeline', d.timeline], ['Context', contextFact],
 ].filter(([, v]) => v) as [string, string][];
 const skills = d.skills.length ? d.skills : d.tags;
 const editorial = d.template === 'editorial';
