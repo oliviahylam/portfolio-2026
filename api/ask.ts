@@ -50,7 +50,7 @@ RULES
 - Set "areas": true ONLY when the visitor asks a broad, open question about everything Olivia can do (e.g. "what can she do?", "what are her skills?"), so the site can offer buttons to explore each area. Otherwise false.
 - If the visitor asks something unrelated to Olivia or her work, politely steer back.
 
-Return JSON only, no prose around it: {"answer": string, "projects": string[], "areas": boolean}
+Always reply by calling the "reply" tool.
 
 PORTFOLIO DATA
 ${JSON.stringify(data)}${resume ? `\n\nRESUME\n${resume}` : ''}`;
@@ -86,12 +86,33 @@ export default async function handler(request: Request) {
   const res = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-    body: JSON.stringify({ model: 'claude-haiku-5-5', max_tokens: 900, system, messages: merged }),
+    body: JSON.stringify({
+      model: 'claude-haiku-5-5',
+      max_tokens: 900,
+      system,
+      messages: merged,
+      // a tool call guarantees well-formed fields (quotes inside the answer can't break it)
+      tools: [{
+        name: 'reply',
+        description: 'Send the answer to the visitor.',
+        input_schema: {
+          type: 'object',
+          properties: {
+            answer: { type: 'string', description: 'The answer, 2 to 4 sentences.' },
+            projects: { type: 'array', items: { type: 'string' }, description: 'Up to 4 project ids, most relevant first.' },
+            areas: { type: 'boolean', description: 'True only for broad "what can she do" questions.' },
+          },
+          required: ['answer', 'projects', 'areas'],
+        },
+      }],
+      tool_choice: { type: 'tool', name: 'reply' },
+    }),
   });
   if (!res.ok) return new Response('Upstream error', { status: 502 });
   const data = await res.json();
   // join every text block (the reply can contain more than one block)
-  const text: string = (data?.content ?? []).filter((b: any) => b?.type === 'text').map((b: any) => b.text).join('\n').trim();
+  const call = (data?.content ?? []).find((b: any) => b?.type === 'tool_use' && b?.input);
+  const text: string = call ? JSON.stringify(call.input) : (data?.content ?? []).filter((b: any) => b?.type === 'text').map((b: any) => b.text).join('\n').trim();
   let out: { answer: string; projects: string[]; areas: boolean } = { answer: '', projects: [], areas: false };
   const start = text.indexOf('{');
   const end = text.lastIndexOf('}');
