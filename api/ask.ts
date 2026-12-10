@@ -59,6 +59,10 @@ ${JSON.stringify(data)}${resume ? `\n\nRESUME\n${resume}` : ''}`;
 }
 
 export default async function handler(request: Request) {
+  // GET /api/ask → which settings are present (never their values)
+  if (request.method === 'GET') {
+    return new Response(JSON.stringify({ ai: Boolean(process.env.ANTHROPIC_API_KEY), resume: Boolean(String(process.env.RESUME_TEXT ?? '').trim()), resumeChars: String(process.env.RESUME_TEXT ?? '').trim().length }), { headers: { 'content-type': 'application/json' } });
+  }
   if (request.method !== 'POST') return new Response('Method not allowed', { status: 405 });
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) return new Response('Not configured', { status: 503 });
