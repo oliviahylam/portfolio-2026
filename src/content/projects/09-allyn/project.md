@@ -387,11 +387,15 @@ I used a different tool for each job, from the first idea to the final cut. I ch
 
 <h2 id="next">What comes <span class="dim">next.</span></h2>
 
+<p>After sharing Allyn with mentors and leaders in the industry, the clearest feedback was to focus. Allyn currently tries to solve several problems wearable users face, from understanding their data to preparing for appointments and finding the right care.</p>
+
+<p>Moving forward, I would narrow Allyn to one main problem: people not knowing how to approach their data when they want to improve their stats through their preferred way of looking after their health. That means building the product around its first two features, the personal pathway and insights with experiments. They are the most unique and practical part of Allyn, giving each person a curated plan that respects how they choose to heal and improve their fitness. From there, I would add one or two sub-features that build directly on those two, rather than expanding into separate problems.</p>
+
 <div class="card-grid card-grid--4">
-  <div class="info-card"><h4>01</h4><p>Test the v3 prototype with users.</p></div>
-  <div class="info-card"><h4>02</h4><p>Partner with wearable companies for data access.</p></div>
-  <div class="info-card"><h4>03</h4><p>Design a privacy-first data model.</p></div>
-  <div class="info-card"><h4>04</h4><p>Find a pricing model, starting with a free tier.</p></div>
+  <div class="info-card"><h4>01</h4><p>Narrow Allyn to the personal pathway and insights.</p></div>
+  <div class="info-card"><h4>02</h4><p>Design one or two sub-features that build on them.</p></div>
+  <div class="info-card"><h4>03</h4><p>Test the focused version with wearable users.</p></div>
+  <div class="info-card"><h4>04</h4><p>Partner with wearable companies for data access.</p></div>
 </div>
 
-<div class="asset-slot">Placeholder · my reflection, 2 to 3 sentences</div>
+
