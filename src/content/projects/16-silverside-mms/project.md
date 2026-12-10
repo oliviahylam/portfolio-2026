@@ -109,23 +109,36 @@ Customers had been noticing fewer red M&M’S in their packages and were discuss
 
 We went through three rounds of experimentation before landing on the final campaign.
 
-### Round 01 · Creative concepts
+### Round 01 · A satirical beauty campaign
 
-The first round explored different creative concepts: different creative worlds, visual styles and forms of narration.
+Our first direction played on how focused our generation is on “clean” products. With M&M’S going artificial dye free for the first time, Revam&mped pitched candy as a clean product and mimicked the look of a skincare or beauty campaign, using that juxtaposition to draw attention.
 
-<div class="asset-slot">Round 1 concept frames or moodboards</div>
+<div class="even-row even-row--narrow">
+  <figure style="--ar:.5625; width:min(100%, 262px)"><img src="/media/mms/process-r1-revamped.webp" width="900" height="1600" alt="Revam&mped keyframe: a close-up of lips holding a yellow M&M like a beauty ad" loading="lazy" /><figcaption><b>Revam&mped</b>A satirical take on beauty and skincare ads.</figcaption></figure>
+</div>
 
-### Round 02 · Choosing the conspiracy direction
+### Round 02 · Four storylines
 
-We chose to go in the direction of conspiracy theories because of the increasing popularity of true crime content. We also wanted each 30-second video to be really captivating, and that is when we created the campaign idea.
+We then broadened out and pitched four different storylines, each testing a new way to put M&M’S at the centre of a story people would want to share.
 
-<div class="asset-slot">Round 2 frames or storyboards</div>
+<div class="even-row">
+  <figure style="--ar:.5625"><img src="/media/mms/process-r2-code-red.webp" width="900" height="1600" alt="Code Red keyframe: people in red M&M costumes on a city bus at night" loading="lazy" /><figcaption><b>01 · Code Red</b>The red M&M’S leave the packs and go on the run in the real world.</figcaption></figure>
+  <figure style="--ar:.5625"><img src="/media/mms/process-r2-non-commital.webp" width="643" height="1143" alt="Non-CoM&Mittal keyframe: a couple on the sofa, one reaching into a bag of M&M’S" loading="lazy" /><figcaption><b>02 · Non-CoM&Mittal</b>M&M’S diffuse the awkward moments of a situationship.</figcaption></figure>
+  <figure style="--ar:.5625"><img src="/media/mms/process-r2-pov.webp" width="900" height="1600" alt="Final M&Moments keyframe: an M&M’s point of view inside cookie dough" loading="lazy" /><figcaption><b>03 · Final M&Moments</b>The story told from the M&M’S point of view.</figcaption></figure>
+  <figure style="--ar:.558"><img src="/media/mms/process-r2-more-fun.webp" width="893" height="1600" alt="Is it really more fun together? keyframe: a man hiding a bag of M&M’S in a crowded lift" loading="lazy" /><figcaption><b>04 · Is it really more fun together?</b>M&M’S so good you would rather not share, a play on “It’s More Fun Together”.</figcaption></figure>
+</div>
 
-### Round 03 · Refining the series
+### Round 03 · Narrowing down
 
-Once we narrowed it down to one conceptual execution, I individually generated all the keyframes for each short video in Nano Banana before animating them in Seedance. I then added voiceovers and sound effects with ElevenLabs and edited the final videos in Premiere Pro.
+In our final check-in we narrowed down to three concepts: Final M&Moments, Non-CoM&Mittal and M&Mysteries. For each one I generated alternative keyframes in Nano Banana to show how the concept could adapt to different seasons and keep growing as a campaign.
 
-<div class="asset-slot">Round 3 frames or work-in-progress edits</div>
+<div class="even-row">
+  <figure style="--ar:.558"><img src="/media/mms/process-r3-pov-thanksgiving.webp" width="893" height="1600" alt="Alternative keyframe: a Thanksgiving table with a bowl of M&M’S" loading="lazy" /><figcaption><b>Final M&Moments</b>The POV adapted for a Thanksgiving table.</figcaption></figure>
+  <figure style="--ar:.558"><img src="/media/mms/process-r3-non-commital-street.webp" width="800" height="1433" alt="Alternative keyframe: two friends on the street sharing M&M’S" loading="lazy" /><figcaption><b>Non-CoM&Mittal</b>The skit taken outside, onto the street.</figcaption></figure>
+  <figure style="--ar:.5626"><img src="/media/mms/process-r3-mysteries-tape.webp" width="800" height="1422" alt="Alternative keyframe: a single M&M on concrete with a 1995 camcorder timestamp" loading="lazy" /><figcaption><b>M&Mysteries</b>Found-footage frames for a second theory.</figcaption></figure>
+</div>
+
+We chose the conspiracy direction because of the growing popularity of true crime content, and because it gave every 30-second video a reason to keep watching. From there, I individually generated all the keyframes for each short video in Nano Banana before animating them in Seedance. I then added voiceovers and sound effects with ElevenLabs and edited the final videos in Premiere Pro.
 
 ## The campaign
 
