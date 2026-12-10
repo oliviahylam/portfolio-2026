@@ -13,7 +13,7 @@ coverVideo: /media/growtopia/cover.mp4
 thumbVideo: /media/growtopia/thumb.mp4
 thumbRatio: 1.6
 role: Product Designer
-timeline: 1 month
+timeline: "1 month (2025)"
 outcome: Designed, built and deployed end-to-end
 tools: [ChatGPT, Claude, Figma, Midjourney, Cursor, Kling AI, Suno]
 skills: [AI product design, Full-stack AI build, UI/UX, Product design, Systems thinking, Game design, AI image generation, AI animation generation, AI audio generation, Prompt design]
