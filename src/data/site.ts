@@ -85,7 +85,7 @@ export const site = {
     product: {
       label: 'Product & AI',
       eyebrow: '/* product designer · ai · creative technology */',
-      headline: 'Designer who loves pretty things, <span class="dim">but loves experimenting with what\'s possible even more.</span>',
+      headline: 'Designer who loves to make things look good, <span class="dim">but loves experimenting with what\'s possible even more.</span>',
       intro: 'Product designer who uses AI and technology to move fast, without ever compromising on visual craft.',
       bio: [] as string[], // optional sentences above the skills
       tags: ['Product design', 'AI-driven design', 'Web design', 'Prototyping', 'Motion graphics', 'TouchDesigner', 'XR / VR / AR'],
@@ -97,7 +97,7 @@ export const site = {
     brand: {
       label: 'Brand & Editorial',
       eyebrow: '[ identity · editorial · motion · creative direction ]',
-      headline: 'Designer who loves pretty things, <span class="dim">but loves experimenting with what\'s possible even more.</span>',
+      headline: 'Designer who loves to make things look good, <span class="dim">but loves experimenting with what\'s possible even more.</span>',
       intro: 'Brand and editorial designer who gives a voice to those looking for one, creating memorable ideas and things people want to keep.',
       bio: [] as string[],
       tags: ['Visual identity', 'Editorial design', 'Art direction', 'Typography', 'Motion graphics', 'AI-driven design'],
