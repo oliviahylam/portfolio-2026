@@ -81,20 +81,31 @@ export default async function handler(request: Request) {
   const res = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-    body: JSON.stringify({ model: 'claude-haiku-5-5', max_tokens: 500, system, messages: merged }),
+    body: JSON.stringify({ model: 'claude-haiku-5-5', max_tokens: 900, system, messages: merged }),
   });
   if (!res.ok) return new Response('Upstream error', { status: 502 });
   const data = await res.json();
-  const text: string = data?.content?.[0]?.text ?? '';
-  let out: { answer: string; projects: string[]; areas: boolean };
+  // join every text block (the reply can contain more than one block)
+  const text: string = (data?.content ?? []).filter((b: any) => b?.type === 'text').map((b: any) => b.text).join('\n').trim();
+  let out: { answer: string; projects: string[]; areas: boolean } = { answer: '', projects: [], areas: false };
+  const start = text.indexOf('{');
+  const end = text.lastIndexOf('}');
   try {
-    out = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
-  } catch {
-    out = { answer: text, projects: [], areas: false };
+    if (start >= 0 && end > start) out = { ...out, ...JSON.parse(text.slice(start, end + 1)) };
+  } catch {}
+  if (!out.answer) {
+    // salvage the answer from JSON that was cut off or slightly malformed
+    const m = text.match(/"answer"\s*:\s*"((?:[^"\\]|\\.)*)/);
+    if (m) out.answer = m[1].replace(/\\n/g, ' ').replace(/\\"/g, '"').replace(/\\(.)/g, '$1');
+    else if (start < 0) out.answer = text; // plain text reply
+    const pm = text.match(/"projects"\s*:\s*\[([^\]]*)\]/);
+    if (pm) out.projects = [...pm[1].matchAll(/"([^"]+)"/g)].map((x) => x[1]);
   }
   out.answer = String(out.answer ?? '').replace(/\s*—\s*/g, ', ').trim();
   out.projects = (Array.isArray(out.projects) ? out.projects : []).filter((id) => ids.has(id)).slice(0, 4);
   out.areas = Boolean(out.areas);
-  if (!out.answer) return new Response('Empty answer', { status: 502 });
+  if (!out.answer) {
+    return new Response(JSON.stringify({ error: 'empty', stop: data?.stop_reason, blocks: (data?.content ?? []).map((b: any) => b?.type), preview: text.slice(0, 300) }), { status: 502, headers: { 'content-type': 'application/json' } });
+  }
   return new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json' } });
 }
