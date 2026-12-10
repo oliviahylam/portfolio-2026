@@ -152,7 +152,7 @@ The look and feel is inspired by “CSI style” videos, found footage, old tape
 
 <div class="even-row">
   <figure style="--ar:1.778"><video src="/media/cards/mms-thumb.mp4" autoplay muted loop playsinline aria-label="The investigation board building up"></video><figcaption><b>The investigation board</b>Where are the reds?</figcaption></figure>
-  <figure style="--ar:1.333"><img src="/media/mms/style-cctv.webp" width="600" height="450" alt="Found-footage CCTV style reference" loading="lazy" /><figcaption><b>Found footage</b>CCTV and old-tape textures</figcaption></figure>
+  <figure style="--ar:1.333"><img src="/media/mms/style-cctv.webp" width="600" height="450" alt="Found-footage CCTV style reference" loading="lazy" /><figcaption><b>Found footage</b>Visual inspiration for the series’ treatment: grainy CCTV, timestamps and old-tape textures that make every episode feel like real evidence.</figcaption></figure>
 </div>
 
 ## The episodes
