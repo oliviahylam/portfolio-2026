@@ -129,7 +129,7 @@ export const site = {
   about: {
     headline: "Hi, I'm Olivia.",
     paragraphs: [
-      "Olivia is a Hong Kong-born designer and AI creative technologist. She has been working with emerging tech and AI since its early days, including at her design internships at Animoca Brands and Silverside AI.",
+      "Olivia is a Hong Kong-born designer and AI creative technologist, passionate about designing for emerging technology and the new experiences it makes possible. She has brought that passion to life through design internships at Animoca Brands and Silverside AI.",
       "She emphasises the importance of visual craft in her work and is constantly exploring ways to push boundaries: enhancing what we're already capable of, finding ways to go beyond it, and always seeking out work that is innovative and new.",
     ],
     values: [

@@ -87,7 +87,7 @@ export const ask = {
     {
       id: 'who',
       terms: ['who is', 'who are you', 'background', 'where is she from', 'where are you from', 'hong kong', 'introduce', 'tell me about olivia', 'tell me about her', 'about olivia', 'about yourself', 'bio'],
-      answer: "Olivia is a Hong Kong-born designer and AI creative technologist based in {location}. She has worked with emerging tech and AI since its early days, including design internships at {previously} and {currently}, and she cares a lot about visual craft.",
+      answer: "Olivia is a Hong Kong-born designer and AI creative technologist based in {location}, passionate about designing for emerging technology and the new experiences it makes possible. She has brought that passion to life through design internships at {previously} and {currently}, without losing sight of visual craft.",
     },
   ] as { id: string; terms: string[]; answer: string; projects?: string[] }[],
 
