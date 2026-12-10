@@ -17,7 +17,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <a href="/#work" data-keep-lens aria-current={current === 'work' ? 'page' : undefined}>Work</a>
       <a href="/playground" data-keep-lens aria-current={current === 'playground' ? 'page' : undefined}>Playground</a>
       <a href="/about" data-keep-lens aria-current={current === 'about' ? 'page' : undefined}>About</a>
-      <a href={site.resume} target="_blank" rel="noopener" class="hide-sm">Resume ↗</a>
+      {site.resume && <a href={site.resume} target="_blank" rel="noopener" class="hide-sm">Resume ↗</a>}
     </nav>
     <AskAI />
   </div>

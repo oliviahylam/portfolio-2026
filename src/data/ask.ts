@@ -94,7 +94,7 @@ export const ask = {
   // Plain facts the assistant can answer directly.
   facts: [
     { terms: ['contact', 'email', 'reach', 'hire', 'get in touch'], answer: 'You can email Olivia at {email}.' },
-    { terms: ['resume', 'cv'], answer: 'You can download her resume from the Resume link in the header, or email her at {email}.' },
+    { terms: ['resume', 'cv'], answer: 'Her resume is available on request: email her at {email}.' },
     { terms: ['where', 'located', 'location', 'based', 'live', 'city'], answer: 'Olivia is based in {location}.' },
     { terms: ['available', 'availability', 'open to', 'looking for', 'job', 'role', 'roles', 'full-time', 'full time'], answer: '{status}. The best way to reach her is {email}.' },
     { terms: ['currently', 'work at', 'working at', 'company', 'silverside', 'animoca', 'intern', 'experience at'], answer: 'Olivia is currently at {currently}, and was previously at {previously}.' },

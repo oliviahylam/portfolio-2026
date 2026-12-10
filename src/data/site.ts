@@ -10,7 +10,7 @@ export const site = {
   role: 'Product designer · AI · Creative technology',
   description: 'Portfolio of Olivia Lam — AI-driven product design, creative technology, identity and editorial work.',
   email: 'oliviahylam@gmail.com', // ← your public contact email
-  resume: '/resume.pdf', // ← put your resume at public/resume.pdf
+  resume: '', // ← hidden for now; set to '/resume.pdf' once the resume is at public/resume.pdf
   location: 'New York City',
   status: 'Available for 2026 roles',
   // Shown in the strip under the landing hero (both lenses)

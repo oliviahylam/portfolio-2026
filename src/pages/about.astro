@@ -13,7 +13,7 @@ const skills = [...new Set([...site.lenses.product.tags, ...site.lenses.brand.ta
       <h1>{a.headline}</h1>
       {a.paragraphs.map((p) => <p>{p}</p>)}
       <div class="chips">
-        <a class="chip" href={site.resume} target="_blank" rel="noopener">Download resume ↗</a>
+        {site.resume && <a class="chip" href={site.resume} target="_blank" rel="noopener">Download resume ↗</a>}
         <a class="chip" href={`mailto:${site.email}`}>{site.email}</a>
       </div>
     </div>

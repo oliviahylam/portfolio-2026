@@ -9,7 +9,7 @@ import { site } from '../data/site';
       <div class="footer__links">
         <a href={`mailto:${site.email}`}>{site.email}</a>
         {site.links.map((l) => <a href={l.href} target="_blank" rel="noopener">{l.label}</a>)}
-        <a href={site.resume} target="_blank" rel="noopener">Resume</a>
+        {site.resume && <a href={site.resume} target="_blank" rel="noopener">Resume</a>}
       </div>
     </div>
     <p class="mono muted" style="margin:0">{site.version}</p>
